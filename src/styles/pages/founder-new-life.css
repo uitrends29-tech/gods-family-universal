@@ -1,0 +1,1038 @@
+
+/* =========================================
+   FOUNDER - MY NEW LIFE
+   GOD'S FAMILY WEBSITE
+========================================= */
+
+.founder-new-life-page {
+  background: #fcf9fc;
+  color: #281d29;
+  overflow: hidden;
+}
+
+.founder-new-life-page p {
+  color: #665568;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 19px;
+}
+
+/* HERO */
+
+.new-life-hero {
+  min-height: 480px;
+  padding: 90px 25px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    linear-gradient(
+      100deg,
+      rgba(35, 12, 34, 0.94),
+      rgba(61, 23, 56, 0.82)
+    ),
+    url("../../assets/images/banners/hero-banner.jpg")
+      center/cover no-repeat;
+}
+
+.new-life-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(
+      circle at 80% 25%,
+      rgba(212, 166, 74, 0.18),
+      transparent 35%
+    );
+}
+
+.new-life-hero-content {
+  max-width: 1000px;
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+
+.new-life-hero-eyebrow,
+.new-life-hero-role {
+  color: #e4bd70;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.new-life-hero-content h1 {
+  color: #fff;
+  font-size: clamp(39px, 6vw, 70px);
+  line-height: 1.13;
+  font-weight: 800;
+  margin: 25px 0 15px;
+}
+
+.new-life-hero-content h1 span {
+  display: block;
+  color: #e4bd70;
+}
+
+.new-life-hero-divider,
+.new-life-final-divider {
+  width: 80px;
+  height: 3px;
+  background: #d4a64a;
+  margin: 25px auto;
+}
+
+.new-life-hero-content h2 {
+  color: #fff;
+  font-size: clamp(19px, 2.5vw, 26px);
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+
+.new-life-hero-content > p {
+  color: #fff;
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+
+/* SHARED EYEBROWS AND HEADINGS */
+
+.new-life-eyebrow,
+.new-life-section-heading > span {
+  color: #6e1f61;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.new-life-heading-line {
+  height: 3px;
+  width: 65px;
+  background: #d4a64a;
+  margin: 22px 0 28px;
+}
+
+.new-life-section-heading {
+  max-width: 850px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.new-life-section-heading h2 {
+  color: #3d1738;
+  font-size: clamp(30px, 4vw, 44px);
+  line-height: 1.2;
+  margin: 15px 0;
+}
+
+.new-life-section-heading .new-life-heading-line {
+  margin: 22px auto;
+}
+
+.new-life-section-heading p {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* INTRODUCTION */
+
+.new-life-introduction {
+  max-width: 1250px;
+  margin: auto;
+  padding: 105px 35px;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 75px;
+  align-items: center;
+}
+
+.new-life-intro-image {
+  position: relative;
+  padding: 0 20px 25px 0;
+}
+
+.new-life-intro-image::before {
+  content: "";
+  position: absolute;
+  top: 25px;
+  left: 25px;
+  right: 0;
+  bottom: 0;
+  background: #f0e5ef;
+}
+
+.new-life-intro-image img {
+  width: 100%;
+  height: 560px;
+  display: block;
+  object-fit: cover;
+  object-position: center top;
+  position: relative;
+  z-index: 1;
+}
+
+.new-life-image-caption {
+  position: absolute;
+  z-index: 2;
+  bottom: 45px;
+  left: -15px;
+  right: 35px;
+  padding: 24px 27px;
+  background: #3d1738;
+  border-left: 4px solid #d4a64a;
+}
+
+.new-life-image-caption span {
+  color: #e4bd70;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.new-life-image-caption h3 {
+  color: #fff;
+  font-size: 22px;
+  margin: 9px 0 3px;
+}
+
+.new-life-image-caption p {
+  color: #e8dfe7;
+  font-size: 12px;
+  margin: 0;
+}
+
+.new-life-intro-content h2 {
+  color: #3d1738;
+  font-size: clamp(34px, 4vw, 49px);
+  line-height: 1.2;
+  margin: 17px 0;
+}
+
+.new-life-intro-content h2 span {
+  display: block;
+  color: #6e1f61;
+}
+
+.new-life-intro-content h3 {
+  color: #3d1738;
+  font-size: 18px;
+  margin-bottom: 18px;
+}
+
+.new-life-intro-quote {
+  margin-top: 30px;
+  padding: 25px;
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  background: #f0e5ef;
+  border-left: 4px solid #d4a64a;
+}
+
+.new-life-intro-quote svg {
+  flex-shrink: 0;
+  color: #6e1f61;
+}
+
+.new-life-intro-quote p {
+  color: #3d1738;
+  font-weight: 700;
+  font-style: italic;
+  margin: 0;
+}
+
+/* CHAPTER LAYOUT */
+
+.new-life-chapter {
+  padding: 95px 8%;
+  display: grid;
+  grid-template-columns: 105px minmax(0, 950px);
+  justify-content: center;
+  gap: 45px;
+}
+
+.new-life-chapter-one,
+.new-life-chapter-three {
+  background: #f0e5ef;
+}
+
+.new-life-chapter-five {
+  background: #fff;
+}
+
+.new-life-chapter-number {
+  color: #d4a64a;
+  font-size: 58px;
+  font-weight: 800;
+  line-height: 1;
+  border-top: 4px solid #d4a64a;
+  padding-top: 18px;
+}
+
+.new-life-chapter-content > .new-life-eyebrow {
+  display: block;
+  margin-bottom: 15px;
+}
+
+.new-life-chapter-content > h2 {
+  color: #3d1738;
+  font-size: clamp(29px, 4vw, 43px);
+  line-height: 1.22;
+  margin-bottom: 30px;
+}
+
+.new-life-chapter-content > p:last-child {
+  margin-bottom: 0;
+}
+
+/* VERSES */
+
+.new-life-verse {
+  padding: 30px;
+  margin: 35px 0;
+  background: #f0e5ef;
+  border-left: 4px solid #d4a64a;
+  display: flex;
+  gap: 22px;
+  align-items: flex-start;
+}
+
+.new-life-verse-featured {
+  background: #3d1738;
+  border-left-color: #d4a64a;
+}
+
+.new-life-verse-icon {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: #3d1738;
+  color: #e4bd70;
+}
+
+.new-life-verse-featured .new-life-verse-icon {
+  background: rgba(212, 166, 74, 0.15);
+}
+
+.new-life-verse-label {
+  color: #6e1f61;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.new-life-verse-featured .new-life-verse-label {
+  color: #e4bd70;
+}
+
+.new-life-verse h3 {
+  color: #3d1738;
+  font-size: 19px;
+  margin: 8px 0 12px;
+}
+
+.new-life-verse-featured h3 {
+  color: #fff;
+}
+
+.new-life-verse p {
+  color: #514052;
+  font-style: italic;
+  margin: 0;
+}
+
+.new-life-verse-featured p {
+  color: #f0e5ef;
+}
+
+/* COMPASSION SECTION */
+
+.new-life-compassion-section {
+  padding: 100px 8%;
+  background: #fcf9fc;
+}
+
+.new-life-compassion-inner {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.new-life-compassion-heading {
+  display: grid;
+  grid-template-columns: 85px 1fr;
+  gap: 25px;
+  align-items: center;
+  margin-bottom: 40px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #e8dfe7;
+}
+
+.new-life-compassion-icon {
+  width: 75px;
+  height: 75px;
+  display: grid;
+  place-items: center;
+  background: #3d1738;
+  color: #d4a64a;
+}
+
+.new-life-compassion-heading span {
+  color: #6e1f61;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.new-life-compassion-heading h2 {
+  color: #3d1738;
+  font-size: clamp(29px, 4vw, 42px);
+  line-height: 1.2;
+  margin: 12px 0 0;
+}
+
+.new-life-compassion-conclusion {
+  padding: 23px 25px;
+  margin-top: 30px;
+  background: #f0e5ef;
+  border-left: 4px solid #d4a64a;
+  color: #3d1738 !important;
+  font-weight: 600;
+}
+
+/* VELLORE SECTION */
+
+.new-life-vellore-section {
+  padding: 100px 8%;
+  background: #3d1738;
+}
+
+.new-life-vellore-top {
+  max-width: 850px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.new-life-vellore-top > span {
+  color: #e4bd70;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.new-life-vellore-top h2 {
+  color: #fff;
+  font-size: clamp(32px, 4.5vw, 47px);
+  line-height: 1.2;
+  margin: 17px 0;
+}
+
+.new-life-vellore-top p {
+  color: #e8dfe7;
+  font-size: 16px;
+}
+
+.new-life-vellore-content {
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px;
+  background: #fcf9fc;
+}
+
+.new-life-vellore-content > p:last-child {
+  margin-bottom: 0;
+}
+
+/* BIRTH OF GOD'S FAMILY */
+
+.new-life-birth-section {
+  position: relative;
+  padding: 105px 8%;
+  background: #f0e5ef;
+  text-align: center;
+}
+
+.new-life-birth-decoration {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 25px;
+  display: grid;
+  place-items: center;
+  background: #3d1738;
+  color: #d4a64a;
+  border-radius: 50%;
+}
+
+.new-life-birth-section > span {
+  color: #6e1f61;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.new-life-birth-section > h2 {
+  color: #3d1738;
+  font-size: clamp(34px, 4.5vw, 48px);
+  margin: 17px 0 40px;
+}
+
+.new-life-birth-content {
+  max-width: 1000px;
+  margin: auto;
+  text-align: left;
+}
+
+.new-life-birth-motto {
+  max-width: 750px;
+  margin: 50px auto 0;
+  padding: 35px 25px;
+  background: #3d1738;
+  border-bottom: 4px solid #d4a64a;
+}
+
+.new-life-birth-motto span {
+  color: #e4bd70;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.new-life-birth-motto strong {
+  display: block;
+  color: #fff;
+  font-size: 32px;
+  margin: 12px 0;
+  letter-spacing: 2px;
+}
+
+.new-life-birth-motto p {
+  color: #e8dfe7;
+  margin: 0;
+}
+
+/* SERVING MINISTRY */
+
+.new-life-serving-section {
+  padding: 100px 8%;
+  background: #fcf9fc;
+}
+
+.new-life-serving-content {
+  max-width: 1050px;
+  margin: auto;
+}
+
+.new-life-service-highlights {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin: 40px 0;
+}
+
+.new-life-service-highlights > div {
+  padding: 30px 24px;
+  background: #f0e5ef;
+  border-bottom: 4px solid #d4a64a;
+}
+
+.new-life-service-highlights svg {
+  color: #6e1f61;
+  margin-bottom: 18px;
+}
+
+.new-life-service-highlights h3 {
+  color: #3d1738;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.new-life-service-highlights p {
+  font-size: 13px;
+  margin: 0;
+}
+
+.new-life-ministry-motto {
+  max-width: 850px;
+  margin: 55px auto 0;
+  padding: 45px 25px;
+  background: #3d1738;
+  text-align: center;
+  border-top: 4px solid #d4a64a;
+}
+
+.new-life-ministry-motto span {
+  color: #e4bd70;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.new-life-ministry-motto h2 {
+  color: #fff;
+  font-size: clamp(28px, 4vw, 43px);
+  margin: 17px 0;
+  letter-spacing: 1px;
+}
+
+.new-life-ministry-motto p {
+  color: #e8dfe7;
+  margin: 0;
+}
+
+/* TIMELINE */
+
+.new-life-timeline-section {
+  padding: 100px 8%;
+  background: #f0e5ef;
+}
+
+.new-life-timeline {
+  max-width: 900px;
+  margin: auto;
+  position: relative;
+}
+
+.new-life-timeline::before {
+  content: "";
+  position: absolute;
+  top: 30px;
+  bottom: 30px;
+  left: 31px;
+  width: 2px;
+  background: #d4a64a;
+}
+
+.new-life-timeline-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 65px 90px 1fr;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.new-life-timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+.new-life-timeline-marker {
+  width: 64px;
+  height: 64px;
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  color: #d4a64a;
+  background: #3d1738;
+  border: 4px solid #f0e5ef;
+  border-radius: 50%;
+}
+
+.new-life-timeline-year {
+  color: #6e1f61;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.new-life-timeline-card {
+  padding: 24px 28px;
+  background: #fff;
+  border-left: 3px solid #d4a64a;
+}
+
+.new-life-timeline-card h3 {
+  color: #3d1738;
+  font-size: 19px;
+  margin-bottom: 8px;
+}
+
+.new-life-timeline-card p {
+  font-size: 13px;
+  margin: 0;
+}
+
+/* ENCOURAGEMENT */
+
+.new-life-encouragement-section {
+  padding: 105px 8%;
+  background: #3d1738;
+}
+
+.new-life-encouragement-inner {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.new-life-encouragement-heading {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.new-life-encouragement-heading span {
+  color: #e4bd70;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.new-life-encouragement-heading h2 {
+  color: #fff;
+  font-size: clamp(32px, 4.5vw, 46px);
+  margin-top: 16px;
+}
+
+.new-life-encouragement-inner > p {
+  color: #eee2ed;
+}
+
+.new-life-encouragement-inner .new-life-verse {
+  background: rgba(255, 255, 255, 0.08);
+  border-left-color: #d4a64a;
+}
+
+.new-life-encouragement-inner .new-life-verse h3 {
+  color: #fff;
+}
+
+.new-life-encouragement-inner .new-life-verse p {
+  color: #f0e5ef;
+}
+
+/* FINAL DECLARATION */
+
+.new-life-final-declaration {
+  padding: 90px 25px;
+  text-align: center;
+  background: #f0e5ef;
+}
+
+.new-life-final-declaration > svg {
+  color: #6e1f61;
+  margin-bottom: 20px;
+}
+
+.new-life-final-declaration > span {
+  display: block;
+  color: #6e1f61;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.new-life-final-declaration h2 {
+  color: #3d1738;
+  font-size: clamp(27px, 4vw, 43px);
+  line-height: 1.35;
+  margin: 25px 0;
+}
+
+.new-life-final-declaration > p {
+  margin-bottom: 10px;
+}
+
+.new-life-final-declaration h3 {
+  color: #3d1738;
+  font-size: 25px;
+  margin: 10px 0;
+}
+
+.new-life-final-role {
+  color: #6e1f61 !important;
+}
+
+.new-life-final-declaration small {
+  display: block;
+  color: #665568;
+  margin-top: 15px;
+}
+
+/* CONTACT */
+
+.new-life-contact-section {
+  padding: 100px 8%;
+  background: #fcf9fc;
+}
+
+.new-life-contact-grid {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.new-life-contact-panel {
+  display: flex;
+  gap: 20px;
+  padding: 30px;
+  background: #f0e5ef;
+  border-bottom: 4px solid #d4a64a;
+}
+
+.new-life-whatsapp-panel {
+  background: #3d1738;
+}
+
+.new-life-contact-icon {
+  flex-shrink: 0;
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  color: #d4a64a;
+  background: rgba(212, 166, 74, 0.15);
+}
+
+.new-life-contact-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.new-life-contact-content > span {
+  color: #6e1f61;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.new-life-whatsapp-panel .new-life-contact-content > span {
+  color: #e4bd70;
+}
+
+.new-life-contact-content h3 {
+  color: #3d1738;
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 12px 0 8px;
+}
+
+.new-life-whatsapp-panel .new-life-contact-content h3 {
+  color: #fff;
+}
+
+.new-life-contact-content > p {
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+
+.new-life-whatsapp-panel .new-life-contact-content > p {
+  color: #e8dfe7;
+}
+
+.new-life-contact-numbers {
+  display: grid;
+  gap: 9px;
+}
+
+.new-life-contact-numbers a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 13px;
+  background: rgba(255, 255, 255, 0.85);
+  color: #3d1738;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.new-life-contact-numbers a:hover {
+  background: #d4a64a;
+}
+
+.new-life-contact-numbers a svg {
+  flex-shrink: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+  .new-life-introduction {
+    gap: 40px;
+    grid-template-columns: 0.9fr 1.1fr;
+  }
+
+  .new-life-intro-image img {
+    height: 480px;
+  }
+
+  .new-life-contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .new-life-hero {
+    min-height: 410px;
+    padding: 75px 20px;
+  }
+
+  .new-life-hero-eyebrow {
+    font-size: 10px;
+    letter-spacing: 1.3px;
+  }
+
+  .new-life-hero-content h1 {
+    font-size: 39px;
+  }
+
+  .new-life-hero-content h2 {
+    font-size: 18px;
+  }
+
+  .new-life-introduction {
+    padding: 65px 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+  }
+
+  .new-life-intro-image {
+    width: 100%;
+    padding-right: 12px;
+  }
+
+  .new-life-intro-image img {
+    height: 450px;
+  }
+
+  .new-life-image-caption {
+    left: 0;
+    right: 20px;
+    bottom: 35px;
+  }
+
+  .new-life-intro-content h2 {
+    font-size: 36px;
+  }
+
+  .new-life-chapter {
+    padding: 65px 22px;
+    display: block;
+  }
+
+  .new-life-chapter-number {
+    width: fit-content;
+    font-size: 40px;
+    margin-bottom: 25px;
+  }
+
+  .new-life-chapter-content > h2 {
+    font-size: 32px;
+  }
+
+  .new-life-compassion-section,
+  .new-life-vellore-section,
+  .new-life-birth-section,
+  .new-life-serving-section,
+  .new-life-timeline-section,
+  .new-life-encouragement-section,
+  .new-life-contact-section {
+    padding: 65px 22px;
+  }
+
+  .new-life-compassion-heading {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .new-life-compassion-icon {
+    width: 60px;
+    height: 60px;
+  }
+
+  .new-life-compassion-heading h2 {
+    font-size: 32px;
+  }
+
+  .new-life-vellore-content {
+    padding: 25px 20px;
+  }
+
+  .new-life-birth-section > h2 {
+    font-size: 35px;
+  }
+
+  .new-life-birth-motto strong {
+    font-size: 26px;
+  }
+
+  .new-life-service-highlights {
+    grid-template-columns: 1fr;
+  }
+
+  .new-life-timeline::before {
+    left: 24px;
+  }
+
+  .new-life-timeline-item {
+    grid-template-columns: 50px 1fr;
+    gap: 15px;
+    align-items: start;
+  }
+
+  .new-life-timeline-marker {
+    width: 50px;
+    height: 50px;
+  }
+
+  .new-life-timeline-year {
+    grid-column: 2;
+    font-size: 15px;
+    margin-top: 2px;
+  }
+
+  .new-life-timeline-card {
+    grid-column: 2;
+    padding: 20px;
+    margin-top: -7px;
+  }
+
+  .new-life-verse {
+    flex-direction: column;
+    padding: 23px;
+    gap: 15px;
+  }
+
+  .new-life-contact-panel {
+    padding: 23px 16px;
+    gap: 13px;
+  }
+
+  .new-life-contact-icon {
+    width: 43px;
+    height: 43px;
+  }
+
+  .new-life-contact-content h3 {
+    font-size: 14px;
+  }
+
+  .new-life-contact-numbers a {
+    font-size: 12px;
+  }
+
+  .new-life-final-declaration {
+    padding: 70px 20px;
+  }
+}
+
+@media (max-width: 380px) {
+  .new-life-hero-content h1 {
+    font-size: 33px;
+  }
+
+  .new-life-contact-panel {
+    flex-direction: column;
+  }
+
+  .new-life-contact-content h3 {
+    font-size: 13px;
+  }
+}

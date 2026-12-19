@@ -1,0 +1,119 @@
+
+.online-prayer-tower-section {
+  padding: 85px 0;
+  background: #3d1738;
+  position: relative;
+  overflow: hidden;
+}
+
+.online-prayer-tower-content {
+  max-width: 950px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.online-prayer-tower-heading > span {
+  color: #d4a64a;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.online-prayer-tower-heading h2 {
+  color: #ffffff;
+  font-family: var(--font-heading);
+  font-size: clamp(32px, 4vw, 46px);
+  margin: 15px 0;
+}
+
+.online-prayer-divider {
+  width: 75px;
+  height: 3px;
+  margin: 22px auto;
+  background: #d4a64a;
+}
+
+.online-prayer-tower-heading h3 {
+  color: #e8c779;
+  font-size: 21px;
+  margin-bottom: 22px;
+}
+
+.online-prayer-description {
+  max-width: 800px;
+  margin: 0 auto 15px;
+  color: #ffffff;
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+.online-prayer-worldwide {
+  color: #e8c779;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 40px;
+}
+
+.online-prayer-facilities {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.online-prayer-facility {
+  min-height: 130px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 20px 12px;
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(212, 166, 74, 0.4);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.online-prayer-facility:hover {
+  background: rgba(212, 166, 74, 0.13);
+  border-color: #d4a64a;
+  transform: translateY(-4px);
+}
+
+.online-prayer-facility svg {
+  color: #d4a64a;
+}
+
+.online-prayer-facility span {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .online-prayer-tower-section {
+    padding: 65px 0;
+  }
+
+  .online-prayer-facilities {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .online-prayer-description {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .online-prayer-facilities {
+    gap: 12px;
+  }
+
+  .online-prayer-facility {
+    min-height: 110px;
+  }
+
+  .online-prayer-facility span {
+    font-size: 13px;
+  }
+}

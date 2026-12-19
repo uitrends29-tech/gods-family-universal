@@ -1,0 +1,41 @@
+
+:root {
+  /* Primary brand colors */
+  --primary-color: #6e1f61;
+  --secondary-color: #3d1738;
+  --accent-color: #d4a64a;
+
+  /* Background colors */
+  --white: #ffffff;
+  --background-color: #f7f3f7;
+  --light-background: #fcf9fc;
+  --primary-light: #f0e5ef;
+  --accent-light: #fbf3e3;
+
+  /* Text colors */
+  --text-primary: #281d29;
+  --text-secondary: #665568;
+  --text-light: #ffffff;
+
+  /* Borders and shadows */
+  --border-color: #e8dfe7;
+  --shadow-sm: 0 2px 8px rgba(61, 23, 56, 0.06);
+  --shadow-md: 0 6px 20px rgba(61, 23, 56, 0.10);
+  --shadow-lg: 0 12px 35px rgba(61, 23, 56, 0.14);
+
+  /* Typography */
+  --font-primary: "Poppins", sans-serif;
+  --font-heading: "Playfair Display", serif;
+
+  /* Layout */
+  --container-width: 1200px;
+  --header-height: 85px;
+
+  /* Border radius */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  /* Transitions */
+  --transition: all 0.3s ease;
+}

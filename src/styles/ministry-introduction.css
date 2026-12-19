@@ -1,0 +1,66 @@
+
+.ministry-introduction-section {
+  padding: 75px 0;
+  background: #fcf9fc;
+}
+
+.ministry-introduction-content {
+  max-width: 950px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.ministry-introduction-icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #d4a64a;
+  background: #ffffff;
+  border: 1px solid #e8dfe7;
+  border-radius: 50%;
+  box-shadow: 0 5px 20px rgba(61, 23, 56, 0.08);
+}
+
+.ministry-introduction-label {
+  color: #d4a64a;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.ministry-introduction-content h2 {
+  margin: 14px 0;
+  color: #6e1f61;
+  font-family: var(--font-heading);
+  font-size: clamp(30px, 4vw, 44px);
+  line-height: 1.3;
+}
+
+.ministry-introduction-divider {
+  width: 70px;
+  height: 3px;
+  margin: 22px auto;
+  background: #d4a64a;
+  border-radius: 5px;
+}
+
+.ministry-introduction-content p {
+  max-width: 850px;
+  margin: 0 auto;
+  color: #665568;
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+@media (max-width: 768px) {
+  .ministry-introduction-section {
+    padding: 60px 0;
+  }
+
+  .ministry-introduction-content p {
+    font-size: 15px;
+  }
+}

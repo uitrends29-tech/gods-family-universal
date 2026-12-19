@@ -1,0 +1,113 @@
+
+.bible-verses-list-section {
+  padding: 65px 0 90px;
+  background: #ffffff;
+}
+
+.bible-verses-list-heading {
+  max-width: 850px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+.bible-verses-list-heading > span {
+  color: #d4a64a;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.bible-verses-list-heading h2 {
+  margin: 12px 0 0;
+  color: #6e1f61;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(26px, 3vw, 36px);
+  line-height: 1.35;
+}
+
+.bible-verses-list-divider {
+  width: 75px;
+  height: 3px;
+  margin: 20px auto 0;
+  background: #d4a64a;
+  border-radius: 5px;
+}
+
+.bible-verses-list-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.bible-verses-list-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 245px;
+  padding: 25px;
+  background: #fcf9fc;
+  border: 1px solid #e8dfe7;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.bible-verses-list-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(61, 23, 56, 0.1);
+}
+
+.bible-verses-list-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #d4a64a;
+}
+
+.bible-verses-list-card-top span {
+  color: #6e1f61;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.bible-verses-list-quote {
+  margin-top: 17px;
+  color: #d4a64a;
+}
+
+.bible-verses-list-card p {
+  flex: 1;
+  margin: 8px 0 22px;
+  color: #665568;
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.8;
+}
+
+.bible-verses-list-reference {
+  padding-top: 14px;
+  color: #6e1f61;
+  border-top: 1px solid #e8dfe7;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+@media (max-width: 900px) {
+  .bible-verses-list-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .bible-verses-list-section {
+    padding: 45px 0 60px;
+  }
+
+  .bible-verses-list-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bible-verses-list-card {
+    min-height: auto;
+  }
+}

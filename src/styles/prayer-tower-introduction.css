@@ -1,0 +1,156 @@
+
+.prayer-tower-section {
+  padding: 85px 0;
+  background: #f7f3f7;
+}
+
+.prayer-tower-heading {
+  max-width: 850px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.prayer-tower-eyebrow {
+  color: #d4a64a;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.prayer-tower-heading h2 {
+  margin: 14px 0;
+  color: #6e1f61;
+  font-family: var(--font-heading);
+  font-size: clamp(30px, 4vw, 44px);
+  line-height: 1.3;
+}
+
+.prayer-tower-heading h2 span {
+  color: #d4a64a;
+}
+
+.prayer-tower-divider {
+  width: 70px;
+  height: 3px;
+  margin: 22px auto;
+  background: #d4a64a;
+  border-radius: 5px;
+}
+
+.prayer-tower-subtitle {
+  color: #3d1738;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+.prayer-tower-introduction {
+  color: #665568;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.prayer-services-heading {
+  margin-bottom: 25px;
+  text-align: center;
+  color: #6e1f61;
+  font-family: var(--font-heading);
+  font-size: 24px;
+}
+
+.prayer-services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.prayer-service-card {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  min-height: 90px;
+  padding: 20px 22px;
+  background: #ffffff;
+  border: 1px solid #e8dfe7;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(61, 23, 56, 0.04);
+  transition: all 0.3s ease;
+}
+
+.prayer-service-card:hover {
+  transform: translateY(-3px);
+  border-color: #d4a64a;
+  box-shadow: 0 8px 20px rgba(61, 23, 56, 0.09);
+}
+
+.prayer-service-icon {
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6e1f61;
+  background: #f0e5ef;
+  border-radius: 50%;
+}
+
+.prayer-service-card p {
+  color: #665568;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.prayer-tower-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-top: 35px;
+  padding: 23px 25px;
+  background: #ffffff;
+  border-left: 4px solid #d4a64a;
+  border-radius: 6px;
+}
+
+.prayer-tower-note svg {
+  flex-shrink: 0;
+  color: #d4a64a;
+}
+
+.prayer-tower-note p {
+  color: #665568;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .prayer-tower-section {
+    padding: 65px 0;
+  }
+
+  .prayer-services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .prayer-tower-subtitle {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .prayer-service-card {
+    padding: 16px;
+    gap: 13px;
+  }
+
+  .prayer-service-card p {
+    font-size: 13px;
+  }
+
+  .prayer-tower-note {
+    padding: 18px;
+  }
+}

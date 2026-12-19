@@ -1,0 +1,88 @@
+
+.heartfelt-message-section {
+  position: relative;
+  overflow: hidden;
+  padding: 75px 0;
+  background: linear-gradient(
+    120deg,
+    #3d1738 0%,
+    #6e1f61 55%,
+    #7d286e 100%
+  );
+}
+
+.heartfelt-message-content {
+  max-width: 950px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.heartfelt-message-icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #d4a64a;
+  border: 1px solid rgba(212, 166, 74, 0.65);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.heartfelt-message-eyebrow {
+  display: block;
+  color: #d4a64a;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 22px;
+}
+
+.heartfelt-message-content h2 {
+  color: #ffffff;
+  font-family: var(--font-heading);
+  font-size: clamp(25px, 3.5vw, 42px);
+  font-weight: 700;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.heartfelt-message-content h2 span {
+  display: block;
+  color: #e8c779;
+}
+
+.heartfelt-message-divider {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.heartfelt-message-divider span {
+  width: 75px;
+  height: 3px;
+  background: #d4a64a;
+  border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+  .heartfelt-message-section {
+    padding: 60px 0;
+  }
+
+  .heartfelt-message-content h2 {
+    font-size: 27px;
+  }
+
+  .heartfelt-message-eyebrow {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+}
+
+@media (max-width: 480px) {
+  .heartfelt-message-content h2 {
+    font-size: 23px;
+  }
+}

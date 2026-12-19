@@ -1,0 +1,795 @@
+
+/* =========================================
+   FAITH AND BELIEF PAGE
+========================================= */
+
+.faith-belief-page {
+  overflow: hidden;
+  background: var(--bg, #f7f3f7);
+  color: var(--text-primary, #281d29);
+}
+
+.faith-belief-page p {
+  line-height: 1.85;
+}
+
+/* HERO */
+
+.fb-hero {
+  min-height: 440px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(40, 15, 39, 0.94), rgba(61, 23, 56, 0.76)),
+    url("../../assets/images/banners/hero-banner.jpg") center/cover no-repeat;
+  color: #fff;
+}
+
+.fb-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(40, 15, 39, 0.25), transparent);
+}
+
+.fb-hero-content {
+  position: relative;
+  z-index: 1;
+  width: min(1160px, 90%);
+  margin: auto;
+  padding: 85px 0;
+}
+
+.fb-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #e8c77f;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.fb-eyebrow span {
+  width: 32px;
+  height: 1px;
+  background: #e8c77f;
+}
+
+.fb-hero h1 {
+  margin: 23px 0 15px;
+  font-size: clamp(42px, 6vw, 68px);
+  line-height: 1.1;
+}
+
+.fb-hero-content > p {
+  max-width: 710px;
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 17px;
+}
+
+.fb-hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 22px;
+  padding: 12px 17px;
+  border: 1px solid rgba(212, 166, 74, 0.55);
+  color: #f1d79c;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+/* SHARED LABEL */
+
+.fb-section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--primary, #6e1f61);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+  line-height: 1.5;
+}
+
+/* INTRODUCTION */
+
+.fb-intro-section {
+  width: min(1160px, 90%);
+  margin: 0 auto;
+  padding: 100px 0;
+  display: grid;
+  grid-template-columns: 0.75fr 1.25fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.fb-intro-side {
+  position: relative;
+  min-height: 360px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 45px;
+  overflow: hidden;
+  background: var(--secondary, #3d1738);
+  color: #fff;
+}
+
+.fb-intro-number {
+  position: relative;
+  z-index: 1;
+  color: #e8c77f;
+  font-size: 38px;
+  font-weight: 800;
+  letter-spacing: 5px;
+}
+
+.fb-intro-number.large {
+  margin-top: -3px;
+  color: #fff;
+  font-size: clamp(54px, 6vw, 78px);
+  letter-spacing: 2px;
+}
+
+.fb-intro-decoration {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  color: rgba(255, 255, 255, 0.09);
+}
+
+.fb-intro-content h2 {
+  margin: 19px 0;
+  color: var(--secondary, #3d1738);
+  font-size: clamp(28px, 3.5vw, 42px);
+  line-height: 1.25;
+}
+
+.fb-intro-content > p {
+  margin: 13px 0;
+  color: var(--text-secondary, #665568);
+  font-size: 15px;
+}
+
+.fb-intro-bottom {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.fb-intro-bottom span {
+  width: 45px;
+  height: 3px;
+  background: var(--accent, #d4a64a);
+}
+
+.fb-intro-bottom strong {
+  color: var(--primary, #6e1f61);
+  font-size: 10px;
+  letter-spacing: 1.2px;
+}
+
+/* BELIEFS */
+
+.fb-beliefs-section {
+  padding: 95px max(5%, calc((100% - 1160px) / 2));
+  background: #fff;
+}
+
+.fb-section-heading {
+  max-width: 720px;
+  margin-bottom: 55px;
+}
+
+.fb-section-heading h2 {
+  margin: 17px 0;
+  color: var(--secondary, #3d1738);
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.25;
+}
+
+.fb-section-heading > p {
+  color: var(--text-secondary, #665568);
+  font-size: 15px;
+}
+
+.fb-beliefs-list {
+  display: grid;
+  gap: 25px;
+}
+
+.fb-belief-row {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  min-height: 275px;
+  border: 1px solid var(--border, #e8dfe7);
+  background: var(--light-bg, #fcf9fc);
+}
+
+.fb-belief-row.reverse {
+  grid-template-columns: 1fr 260px;
+}
+
+.fb-belief-row.reverse .fb-belief-visual {
+  order: 2;
+}
+
+.fb-belief-row.reverse .fb-belief-copy {
+  order: 1;
+}
+
+.fb-belief-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+  overflow: hidden;
+  background: var(--primary-light, #f0e5ef);
+  color: var(--primary, #6e1f61);
+}
+
+.fb-belief-number {
+  position: absolute;
+  top: 18px;
+  left: 22px;
+  color: var(--primary, #6e1f61);
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.fb-belief-icon {
+  position: relative;
+  z-index: 1;
+  width: 95px;
+  height: 95px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(110, 31, 97, 0.23);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.62);
+}
+
+.fb-belief-watermark {
+  position: absolute;
+  right: 0;
+  bottom: -35px;
+  color: rgba(110, 31, 97, 0.06);
+  font-size: 150px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.fb-belief-copy {
+  align-self: center;
+  padding: 38px 45px;
+}
+
+.fb-belief-kicker {
+  color: var(--accent-dark, #a77c2e);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.fb-belief-copy h3 {
+  margin: 13px 0 19px;
+  color: var(--secondary, #3d1738);
+  font-size: 22px;
+  line-height: 1.4;
+}
+
+.fb-belief-copy p {
+  margin: 11px 0;
+  color: var(--text-secondary, #665568);
+  font-size: 14px;
+}
+
+.fb-belief-line {
+  width: 55px;
+  height: 3px;
+  margin-top: 22px;
+  background: var(--accent, #d4a64a);
+}
+
+/* DECLARATION */
+
+.fb-declaration-section {
+  padding: 95px 5%;
+  background:
+    linear-gradient(rgba(61, 23, 56, 0.96), rgba(61, 23, 56, 0.96)),
+    url("../../assets/images/banners/hero-banner.jpg") center/cover;
+  color: #fff;
+  text-align: center;
+}
+
+.fb-declaration-inner {
+  max-width: 850px;
+  margin: auto;
+}
+
+.fb-declaration-symbol {
+  width: 75px;
+  height: 75px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 25px;
+  border: 1px solid rgba(212, 166, 74, 0.5);
+  border-radius: 50%;
+  color: #e8c77f;
+}
+
+.fb-declaration-section .fb-section-label {
+  color: #e8c77f;
+}
+
+.fb-declaration-section h2 {
+  margin: 18px 0 30px;
+  font-size: clamp(32px, 4vw, 46px);
+}
+
+.fb-declaration-copy {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.fb-declaration-copy p {
+  margin: 15px 0;
+  color: rgba(255, 255, 255, 0.87);
+  font-size: 17px;
+}
+
+.fb-declaration-divider {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 17px;
+  margin: 35px 0;
+  color: #e8c77f;
+}
+
+.fb-declaration-divider span {
+  width: 65px;
+  height: 1px;
+  background: rgba(212, 166, 74, 0.6);
+}
+
+.fb-declaration-section h3 {
+  color: #f1d79c;
+  font-size: clamp(16px, 2vw, 21px);
+  line-height: 1.7;
+  letter-spacing: 1px;
+}
+
+/* PRAYER CONTACT */
+
+.fb-prayer-section {
+  padding: 90px max(5%, calc((100% - 1160px) / 2));
+  background: var(--primary-light, #f0e5ef);
+}
+
+.fb-prayer-heading {
+  max-width: 700px;
+  margin-bottom: 38px;
+}
+
+.fb-prayer-heading h2 {
+  margin: 15px 0;
+  color: var(--secondary, #3d1738);
+  font-size: clamp(30px, 4vw, 42px);
+}
+
+.fb-prayer-heading > p {
+  color: var(--text-secondary, #665568);
+}
+
+.fb-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.fb-contact-panel {
+  display: flex;
+  gap: 20px;
+  padding: 30px;
+  background: #fff;
+  border: 1px solid var(--border, #e8dfe7);
+  border-bottom: 4px solid var(--primary, #6e1f61);
+}
+
+.fb-contact-panel.whatsapp {
+  border-bottom-color: var(--accent, #d4a64a);
+}
+
+.fb-contact-icon {
+  flex: 0 0 52px;
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  background: var(--primary-light, #f0e5ef);
+  color: var(--primary, #6e1f61);
+}
+
+.fb-contact-panel.whatsapp .fb-contact-icon {
+  background: var(--accent-light, #fbf3e3);
+  color: #9a7025;
+}
+
+.fb-contact-content {
+  min-width: 0;
+  flex: 1;
+}
+
+.fb-contact-label {
+  color: var(--primary, #6e1f61);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.fb-contact-content h3 {
+  margin: 10px 0;
+  color: var(--secondary, #3d1738);
+  font-size: 19px;
+  line-height: 1.4;
+}
+
+.fb-contact-content > p {
+  margin: 0 0 17px;
+  color: var(--text-secondary, #665568);
+  font-size: 13px;
+}
+
+.fb-contact-numbers {
+  display: grid;
+  gap: 8px;
+}
+
+.fb-contact-numbers a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 11px 12px;
+  background: var(--light-bg, #fcf9fc);
+  color: var(--secondary, #3d1738);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.fb-contact-numbers a:hover {
+  background: var(--primary-light, #f0e5ef);
+  color: var(--primary, #6e1f61);
+}
+
+/* SCRIPTURES */
+
+.fb-scripture-section {
+  width: min(1160px, 90%);
+  margin: 0 auto;
+  padding: 100px 0;
+}
+
+.fb-scripture-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.fb-scripture-heading > div:first-child {
+  max-width: 720px;
+}
+
+.fb-scripture-heading h2 {
+  margin: 17px 0;
+  color: var(--secondary, #3d1738);
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.25;
+}
+
+.fb-scripture-heading p {
+  color: var(--text-secondary, #665568);
+}
+
+.fb-scripture-decoration {
+  width: 120px;
+  height: 120px;
+  flex: 0 0 120px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--border, #e8dfe7);
+  border-radius: 50%;
+  color: var(--primary, #6e1f61);
+}
+
+.fb-scripture-list {
+  border-top: 1px solid var(--border, #e8dfe7);
+}
+
+.fb-scripture-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 65px 1fr 30px;
+  gap: 20px;
+  align-items: start;
+  padding: 25px 15px;
+  border-bottom: 1px solid var(--border, #e8dfe7);
+  transition: background 0.2s ease;
+}
+
+.fb-scripture-item:hover {
+  background: #fff;
+}
+
+.fb-scripture-number {
+  color: var(--accent-dark, #a77c2e);
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.fb-scripture-text h3 {
+  margin: 0 0 8px;
+  color: var(--primary, #6e1f61);
+  font-size: 16px;
+}
+
+.fb-scripture-text p {
+  margin: 0;
+  color: var(--text-secondary, #665568);
+  font-size: 14px;
+}
+
+.fb-scripture-watermark {
+  color: rgba(110, 31, 97, 0.4);
+}
+
+/* JOIN US */
+
+.fb-join-section {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 45px;
+  align-items: start;
+  padding: 85px max(5%, calc((100% - 1000px) / 2));
+  background: #fff;
+}
+
+.fb-join-decoration {
+  width: 145px;
+  height: 145px;
+  display: grid;
+  place-items: center;
+  background: var(--primary-light, #f0e5ef);
+  color: var(--primary, #6e1f61);
+  border-radius: 50%;
+}
+
+.fb-join-content h2 {
+  margin: 16px 0 25px;
+  color: var(--secondary, #3d1738);
+  font-size: clamp(30px, 4vw, 42px);
+}
+
+.fb-join-content h3 {
+  color: var(--primary, #6e1f61);
+  font-size: 17px;
+}
+
+.fb-join-content > p {
+  color: var(--text-secondary, #665568);
+  font-size: 14px;
+}
+
+.fb-join-blessing {
+  margin-top: 25px;
+  padding: 20px 24px;
+  border-left: 4px solid var(--accent, #d4a64a);
+  background: var(--accent-light, #fbf3e3);
+  color: var(--secondary, #3d1738);
+  font-family: Georgia, serif;
+  font-size: 16px;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+/* FOUNDER */
+
+.fb-founder-section {
+  padding: 65px 20px 75px;
+  background: var(--secondary, #3d1738);
+  text-align: center;
+  color: #fff;
+}
+
+.fb-founder-icon {
+  width: 62px;
+  height: 62px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 20px;
+  border: 1px solid rgba(212, 166, 74, 0.5);
+  border-radius: 50%;
+  color: #e8c77f;
+}
+
+.fb-founder-section .fb-section-label {
+  color: #e8c77f;
+}
+
+.fb-founder-section h2 {
+  margin: 17px 0 5px;
+  font-size: clamp(30px, 4vw, 42px);
+}
+
+.fb-founder-section > p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.fb-founder-section h3 {
+  margin: 17px 0;
+  color: #e8c77f;
+  font-size: 16px;
+}
+
+.fb-founder-line {
+  width: 65px;
+  height: 3px;
+  margin: 25px auto 0;
+  background: var(--accent, #d4a64a);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .fb-intro-section {
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 30px;
+  }
+
+  .fb-intro-side {
+    min-height: 320px;
+    padding: 30px;
+  }
+
+  .fb-belief-row,
+  .fb-belief-row.reverse {
+    grid-template-columns: 190px 1fr;
+  }
+
+  .fb-belief-copy {
+    padding: 30px;
+  }
+
+  .fb-contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .fb-hero {
+    min-height: 370px;
+  }
+
+  .fb-hero-content {
+    padding: 65px 0;
+  }
+
+  .fb-hero h1 {
+    font-size: 40px;
+  }
+
+  .fb-hero-content > p {
+    font-size: 15px;
+  }
+
+  .fb-intro-section {
+    grid-template-columns: 1fr;
+    padding: 65px 0;
+    gap: 30px;
+  }
+
+  .fb-intro-side {
+    min-height: 210px;
+  }
+
+  .fb-intro-number.large {
+    font-size: 58px;
+  }
+
+  .fb-beliefs-section {
+    padding: 65px 5%;
+  }
+
+  .fb-belief-row,
+  .fb-belief-row.reverse {
+    grid-template-columns: 1fr;
+  }
+
+  .fb-belief-row.reverse .fb-belief-visual,
+  .fb-belief-row.reverse .fb-belief-copy {
+    order: initial;
+  }
+
+  .fb-belief-visual {
+    min-height: 175px;
+  }
+
+  .fb-belief-icon {
+    width: 75px;
+    height: 75px;
+  }
+
+  .fb-belief-copy {
+    padding: 28px 23px;
+  }
+
+  .fb-belief-copy h3 {
+    font-size: 19px;
+  }
+
+  .fb-declaration-section {
+    padding: 65px 6%;
+  }
+
+  .fb-declaration-copy p {
+    font-size: 15px;
+  }
+
+  .fb-prayer-section {
+    padding: 65px 5%;
+  }
+
+  .fb-contact-panel {
+    flex-direction: column;
+    padding: 23px;
+  }
+
+  .fb-scripture-section {
+    padding: 65px 0;
+  }
+
+  .fb-scripture-heading {
+    align-items: flex-start;
+  }
+
+  .fb-scripture-decoration {
+    display: none;
+  }
+
+  .fb-scripture-item {
+    grid-template-columns: 42px 1fr;
+    gap: 12px;
+    padding: 22px 5px;
+  }
+
+  .fb-scripture-watermark {
+    display: none;
+  }
+
+  .fb-join-section {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 65px 6%;
+  }
+
+  .fb-join-decoration {
+    width: 95px;
+    height: 95px;
+  }
+
+  .fb-join-decoration svg {
+    width: 48px;
+  }
+}

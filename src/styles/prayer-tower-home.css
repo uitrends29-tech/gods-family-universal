@@ -1,0 +1,236 @@
+﻿
+.prayer-home-section {
+  background: #6e1f61;
+  padding: 100px 0;
+  overflow: hidden;
+}
+
+.prayer-home-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 75px;
+}
+
+.prayer-home-image-wrapper {
+  position: relative;
+  min-height: 510px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.prayer-home-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.prayer-home-image-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    0deg,
+    rgba(61, 23, 56, 0.88),
+    rgba(61, 23, 56, 0.05) 75%
+  );
+}
+
+.prayer-home-cross {
+  position: absolute;
+  top: 35px;
+  right: 35px;
+  width: 75px;
+  height: 110px;
+  object-fit: contain;
+  opacity: 0.9;
+}
+
+.prayer-home-image-text {
+  position: absolute;
+  bottom: 35px;
+  left: 35px;
+  right: 25px;
+  color: #ffffff;
+}
+
+.prayer-home-image-text svg {
+  color: #e34a69;
+  margin-bottom: 15px;
+}
+
+.prayer-home-image-text h3 {
+  font-family: var(--font-heading);
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.prayer-home-image-text p {
+  color: #e0e5ec;
+  font-size: 14px;
+}
+
+.prayer-home-content {
+  color: #ffffff;
+}
+
+.prayer-home-eyebrow {
+  color: #e34a69;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  display: inline-block;
+  margin-bottom: 17px;
+}
+
+.prayer-home-content h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(32px, 4vw, 43px);
+  line-height: 1.25;
+  margin-bottom: 22px;
+}
+
+.prayer-home-content h2 span {
+  color: #e34a69;
+}
+
+.prayer-home-description {
+  color: #c5ced9;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 28px;
+}
+
+.prayer-home-features {
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+  margin-bottom: 30px;
+}
+
+.prayer-home-features div {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #e8edf4;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.prayer-home-features svg {
+  flex-shrink: 0;
+  color: #e34a69;
+}
+
+.prayer-home-contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 20px;
+  padding: 22px;
+  background: rgba(255, 255, 255, 0.07);
+  border-left: 3px solid #d4a64a;
+  margin-bottom: 28px;
+}
+
+.prayer-home-contact > span {
+  grid-column: 1 / -1;
+  color: #e34a69;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+}
+
+.prayer-home-contact a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.prayer-home-contact a svg {
+  color: #e34a69;
+  flex-shrink: 0;
+}
+
+.prayer-home-contact a:hover {
+  color: #e34a69;
+}
+
+.prayer-home-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 25px;
+  background: #d4a64a;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.prayer-home-button:hover {
+  background: #ffffff;
+  color: #6e1f61;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 900px) {
+  .prayer-home-container {
+    gap: 40px;
+  }
+
+  .prayer-home-image-wrapper {
+    min-height: 430px;
+  }
+}
+
+@media (max-width: 768px) {
+  .prayer-home-section {
+    padding: 65px 0;
+  }
+
+  .prayer-home-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .prayer-home-image-wrapper {
+    min-height: 420px;
+  }
+}
+
+@media (max-width: 480px) {
+  .prayer-home-image-wrapper {
+    min-height: 340px;
+  }
+
+  .prayer-home-image-text {
+    left: 22px;
+    bottom: 25px;
+  }
+
+  .prayer-home-image-text h3 {
+    font-size: 22px;
+  }
+
+  .prayer-home-cross {
+    width: 55px;
+    height: 85px;
+    top: 20px;
+    right: 20px;
+  }
+
+  .prayer-home-contact {
+    grid-template-columns: 1fr;
+  }
+
+  .prayer-home-contact > span {
+    grid-column: auto;
+  }
+}

@@ -1,0 +1,1187 @@
+
+/* =========================================
+   SOUL WINNING PAGE
+========================================= */
+
+.soul-winning-page {
+  overflow: hidden;
+  background: #fcf9fc;
+  color: #281d29;
+}
+
+.soul-winning-page * {
+  box-sizing: border-box;
+}
+
+.soul-winning-page section {
+  position: relative;
+}
+
+.soul-winning-page a {
+  text-decoration: none;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.soul-hero {
+  min-height: 470px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  padding: 90px 7%;
+  color: #fff;
+  text-align: center;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(212, 166, 74, 0.16), transparent 28%),
+    radial-gradient(circle at 85% 80%, rgba(255, 255, 255, 0.08), transparent 30%),
+    linear-gradient(125deg, #281329, #6e1f61 55%, #3d1738);
+}
+
+.soul-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 950px;
+}
+
+.soul-hero-overline {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: #e8c77f;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.soul-hero h1 {
+  margin: 0 0 20px;
+  color: #fff;
+  font-size: clamp(38px, 5.5vw, 66px);
+  line-height: 1.12;
+  font-weight: 800;
+}
+
+.soul-hero-cross {
+  display: flex;
+  justify-content: center;
+  margin: 0 auto 20px;
+  color: #e4bb68;
+}
+
+.soul-hero-verse {
+  max-width: 760px;
+  margin: 0 auto 14px;
+  color: #f8edf7;
+  font-size: 19px;
+  line-height: 1.8;
+  font-style: italic;
+}
+
+.soul-hero-welcome {
+  margin: 0 auto 28px;
+  color: #e8dce8;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.soul-hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 27px;
+  border: 1px solid #e2bd72;
+  border-radius: 4px;
+  color: #351b34;
+  background: #e2bd72;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.soul-hero-button:hover {
+  color: #fff;
+  background: transparent;
+  transform: translateY(-3px);
+}
+
+.soul-hero-circle {
+  position: absolute;
+  border: 1px solid rgba(226, 189, 114, 0.2);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.soul-hero-circle-one {
+  width: 360px;
+  height: 360px;
+  top: -150px;
+  left: -120px;
+}
+
+.soul-hero-circle-two {
+  width: 480px;
+  height: 480px;
+  right: -210px;
+  bottom: -260px;
+}
+
+.soul-hero-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: linear-gradient(90deg, transparent, #d4a64a, transparent);
+}
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.soul-introduction {
+  display: grid;
+  grid-template-columns: 0.8fr 1.7fr;
+  gap: 55px;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+  padding: 90px 30px;
+}
+
+.soul-intro-aside {
+  min-height: 310px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 35px;
+  border-radius: 8px;
+  color: #fff;
+  text-align: center;
+  background: linear-gradient(145deg, #6e1f61, #3d1738);
+  box-shadow: 0 15px 35px rgba(61, 23, 56, 0.14);
+}
+
+.soul-intro-aside svg {
+  margin-bottom: 22px;
+  color: #e2bd72;
+}
+
+.soul-intro-aside h3 {
+  margin: 0 0 12px;
+  color: #fff;
+  font-size: 25px;
+}
+
+.soul-intro-aside p {
+  margin: 0;
+  color: #f0e4ef;
+  line-height: 1.8;
+}
+
+.soul-intro-content h2 {
+  margin: 0 0 22px;
+  color: #3d1738;
+  font-size: clamp(28px, 3vw, 39px);
+  line-height: 1.25;
+}
+
+.soul-kicker {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #a77b2e;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.soul-intro-content p {
+  margin: 0 0 16px;
+  color: #665568;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.soul-intro-highlight {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-left: 4px solid #d4a64a;
+  border-radius: 0 5px 5px 0;
+  color: #4a2a48;
+  background: #f2eaf1;
+  font-weight: 600;
+  line-height: 1.8;
+}
+
+/* =========================================
+   VISION
+========================================= */
+
+.soul-vision {
+  padding: 65px 25px;
+  background: #f2eaf1;
+}
+
+.soul-vision-inner {
+  max-width: 1080px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin: auto;
+}
+
+.soul-vision-icon {
+  flex: 0 0 100px;
+  width: 100px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #fff;
+  background: #6e1f61;
+  box-shadow: 0 10px 25px rgba(110, 31, 97, 0.18);
+}
+
+.soul-vision-content h2 {
+  margin: 0 0 12px;
+  color: #3d1738;
+  font-size: 30px;
+}
+
+.soul-vision-content p {
+  margin: 0;
+  color: #665568;
+  line-height: 1.9;
+}
+
+/* =========================================
+   MISSION
+========================================= */
+
+.soul-mission {
+  max-width: 1200px;
+  margin: auto;
+  padding: 90px 30px;
+}
+
+.soul-section-heading {
+  max-width: 760px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.soul-section-heading .soul-kicker {
+  margin-bottom: 12px;
+}
+
+.soul-section-heading h2 {
+  margin: 0 0 15px;
+  color: #3d1738;
+  font-size: clamp(28px, 3.5vw, 40px);
+}
+
+.soul-section-heading p {
+  margin: 0;
+  color: #665568;
+  line-height: 1.8;
+}
+
+.soul-mission-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.soul-mission-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 23px;
+  border: 1px solid #e8dfe7;
+  border-radius: 7px;
+  background: #fff;
+  transition: 0.3s ease;
+}
+
+.soul-mission-item:hover {
+  border-color: #d4a64a;
+  box-shadow: 0 12px 25px rgba(61, 23, 56, 0.08);
+  transform: translateY(-4px);
+}
+
+.soul-mission-item svg {
+  flex: 0 0 auto;
+  color: #a77b2e;
+}
+
+.soul-mission-item p {
+  margin: 0;
+  color: #514253;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+/* =========================================
+   PRAYER CONTACT BANDS
+========================================= */
+
+.soul-prayer-band {
+  padding: 65px 30px;
+  color: #fff;
+  background: linear-gradient(120deg, #3d1738, #6e1f61);
+}
+
+.soul-prayer-band-heading {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.soul-prayer-band-heading h2 {
+  margin: 0 0 10px;
+  color: #fff;
+  font-size: 30px;
+}
+
+.soul-prayer-band-heading p {
+  margin: 0;
+  color: #eaddea;
+  line-height: 1.8;
+}
+
+.soul-prayer-band-grid {
+  max-width: 1100px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin: auto;
+}
+
+.soul-prayer-contact {
+  padding: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 7px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.soul-prayer-contact-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  color: #f2d28f;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.soul-whatsapp-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.soul-whatsapp-list a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 4px;
+  color: #fff;
+  font-size: 13px;
+  transition: 0.3s ease;
+}
+
+.soul-whatsapp-list a:hover {
+  border-color: #d4a64a;
+  color: #f2d28f;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* =========================================
+   MESSAGE OF SALVATION
+========================================= */
+
+.soul-salvation {
+  max-width: 1150px;
+  margin: auto;
+  padding: 90px 30px;
+}
+
+.soul-salvation-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.soul-salvation-item {
+  display: flex;
+  gap: 20px;
+  padding: 25px;
+  border: 1px solid #e8dfe7;
+  border-radius: 7px;
+  background: #fff;
+}
+
+.soul-salvation-number {
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #fff;
+  background: #6e1f61;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.soul-salvation-content h3 {
+  margin: 0 0 10px;
+  color: #3d1738;
+  font-size: 19px;
+}
+
+.soul-salvation-content p {
+  margin: 0;
+  color: #665568;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.soul-salvation-line {
+  width: 45px;
+  height: 3px;
+  margin-top: 15px;
+  background: #d4a64a;
+}
+
+/* =========================================
+   ACTIVITIES
+========================================= */
+
+.soul-activities {
+  padding: 90px 30px;
+  background: #f2eaf1;
+}
+
+.soul-activities-grid {
+  max-width: 1150px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin: auto;
+}
+
+.soul-activity-card {
+  min-height: 220px;
+  padding: 27px 22px;
+  border: 1px solid #e8dfe7;
+  border-radius: 7px;
+  background: #fff;
+  transition: 0.3s ease;
+}
+
+.soul-activity-card:hover {
+  border-color: #d4a64a;
+  box-shadow: 0 12px 25px rgba(61, 23, 56, 0.09);
+  transform: translateY(-5px);
+}
+
+.soul-activity-card-top {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  color: #fff;
+  background: #6e1f61;
+}
+
+.soul-activity-card h3 {
+  margin: 0 0 12px;
+  color: #3d1738;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.soul-activity-card p {
+  margin: 0;
+  color: #665568;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.soul-activity-bottom-line {
+  width: 38px;
+  height: 3px;
+  margin-top: 20px;
+  background: #d4a64a;
+}
+
+/* =========================================
+   IMPORTANCE
+========================================= */
+
+.soul-importance {
+  max-width: 1100px;
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  margin: auto;
+  padding: 85px 30px;
+}
+
+.soul-importance-mark {
+  flex: 0 0 125px;
+  width: 125px;
+  height: 125px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #fff;
+  background: #6e1f61;
+}
+
+.soul-importance-content h2 {
+  margin: 0 0 18px;
+  color: #3d1738;
+  font-size: 32px;
+}
+
+.soul-importance-content p {
+  margin: 0 0 13px;
+  color: #665568;
+  line-height: 1.9;
+}
+
+/* =========================================
+   LIGHT PRAYER CONTACT BAND
+========================================= */
+
+.soul-prayer-band-light {
+  color: #3d1738;
+  background: #f2eaf1;
+}
+
+.soul-prayer-band-light .soul-prayer-band-heading h2 {
+  color: #3d1738;
+}
+
+.soul-prayer-band-light .soul-prayer-band-heading p {
+  color: #665568;
+}
+
+.soul-prayer-band-light .soul-prayer-contact {
+  border-color: #e8dfe7;
+  background: #fff;
+}
+
+.soul-prayer-band-light .soul-prayer-contact-title {
+  color: #6e1f61;
+}
+
+.soul-prayer-band-light .soul-whatsapp-list a {
+  border-color: #e8dfe7;
+  color: #4a2a48;
+}
+
+.soul-prayer-band-light .soul-whatsapp-list a:hover {
+  border-color: #6e1f61;
+  color: #6e1f61;
+  background: #f8f2f7;
+}
+
+/* =========================================
+   BIBLE SCRIPTURES
+========================================= */
+
+.soul-scriptures {
+  padding: 90px 30px;
+}
+
+.soul-scriptures-heading {
+  max-width: 750px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.soul-scriptures-heading h2 {
+  margin: 0 0 12px;
+  color: #3d1738;
+  font-size: clamp(28px, 3vw, 40px);
+}
+
+.soul-scriptures-heading p {
+  margin: 0;
+  color: #665568;
+  line-height: 1.8;
+}
+
+.soul-scriptures-grid {
+  max-width: 1150px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin: auto;
+}
+
+.soul-scripture-card {
+  position: relative;
+  padding: 25px 25px 23px 70px;
+  border: 1px solid #e8dfe7;
+  border-radius: 6px;
+  background: #fff;
+  transition: 0.3s ease;
+}
+
+.soul-scripture-card:hover {
+  border-color: #d4a64a;
+  box-shadow: 0 8px 22px rgba(61, 23, 56, 0.07);
+}
+
+.soul-scripture-number {
+  position: absolute;
+  top: 24px;
+  left: 20px;
+  color: #a77b2e;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.soul-scripture-card p {
+  margin: 0 0 15px;
+  color: #514253;
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.soul-scripture-version {
+  color: #6e1f61;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+/* =========================================
+   PERSONAL INVITATION
+========================================= */
+
+.soul-invitation {
+  padding: 80px 30px;
+  color: #fff;
+  text-align: center;
+  background: linear-gradient(125deg, #3d1738, #6e1f61);
+}
+
+.soul-invitation-inner {
+  max-width: 850px;
+  margin: auto;
+}
+
+.soul-invitation-symbol {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+  color: #e2bd72;
+}
+
+.soul-invitation h2 {
+  margin: 0 0 20px;
+  color: #fff;
+  font-size: clamp(28px, 4vw, 42px);
+}
+
+.soul-invitation p {
+  margin: 0 0 17px;
+  color: #f0e4ef;
+  line-height: 1.9;
+}
+
+.soul-invitation-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+  padding: 14px 26px;
+  border-radius: 4px;
+  color: #351b34;
+  background: #e2bd72;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.soul-invitation-button:hover {
+  color: #fff;
+  background: #9b7436;
+  transform: translateY(-3px);
+}
+
+/* =========================================
+   JOIN HANDS
+========================================= */
+
+.soul-join {
+  max-width: 1050px;
+  margin: auto;
+  padding: 90px 30px;
+  text-align: center;
+}
+
+.soul-join-heading {
+  margin-bottom: 25px;
+}
+
+.soul-join-heading h2 {
+  margin: 0;
+  color: #3d1738;
+  font-size: clamp(28px, 3vw, 38px);
+}
+
+.soul-join-content p {
+  margin: 0 0 17px;
+  color: #665568;
+  line-height: 1.9;
+}
+
+.soul-join-quote {
+  max-width: 800px;
+  margin: 30px auto 0;
+  padding: 25px;
+  border-top: 2px solid #d4a64a;
+  border-bottom: 2px solid #d4a64a;
+  color: #6e1f61;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+/* =========================================
+   CONTACT
+========================================= */
+
+.soul-contact {
+  padding: 85px 30px;
+  background: #f2eaf1;
+}
+
+.soul-contact-heading {
+  margin-bottom: 35px;
+  text-align: center;
+}
+
+.soul-contact-heading h2 {
+  margin: 0 0 12px;
+  color: #3d1738;
+  font-size: clamp(28px, 3vw, 38px);
+}
+
+.soul-contact-heading p {
+  margin: 0;
+  color: #665568;
+  line-height: 1.8;
+}
+
+.soul-contact-card {
+  max-width: 850px;
+  margin: auto;
+  padding: 35px;
+  border: 1px solid #e8dfe7;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 12px 30px rgba(61, 23, 56, 0.06);
+}
+
+.soul-contact-founder {
+  text-align: center;
+}
+
+.soul-contact-founder h3 {
+  margin: 0 0 8px;
+  color: #3d1738;
+  font-size: 24px;
+}
+
+.soul-contact-founder p {
+  margin: 5px 0;
+  color: #665568;
+  line-height: 1.7;
+}
+
+.soul-contact-divider {
+  width: 65px;
+  height: 3px;
+  margin: 25px auto;
+  background: #d4a64a;
+}
+
+.soul-contact-subheading {
+  margin: 0 0 15px;
+  color: #3d1738;
+  font-size: 19px;
+  text-align: center;
+}
+
+.soul-email-heading {
+  margin: 22px 0 12px;
+  color: #6e1f61;
+  font-size: 15px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.soul-email-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.soul-email-list a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 15px;
+  border: 1px solid #e8dfe7;
+  border-radius: 4px;
+  color: #6e1f61;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.soul-email-list a:hover {
+  border-color: #d4a64a;
+  background: #f8f2f7;
+}
+
+/* =========================================
+   SUPPORT
+========================================= */
+
+.soul-support {
+  max-width: 1050px;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin: auto;
+  padding: 75px 30px;
+}
+
+.soul-support-icon {
+  flex: 0 0 85px;
+  width: 85px;
+  height: 85px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #fff;
+  background: #6e1f61;
+}
+
+.soul-support-content h2 {
+  margin: 0 0 12px;
+  color: #3d1738;
+  font-size: 28px;
+}
+
+.soul-support-content p {
+  margin: 0;
+  color: #665568;
+  line-height: 1.9;
+}
+
+/* =========================================
+   CLOSING
+========================================= */
+
+.soul-closing {
+  padding: 75px 25px;
+  color: #fff;
+  text-align: center;
+  background: #3d1738;
+}
+
+.soul-closing-tagline {
+  margin: 0 0 20px;
+  color: #e2bd72;
+  font-size: clamp(20px, 3vw, 28px);
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.soul-closing p {
+  max-width: 850px;
+  margin: 0 auto 15px;
+  color: #f0e4ef;
+  line-height: 1.9;
+}
+
+.soul-closing-divider {
+  width: 70px;
+  height: 3px;
+  margin: 28px auto;
+  background: #d4a64a;
+}
+
+.soul-founder-signature {
+  margin-top: 25px;
+}
+
+.soul-founder-signature strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #fff;
+  font-size: 19px;
+}
+
+.soul-founder-signature span {
+  display: block;
+  margin-top: 5px;
+  color: #e8c77f;
+  font-size: 13px;
+}
+
+.soul-closing-amen {
+  margin-top: 25px !important;
+  color: #e2bd72 !important;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1024px) {
+  .soul-mission-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .soul-activities-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .soul-introduction {
+    gap: 35px;
+  }
+}
+
+@media (max-width: 768px) {
+  .soul-hero {
+    min-height: 400px;
+    padding: 75px 22px;
+  }
+
+  .soul-hero-verse {
+    font-size: 16px;
+  }
+
+  .soul-introduction {
+    grid-template-columns: 1fr;
+    padding: 65px 22px;
+  }
+
+  .soul-intro-aside {
+    min-height: 230px;
+  }
+
+  .soul-vision-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .soul-mission,
+  .soul-salvation,
+  .soul-scriptures {
+    padding: 65px 20px;
+  }
+
+  .soul-prayer-band,
+  .soul-activities,
+  .soul-contact {
+    padding: 60px 20px;
+  }
+
+  .soul-prayer-band-grid,
+  .soul-salvation-list,
+  .soul-scriptures-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .soul-importance {
+    flex-direction: column;
+    text-align: center;
+    padding: 65px 22px;
+  }
+
+  .soul-join {
+    padding: 65px 22px;
+  }
+
+  .soul-support {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 22px;
+  }
+}
+
+@media (max-width: 520px) {
+  .soul-hero h1 {
+    font-size: 37px;
+  }
+
+  .soul-hero-overline {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+  .soul-mission-grid,
+  .soul-activities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .soul-mission-item {
+    padding: 19px;
+  }
+
+  .soul-salvation-item {
+    gap: 14px;
+    padding: 19px;
+  }
+
+  .soul-salvation-number {
+    flex-basis: 40px;
+    width: 40px;
+    height: 40px;
+  }
+
+  .soul-scripture-card {
+    padding: 22px 18px 20px 58px;
+  }
+
+  .soul-scripture-number {
+    left: 16px;
+  }
+
+  .soul-contact-card {
+    padding: 25px 18px;
+  }
+
+  .soul-email-list {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .soul-email-list a {
+    justify-content: center;
+    overflow-wrap: anywhere;
+  }
+
+  .soul-join-quote {
+    font-size: 17px;
+  }
+}
+
+
+/* Contact section visibility and layout fix */
+
+.soul-contact-card {
+  display: block;
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  overflow: visible;
+}
+
+.soul-contact-founder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.soul-contact-founder svg {
+  flex-shrink: 0;
+  color: #6e1f61;
+}
+
+.soul-contact-subheading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.soul-contact-subheading svg {
+  flex-shrink: 0;
+  color: #6e1f61;
+}
+
+.soul-email-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.soul-email-list a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 12px 16px;
+  border: 1px solid #e8dfe7;
+  border-radius: 5px;
+  color: #6e1f61 !important;
+  background: #fcf9fc;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  opacity: 1;
+  visibility: visible;
+  text-decoration: none;
+}
+
+.soul-email-list a:hover {
+  color: #3d1738 !important;
+  border-color: #d4a64a;
+  background: #f2eaf1;
+}
+
+.soul-phone-list a {
+  min-width: 190px;
+}
+
+.soul-email-heading {
+  margin-top: 30px;
+}
+
+@media (max-width: 520px) {
+  .soul-contact-card {
+    padding: 25px 15px;
+  }
+
+  .soul-email-list {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .soul-email-list a {
+    width: 100%;
+    text-align: center;
+  }
+}

@@ -1,0 +1,941 @@
+
+/* =========================================
+   PRAYER TOWER PAGE
+========================================= */
+
+.prayer-tower-page {
+  background: var(--bg, #F7F3F7);
+  color: var(--text-primary, #281D29);
+  overflow: hidden;
+}
+
+.prayer-tower-page .section-padding {
+  padding: 90px 7%;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.prayer-tower-hero {
+  min-height: 490px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(30, 12, 29, 0.88),
+      rgba(61, 23, 56, 0.72),
+      rgba(61, 23, 56, 0.35)
+    ),
+    url("../../assets/images/banners/hero-banner.jpg") center 45% / cover
+      no-repeat;
+}
+
+.prayer-tower-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(61, 23, 56, 0.3),
+    transparent 65%
+  );
+}
+
+.prayer-tower-hero-content {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 1000px);
+  padding: 85px 25px;
+  text-align: center;
+  color: #fff;
+}
+
+.prayer-tower-eyebrow {
+  display: inline-block;
+  color: #F2CE83;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 22px;
+}
+
+.prayer-tower-hero h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(36px, 5.2vw, 66px);
+  line-height: 1.13;
+  font-weight: 700;
+  margin: 0 auto 18px;
+  max-width: 900px;
+}
+
+.prayer-tower-hero-content > p {
+  color: rgba(255, 255, 255, 0.91);
+  font-size: clamp(16px, 2vw, 21px);
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.prayer-tower-hero-verse {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: 35px auto 0;
+  color: #F6D99D;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+.prayer-tower-hero-verse svg {
+  flex-shrink: 0;
+}
+
+.prayer-tower-hero-verse strong {
+  color: #fff;
+  font-style: normal;
+}
+
+/* =========================================
+   WELCOME
+========================================= */
+
+.prayer-tower-welcome {
+  background: #fff;
+}
+
+.prayer-tower-welcome-inner {
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+.prayer-tower-welcome-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--primary, #6E1F61);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+  margin-bottom: 23px;
+}
+
+.prayer-tower-welcome-label svg {
+  color: var(--accent, #D4A64A);
+}
+
+.prayer-tower-welcome-heading h2 {
+  max-width: 750px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(30px, 4vw, 45px);
+  line-height: 1.2;
+  color: var(--secondary, #3D1738);
+  margin: 0;
+}
+
+.prayer-tower-welcome-heading h2 span {
+  color: var(--primary, #6E1F61);
+}
+
+.prayer-tower-gold-line {
+  width: 85px;
+  height: 4px;
+  background: var(--accent, #D4A64A);
+  margin: 24px 0 30px;
+  border-radius: 10px;
+}
+
+.prayer-tower-welcome-copy {
+  max-width: 1000px;
+}
+
+.prayer-tower-welcome-copy p {
+  color: var(--text-secondary, #665568);
+  font-size: 16px;
+  line-height: 1.95;
+  margin: 0 0 17px;
+}
+
+/* =========================================
+   COMMON SECTION HEADING
+========================================= */
+
+.prayer-tower-section-heading {
+  max-width: 760px;
+  margin: 0 auto 50px;
+  text-align: center;
+}
+
+.prayer-tower-section-heading > span,
+.prayer-tower-services-intro > span,
+.prayer-tower-address-content > span,
+.prayer-tower-support > span {
+  display: block;
+  color: var(--primary, #6E1F61);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.prayer-tower-section-heading h2,
+.prayer-tower-services-intro h2,
+.prayer-tower-address-content > h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--secondary, #3D1738);
+  font-size: clamp(30px, 4vw, 42px);
+  line-height: 1.2;
+  margin: 0 0 17px;
+}
+
+.prayer-tower-section-heading > p,
+.prayer-tower-services-intro > p {
+  color: var(--text-secondary, #665568);
+  font-size: 15px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* =========================================
+   PRAYER CATEGORIES
+========================================= */
+
+.prayer-tower-categories {
+  background: var(--bg, #F7F3F7);
+}
+
+.prayer-tower-category-grid {
+  max-width: 1250px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 23px;
+}
+
+.prayer-tower-category-card {
+  min-height: 220px;
+  padding: 27px 27px 25px;
+  background: #fff;
+  border: 1px solid var(--border, #E8DFE7);
+  border-radius: 13px;
+  box-shadow: 0 7px 25px rgba(61, 23, 56, 0.045);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.prayer-tower-category-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(110, 31, 97, 0.35);
+  box-shadow: 0 14px 32px rgba(61, 23, 56, 0.1);
+}
+
+.prayer-tower-category-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 21px;
+}
+
+.prayer-tower-category-number {
+  color: #B6A7B5;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.prayer-tower-category-icon {
+  width: 49px;
+  height: 49px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  color: var(--primary, #6E1F61);
+  background: var(--primary-light, #F0E5EF);
+}
+
+.prayer-tower-category-card h3 {
+  color: var(--secondary, #3D1738);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  line-height: 1.4;
+  margin: 0 0 11px;
+}
+
+.prayer-tower-category-card p {
+  color: var(--text-secondary, #665568);
+  font-size: 14px;
+  line-height: 1.75;
+  margin: 0;
+}
+
+/* =========================================
+   24/7 PRAYER CONTACT
+========================================= */
+
+.prayer-tower-contact-section {
+  background: #fff;
+}
+
+.prayer-tower-contact-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.prayer-tower-contact-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 32px;
+  background: var(--light-bg, #FCF9FC);
+  border: 1px solid var(--border, #E8DFE7);
+  border-radius: 13px;
+}
+
+.prayer-tower-contact-icon {
+  width: 55px;
+  height: 55px;
+  min-width: 55px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--primary, #6E1F61);
+  color: #fff;
+  border-radius: 12px;
+}
+
+.prayer-tower-contact-icon svg {
+  width: 25px;
+  height: 25px;
+}
+
+.prayer-tower-contact-info {
+  min-width: 0;
+  flex: 1;
+}
+
+.prayer-tower-contact-info h3 {
+  color: var(--secondary, #3D1738);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  margin: 1px 0 8px;
+}
+
+.prayer-tower-contact-info > p {
+  color: var(--text-secondary, #665568);
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0 0 16px;
+}
+
+.prayer-tower-number-list {
+  display: grid;
+  gap: 9px;
+}
+
+.prayer-tower-number-list a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  color: var(--primary, #6E1F61);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border, #E8DFE7);
+  transition: color 0.2s ease;
+}
+
+.prayer-tower-number-list a:hover {
+  color: var(--accent, #D4A64A);
+}
+
+/* =========================================
+   PRAYER SERVICES
+========================================= */
+
+.prayer-tower-services {
+  background: var(--bg, #F7F3F7);
+}
+
+.prayer-tower-services-intro {
+  max-width: 780px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.prayer-tower-services-content {
+  max-width: 1050px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px 35px;
+}
+
+.prayer-tower-service-item {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 17px 19px;
+  background: #fff;
+  border: 1px solid var(--border, #E8DFE7);
+  border-radius: 8px;
+}
+
+.prayer-tower-service-item > span {
+  color: var(--accent, #D4A64A);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.prayer-tower-service-item p {
+  color: var(--text-primary, #281D29);
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.prayer-tower-services-note {
+  max-width: 1050px;
+  margin: 35px auto 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 25px 28px;
+  background: var(--primary-light, #F0E5EF);
+  border-left: 4px solid var(--primary, #6E1F61);
+  border-radius: 5px;
+}
+
+.prayer-tower-services-note svg {
+  color: var(--primary, #6E1F61);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.prayer-tower-services-note p {
+  color: var(--text-secondary, #665568);
+  font-size: 14px;
+  line-height: 1.85;
+  margin: 0;
+}
+
+/* =========================================
+   HEARTFELT APPEAL
+========================================= */
+
+.prayer-tower-appeal {
+  background:
+    linear-gradient(
+      120deg,
+      rgba(61, 23, 56, 0.97),
+      rgba(110, 31, 97, 0.94)
+    );
+  color: #fff;
+}
+
+.prayer-tower-appeal-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.prayer-tower-appeal-icon {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 22px;
+  color: #F2CE83;
+  border: 1px solid rgba(242, 206, 131, 0.55);
+  border-radius: 50%;
+}
+
+.prayer-tower-appeal-inner > span {
+  color: #F2CE83;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.prayer-tower-appeal-inner > h2 {
+  max-width: 750px;
+  margin: 18px auto 25px;
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.25;
+}
+
+.prayer-tower-appeal-inner > p {
+  max-width: 900px;
+  margin: 0 auto 17px;
+  color: rgba(255, 255, 255, 0.87);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.prayer-tower-appeal-contact {
+  margin-top: 38px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  text-align: left;
+}
+
+.prayer-tower-appeal-contact .prayer-tower-contact-card {
+  background: rgba(255, 255, 255, 0.09);
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+.prayer-tower-appeal-contact .prayer-tower-contact-icon {
+  color: var(--secondary, #3D1738);
+  background: #F2CE83;
+}
+
+.prayer-tower-appeal-contact .prayer-tower-contact-info h3,
+.prayer-tower-appeal-contact .prayer-tower-number-list a {
+  color: #fff;
+}
+
+.prayer-tower-appeal-contact .prayer-tower-contact-info > p {
+  color: rgba(255, 255, 255, 0.76);
+}
+
+.prayer-tower-appeal-contact .prayer-tower-number-list a {
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.prayer-tower-appeal-contact .prayer-tower-number-list a:hover {
+  color: #F2CE83;
+}
+
+/* =========================================
+   BIBLE VERSES
+========================================= */
+
+.prayer-tower-bible {
+  background: #fff;
+}
+
+.prayer-tower-bible-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.prayer-tower-bible-card {
+  position: relative;
+  padding: 28px 29px;
+  background: var(--light-bg, #FCF9FC);
+  border: 1px solid var(--border, #E8DFE7);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.prayer-tower-bible-number {
+  position: absolute;
+  top: 10px;
+  right: 17px;
+  color: rgba(110, 31, 97, 0.09);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 55px;
+  font-weight: 700;
+}
+
+.prayer-tower-bible-card > svg {
+  color: var(--accent, #D4A64A);
+  margin-bottom: 14px;
+}
+
+.prayer-tower-bible-card h3 {
+  position: relative;
+  color: var(--primary, #6E1F61);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  margin: 0 0 13px;
+}
+
+.prayer-tower-bible-card p {
+  position: relative;
+  color: var(--text-secondary, #665568);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 15px;
+  font-style: italic;
+  line-height: 1.85;
+  margin: 0;
+}
+
+/* =========================================
+   CONTACT ADDRESS
+========================================= */
+
+.prayer-tower-address-section {
+  background: var(--bg, #F7F3F7);
+}
+
+.prayer-tower-address-content {
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+.prayer-tower-address-content > h2 {
+  margin-bottom: 35px;
+}
+
+.prayer-tower-address-details {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 23px 0;
+  border-bottom: 1px solid var(--border, #E8DFE7);
+}
+
+.prayer-tower-address-details > svg {
+  flex-shrink: 0;
+  color: var(--primary, #6E1F61);
+  margin-top: 3px;
+}
+
+.prayer-tower-address-details h3 {
+  color: var(--secondary, #3D1738);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  margin: 0 0 10px;
+}
+
+.prayer-tower-address-details p,
+.prayer-tower-address-details a {
+  display: block;
+  color: var(--text-secondary, #665568);
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0;
+  text-decoration: none;
+}
+
+.prayer-tower-address-details a:hover {
+  color: var(--primary, #6E1F61);
+}
+
+/* =========================================
+   SUPPORT MINISTRY
+========================================= */
+
+.prayer-tower-support {
+  background: #fff;
+  text-align: center;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.prayer-tower-support-icon {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 22px;
+  color: var(--primary, #6E1F61);
+  background: var(--primary-light, #F0E5EF);
+  border-radius: 50%;
+}
+
+.prayer-tower-support > h2 {
+  max-width: 760px;
+  margin: 0 auto 22px;
+  color: var(--secondary, #3D1738);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(29px, 4vw, 41px);
+  line-height: 1.25;
+}
+
+.prayer-tower-support > p {
+  max-width: 850px;
+  margin: 0 auto 16px;
+  color: var(--text-secondary, #665568);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* =========================================
+   CLOSING
+========================================= */
+
+.prayer-tower-closing {
+  padding: 75px 7%;
+  background:
+    linear-gradient(
+      120deg,
+      rgba(39, 15, 37, 0.97),
+      rgba(61, 23, 56, 0.96)
+    );
+  text-align: center;
+  color: #fff;
+}
+
+.prayer-tower-closing-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.prayer-tower-closing-content > svg {
+  color: #F2CE83;
+  margin-bottom: 18px;
+}
+
+.prayer-tower-closing-content > h2 {
+  color: #F2CE83;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(29px, 4vw, 43px);
+  margin: 0 0 14px;
+}
+
+.prayer-tower-closing-content > h3 {
+  color: #fff;
+  font-size: 15px;
+  letter-spacing: 1.5px;
+  margin: 0 0 25px;
+}
+
+.prayer-tower-closing-motto {
+  color: #F2CE83;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 21px;
+  font-style: italic;
+  margin: 0 0 18px;
+}
+
+.prayer-tower-closing-statement {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.9;
+  letter-spacing: 1.3px;
+}
+
+.prayer-tower-closing-divider {
+  width: 75px;
+  height: 2px;
+  background: #D4A64A;
+  margin: 30px auto;
+}
+
+.prayer-tower-closing-content > strong,
+.prayer-tower-closing-content > span {
+  display: block;
+}
+
+.prayer-tower-closing-content > strong {
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  margin-bottom: 7px;
+}
+
+.prayer-tower-closing-content > span {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1024px) {
+  .prayer-tower-page .section-padding {
+    padding: 75px 5%;
+  }
+
+  .prayer-tower-category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .prayer-tower-contact-card {
+    padding: 25px 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .prayer-tower-page .section-padding {
+    padding: 60px 6%;
+  }
+
+  .prayer-tower-hero {
+    min-height: 430px;
+  }
+
+  .prayer-tower-hero-content {
+    padding: 65px 20px;
+  }
+
+  .prayer-tower-hero h1 {
+    font-size: clamp(34px, 8vw, 49px);
+  }
+
+  .prayer-tower-hero-verse {
+    font-size: 14px;
+    align-items: flex-start;
+  }
+
+  .prayer-tower-category-grid {
+    gap: 16px;
+  }
+
+  .prayer-tower-category-card {
+    padding: 22px;
+    min-height: 215px;
+  }
+
+  .prayer-tower-contact-grid,
+  .prayer-tower-appeal-contact {
+    grid-template-columns: 1fr;
+  }
+
+  .prayer-tower-services-content {
+    grid-template-columns: 1fr;
+    gap: 11px;
+  }
+
+  .prayer-tower-bible-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .prayer-tower-section-heading {
+    margin-bottom: 35px;
+  }
+}
+
+@media (max-width: 520px) {
+  .prayer-tower-page .section-padding {
+    padding: 48px 5%;
+  }
+
+  .prayer-tower-hero {
+    min-height: 390px;
+  }
+
+  .prayer-tower-eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .prayer-tower-hero h1 {
+    font-size: 34px;
+  }
+
+  .prayer-tower-hero-content > p {
+    font-size: 15px;
+  }
+
+  .prayer-tower-hero-verse {
+    gap: 8px;
+    font-size: 13px;
+  }
+
+  .prayer-tower-welcome-heading h2,
+  .prayer-tower-section-heading h2,
+  .prayer-tower-services-intro h2,
+  .prayer-tower-address-content > h2 {
+    font-size: 30px;
+  }
+
+  .prayer-tower-welcome-copy p {
+    font-size: 14px;
+    line-height: 1.85;
+  }
+
+  .prayer-tower-category-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .prayer-tower-category-card {
+    min-height: auto;
+  }
+
+  .prayer-tower-contact-card {
+    gap: 13px;
+    padding: 21px 15px;
+  }
+
+  .prayer-tower-contact-icon {
+    width: 43px;
+    height: 43px;
+    min-width: 43px;
+  }
+
+  .prayer-tower-contact-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .prayer-tower-contact-info h3 {
+    font-size: 17px;
+  }
+
+  .prayer-tower-number-list a {
+    font-size: 13px;
+  }
+
+  .prayer-tower-service-item {
+    padding: 15px;
+    gap: 12px;
+  }
+
+  .prayer-tower-services-note {
+    padding: 20px 16px;
+    gap: 12px;
+  }
+
+  .prayer-tower-services-note p {
+    font-size: 13px;
+  }
+
+  .prayer-tower-bible-card {
+    padding: 23px 20px;
+  }
+
+  .prayer-tower-bible-card p {
+    font-size: 14px;
+  }
+
+  .prayer-tower-address-details {
+    gap: 13px;
+  }
+
+  .prayer-tower-address-details h3 {
+    font-size: 16px;
+  }
+
+  .prayer-tower-address-details p,
+  .prayer-tower-address-details a {
+    font-size: 13px;
+  }
+
+  .prayer-tower-closing {
+    padding: 55px 6%;
+  }
+
+  .prayer-tower-closing-motto {
+    font-size: 18px;
+  }
+
+  .prayer-tower-closing-statement {
+    font-size: 11px;
+  }
+}

@@ -1,0 +1,40 @@
+import Hero from "../components/home/Hero";
+import WelcomeSection from "../components/home/WelcomeSection";
+import MinistriesSection from "../components/home/MinistriesSection";
+import PrayerTowerSection from "../components/home/PrayerTowerSection";
+import FounderSection from "../components/home/FounderSection";
+import BibleVerseSection from "../components/home/BibleVerseSection";
+import DonationSection from "../components/home/DonationSection";
+import HeartfeltMessageSection from "../components/home/HeartfeltMessageSection";
+import MinistryIntroductionSection from "../components/home/MinistryIntroductionSection";
+import PrayerTowerIntroductionSection from "../components/home/PrayerTowerIntroductionSection";
+import PrayerSupportContact from "../components/home/PrayerSupportContact";
+import OnlinePrayerTowerSection from "../components/home/OnlinePrayerTowerSection";
+import FamilyInvitationSection from "../components/home/FamilyInvitationSection";
+import BibleVersesListSection from "../components/home/BibleVersesListSection";
+import DonationInvitationSection from "../components/home/DonationInvitationSection";
+
+function Home() {
+  return (
+    <>
+      <Hero />
+      <WelcomeSection />
+      <HeartfeltMessageSection />
+      <MinistryIntroductionSection />
+      <PrayerTowerIntroductionSection />
+      <MinistriesSection />
+      <PrayerTowerSection />
+      <PrayerSupportContact />
+      <OnlinePrayerTowerSection />
+      <FamilyInvitationSection />
+      {/* <PrayerTowerLocationSection /> */}
+      <FounderSection />
+      <BibleVerseSection />
+      <BibleVersesListSection />
+      <DonationInvitationSection />
+      <DonationSection />
+    </>
+  );
+}
+
+export default Home;

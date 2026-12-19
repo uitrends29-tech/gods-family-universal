@@ -1,0 +1,718 @@
+
+/* =========================================
+   MISSION STATEMENT PAGE
+========================================= */
+
+.mission-statement-page {
+  background: var(--bg, #f7f3f7);
+  color: var(--text-primary, #281d29);
+  overflow: hidden;
+}
+
+.mission-statement-page p {
+  line-height: 1.85;
+}
+
+.ms-hero {
+  min-height: 440px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(40, 15, 39, 0.94), rgba(61, 23, 56, 0.76)),
+    url("../../assets/images/banners/hero-banner.jpg") center/cover no-repeat;
+  color: #fff;
+}
+
+.ms-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(40, 15, 39, 0.25), transparent);
+}
+
+.ms-hero-content {
+  position: relative;
+  z-index: 1;
+  width: min(1160px, 90%);
+  margin: 0 auto;
+  padding: 85px 0;
+}
+
+.ms-eyebrow,
+.ms-section-kicker,
+.ms-small-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--accent, #d4a64a);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.ms-eyebrow span {
+  width: 32px;
+  height: 1px;
+  background: var(--accent, #d4a64a);
+}
+
+.ms-hero h1 {
+  max-width: 750px;
+  margin: 22px 0 16px;
+  font-size: clamp(42px, 6vw, 68px);
+  line-height: 1.08;
+  font-weight: 800;
+}
+
+.ms-hero-content > p {
+  max-width: 720px;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 18px;
+}
+
+.ms-hero-reference {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 22px;
+  padding: 11px 17px;
+  border: 1px solid rgba(212, 166, 74, 0.55);
+  border-radius: 4px;
+  color: #f4d99e;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* MAIN MISSION */
+
+.ms-main-section {
+  width: min(1160px, 90%);
+  margin: 0 auto;
+  padding: 95px 0 100px;
+}
+
+.ms-section-kicker {
+  color: var(--primary, #6e1f61);
+}
+
+.ms-main-heading {
+  max-width: 800px;
+  margin: 22px 0 50px;
+}
+
+.ms-main-heading h2 {
+  margin: 0;
+  font-size: clamp(30px, 4vw, 47px);
+  line-height: 1.25;
+  color: var(--secondary, #3d1738);
+}
+
+.ms-main-heading h2 span {
+  color: var(--primary, #6e1f61);
+}
+
+.ms-heading-line {
+  width: 95px;
+  height: 4px;
+  margin-top: 25px;
+  background: var(--accent, #d4a64a);
+}
+
+.ms-compassion-layout {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 55px;
+  align-items: stretch;
+}
+
+.ms-compassion-quote {
+  position: relative;
+  min-height: 340px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 48px;
+  overflow: hidden;
+  background: var(--secondary, #3d1738);
+  color: #fff;
+}
+
+.ms-quote-mark {
+  position: absolute;
+  top: 8px;
+  left: 35px;
+  color: var(--accent, #d4a64a);
+  font-family: Georgia, serif;
+  font-size: 100px;
+  line-height: 1;
+  opacity: 0.8;
+}
+
+.ms-compassion-quote p {
+  position: relative;
+  z-index: 1;
+  margin: 30px 0 25px;
+  font-family: Georgia, serif;
+  font-size: 20px;
+  line-height: 1.7;
+  font-style: italic;
+}
+
+.ms-quote-reference {
+  color: #e8c77f;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.ms-quote-decoration {
+  position: absolute;
+  right: 20px;
+  bottom: 15px;
+  color: rgba(255, 255, 255, 0.08);
+}
+
+.ms-compassion-text {
+  align-self: center;
+}
+
+.ms-small-label {
+  color: var(--primary, #6e1f61);
+  font-size: 11px;
+}
+
+.ms-compassion-text h3 {
+  margin: 18px 0;
+  color: var(--secondary, #3d1738);
+  font-size: clamp(25px, 3vw, 34px);
+  line-height: 1.35;
+}
+
+.ms-compassion-text p {
+  margin: 14px 0;
+  color: var(--text-secondary, #665568);
+  font-size: 15px;
+}
+
+/* UNIVERSAL FAMILY */
+
+.ms-universal-section {
+  padding: 95px max(5%, calc((100% - 1160px) / 2));
+  background: #fff;
+}
+
+.ms-universal-intro {
+  max-width: 760px;
+  margin: 0 auto 60px;
+  text-align: center;
+}
+
+.ms-universal-icon {
+  width: 70px;
+  height: 70px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 24px;
+  border-radius: 50%;
+  background: var(--primary-light, #f0e5ef);
+  color: var(--primary, #6e1f61);
+}
+
+.ms-universal-intro .ms-small-label {
+  justify-content: center;
+}
+
+.ms-universal-intro h2 {
+  margin: 15px 0;
+  color: var(--secondary, #3d1738);
+  font-size: clamp(30px, 4vw, 43px);
+}
+
+.ms-universal-intro > p {
+  color: var(--text-secondary, #665568);
+  font-size: 16px;
+}
+
+.ms-universal-content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--border, #e8dfe7);
+  border-bottom: 1px solid var(--border, #e8dfe7);
+}
+
+.ms-universal-statement {
+  padding: 35px 30px;
+  border-right: 1px solid var(--border, #e8dfe7);
+}
+
+.ms-universal-statement:last-child {
+  border-right: 0;
+}
+
+.ms-universal-number {
+  display: block;
+  margin-bottom: 23px;
+  color: var(--accent, #d4a64a);
+  font-size: 34px;
+  font-weight: 800;
+}
+
+.ms-universal-statement h3 {
+  min-height: 55px;
+  margin: 0 0 15px;
+  color: var(--secondary, #3d1738);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.ms-universal-statement p {
+  margin: 0;
+  color: var(--text-secondary, #665568);
+  font-size: 14px;
+}
+
+.ms-universal-highlight {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  max-width: 850px;
+  margin: 55px auto 0;
+  padding: 25px 35px;
+  background: var(--primary-light, #f0e5ef);
+  color: var(--primary, #6e1f61);
+  border-left: 4px solid var(--accent, #d4a64a);
+}
+
+.ms-universal-highlight p {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* SCRIPTURES */
+
+.ms-scripture-section {
+  width: min(1160px, 90%);
+  margin: 0 auto;
+  padding: 100px 0;
+}
+
+.ms-scripture-heading {
+  max-width: 720px;
+  margin-bottom: 45px;
+}
+
+.ms-scripture-heading h2 {
+  margin: 17px 0;
+  color: var(--secondary, #3d1738);
+  font-size: clamp(30px, 4vw, 42px);
+  line-height: 1.25;
+}
+
+.ms-scripture-heading > p {
+  color: var(--text-secondary, #665568);
+}
+
+.ms-scripture-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.ms-scripture-card {
+  position: relative;
+  min-height: 245px;
+  padding: 28px 25px 32px;
+  background: #fff;
+  border: 1px solid var(--border, #e8dfe7);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.ms-scripture-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px rgba(61, 23, 56, 0.09);
+}
+
+.ms-scripture-index {
+  position: absolute;
+  top: 20px;
+  right: 22px;
+  color: rgba(110, 31, 97, 0.12);
+  font-size: 36px;
+  font-weight: 800;
+}
+
+.ms-scripture-icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 20px;
+  background: var(--accent-light, #fbf3e3);
+  color: var(--primary, #6e1f61);
+}
+
+.ms-scripture-card h3 {
+  margin: 0 0 12px;
+  color: var(--primary, #6e1f61);
+  font-size: 16px;
+}
+
+.ms-scripture-card p {
+  margin: 0;
+  color: var(--text-secondary, #665568);
+  font-size: 14px;
+}
+
+.ms-scripture-bottom-line {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 55px;
+  height: 3px;
+  background: var(--accent, #d4a64a);
+}
+
+/* PRAYER SUPPORT */
+
+.ms-prayer-section {
+  padding: 90px max(5%, calc((100% - 1160px) / 2));
+  background: var(--secondary, #3d1738);
+  color: #fff;
+}
+
+.ms-prayer-heading {
+  max-width: 760px;
+  margin-bottom: 42px;
+}
+
+.ms-prayer-heading .ms-section-kicker {
+  color: #e8c77f;
+}
+
+.ms-prayer-heading h2 {
+  margin: 17px 0;
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.25;
+}
+
+.ms-prayer-heading > p {
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 15px;
+}
+
+.ms-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.ms-contact-panel {
+  display: flex;
+  gap: 20px;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.17);
+}
+
+.ms-contact-icon {
+  flex: 0 0 52px;
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  background: rgba(212, 166, 74, 0.17);
+  color: #e8c77f;
+}
+
+.ms-contact-content {
+  min-width: 0;
+  flex: 1;
+}
+
+.ms-contact-label {
+  color: #e8c77f;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.ms-contact-content h3 {
+  margin: 10px 0;
+  color: #fff;
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+.ms-contact-content > p {
+  margin: 0 0 18px;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 13px;
+}
+
+.ms-contact-numbers {
+  display: grid;
+  gap: 9px;
+}
+
+.ms-contact-numbers a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.ms-contact-numbers a:hover {
+  background: rgba(212, 166, 74, 0.2);
+}
+
+/* YOUTUBE */
+
+.ms-youtube-section {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 35px;
+  align-items: start;
+  width: min(1000px, 90%);
+  margin: 0 auto;
+  padding: 95px 0;
+}
+
+.ms-youtube-icon {
+  width: 85px;
+  height: 85px;
+  display: grid;
+  place-items: center;
+  background: var(--primary-light, #f0e5ef);
+  color: var(--primary, #6e1f61);
+  border-radius: 50%;
+}
+
+.ms-youtube-content h2 {
+  margin: 14px 0;
+  color: var(--secondary, #3d1738);
+  font-size: clamp(28px, 3.5vw, 38px);
+}
+
+.ms-youtube-content > p {
+  color: var(--text-secondary, #665568);
+}
+
+.ms-youtube-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.ms-youtube-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 17px;
+  background: #fff;
+  border: 1px solid var(--border, #e8dfe7);
+}
+
+.ms-youtube-item > span {
+  color: var(--accent, #d4a64a);
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.ms-youtube-item strong {
+  flex: 1;
+  color: var(--secondary, #3d1738);
+  font-size: 13px;
+}
+
+.ms-youtube-item svg {
+  color: var(--primary, #6e1f61);
+}
+
+/* FOUNDER */
+
+.ms-founder-section {
+  padding: 75px 20px 80px;
+  background: var(--primary-light, #f0e5ef);
+  text-align: center;
+}
+
+.ms-founder-symbol {
+  width: 65px;
+  height: 65px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 20px;
+  background: var(--secondary, #3d1738);
+  color: #e8c77f;
+  border-radius: 50%;
+}
+
+.ms-founder-section .ms-small-label {
+  justify-content: center;
+}
+
+.ms-founder-section h2 {
+  margin: 17px 0 5px;
+  color: var(--secondary, #3d1738);
+  font-size: clamp(30px, 4vw, 42px);
+}
+
+.ms-founder-section > p {
+  margin: 0;
+  color: var(--text-secondary, #665568);
+  font-weight: 600;
+}
+
+.ms-founder-section h3 {
+  margin: 18px 0;
+  color: var(--primary, #6e1f61);
+  font-size: 17px;
+}
+
+.ms-founder-line {
+  width: 65px;
+  height: 3px;
+  margin: 25px auto;
+  background: var(--accent, #d4a64a);
+}
+
+.ms-founder-caption {
+  color: var(--secondary, #3d1738);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .ms-compassion-layout {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+
+  .ms-compassion-quote {
+    padding: 35px;
+  }
+
+  .ms-universal-content {
+    grid-template-columns: 1fr;
+  }
+
+  .ms-universal-statement {
+    border-right: 0;
+    border-bottom: 1px solid var(--border, #e8dfe7);
+  }
+
+  .ms-universal-statement:last-child {
+    border-bottom: 0;
+  }
+
+  .ms-universal-statement h3 {
+    min-height: auto;
+  }
+
+  .ms-scripture-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ms-contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .ms-hero {
+    min-height: 380px;
+  }
+
+  .ms-hero-content {
+    padding: 65px 0;
+  }
+
+  .ms-hero h1 {
+    font-size: 40px;
+  }
+
+  .ms-hero-content > p {
+    font-size: 15px;
+  }
+
+  .ms-main-section,
+  .ms-scripture-section {
+    padding: 65px 0;
+  }
+
+  .ms-compassion-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .ms-compassion-quote {
+    min-height: 280px;
+    padding: 35px 28px;
+  }
+
+  .ms-compassion-quote p {
+    font-size: 18px;
+  }
+
+  .ms-universal-section {
+    padding: 65px 5%;
+  }
+
+  .ms-universal-statement {
+    padding: 28px 18px;
+  }
+
+  .ms-universal-highlight {
+    align-items: flex-start;
+    padding: 22px;
+  }
+
+  .ms-universal-highlight p {
+    font-size: 17px;
+  }
+
+  .ms-scripture-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ms-scripture-card {
+    min-height: auto;
+  }
+
+  .ms-prayer-section {
+    padding: 65px 5%;
+  }
+
+  .ms-contact-panel {
+    flex-direction: column;
+    padding: 23px;
+  }
+
+  .ms-youtube-section {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding: 65px 0;
+  }
+
+  .ms-youtube-list {
+    grid-template-columns: 1fr;
+  }
+
+  .ms-founder-section {
+    padding: 60px 20px;
+  }
+}

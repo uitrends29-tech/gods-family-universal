@@ -1,0 +1,1212 @@
+
+/* =========================================
+   PRAYER AND COUNSELLING PAGE
+========================================= */
+
+.prayer-counseling-page {
+  background: #F7F3F7;
+  color: #281D29;
+  overflow: hidden;
+}
+
+.prayer-counseling-page .counseling-section {
+  padding: 82px 7%;
+}
+
+.prayer-counseling-page p {
+  overflow-wrap: break-word;
+}
+
+/* HERO */
+
+.counseling-hero {
+  min-height: 470px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    linear-gradient(
+      110deg,
+      rgba(39, 15, 37, 0.94),
+      rgba(61, 23, 56, 0.82),
+      rgba(61, 23, 56, 0.5)
+    ),
+    url("../../assets/images/banners/hero-banner.jpg") center 45% / cover
+      no-repeat;
+}
+
+.counseling-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(110, 31, 97, 0.2),
+    transparent 65%
+  );
+}
+
+.counseling-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 1050px;
+  padding: 85px 25px;
+  text-align: center;
+  color: #fff;
+}
+
+.counseling-eyebrow {
+  display: inline-block;
+  color: #F2CE83;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  margin-bottom: 23px;
+}
+
+.counseling-hero h1 {
+  margin: 0 auto 18px;
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(36px, 5.3vw, 63px);
+  line-height: 1.15;
+}
+
+.counseling-hero-content > p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: clamp(15px, 2vw, 20px);
+  line-height: 1.7;
+  margin: 0;
+}
+
+.counseling-hero-verse {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 32px auto 12px;
+  color: #F2CE83;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+.counseling-hero-verse svg {
+  flex-shrink: 0;
+}
+
+.counseling-hero-content > strong {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+/* COMMON HEADING */
+
+.counseling-section-heading {
+  max-width: 790px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.counseling-section-heading > span,
+.counseling-vision-heading > span,
+.counseling-how-heading > span,
+.counseling-invitation-inner > span,
+.counseling-contact-details-heading > span,
+.counseling-support-inner > span,
+.counseling-closing-inner > span {
+  display: block;
+  color: #6E1F61;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 13px;
+}
+
+.counseling-section-heading h2,
+.counseling-vision-heading h2,
+.counseling-how-heading h2,
+.counseling-invitation-inner h2,
+.counseling-contact-details-heading h2,
+.counseling-support-inner h2 {
+  color: #3D1738;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(29px, 4vw, 42px);
+  line-height: 1.25;
+  margin: 0 0 17px;
+}
+
+.counseling-section-heading > p {
+  color: #665568;
+  font-size: 14px;
+  line-height: 1.85;
+  margin: 0;
+}
+
+.counseling-gold-line {
+  width: 75px;
+  height: 4px;
+  margin: 22px 0 27px;
+  background: #D4A64A;
+  border-radius: 10px;
+}
+
+/* INTRODUCTION */
+
+.counseling-introduction {
+  background: #fff;
+}
+
+.counseling-intro-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.counseling-intro-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #6E1F61;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  margin-bottom: 22px;
+}
+
+.counseling-intro-label svg {
+  color: #D4A64A;
+}
+
+.counseling-intro-heading h2 {
+  max-width: 850px;
+  color: #3D1738;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(31px, 4vw, 45px);
+  line-height: 1.25;
+  margin: 0;
+}
+
+.counseling-intro-heading h2 span {
+  color: #6E1F61;
+}
+
+.counseling-intro-copy {
+  max-width: 1000px;
+}
+
+.counseling-intro-copy p {
+  color: #665568;
+  font-size: 15px;
+  line-height: 1.95;
+  margin: 0 0 17px;
+}
+
+.counseling-welcome-note {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 30px;
+  padding: 22px 25px;
+  background: #F0E5EF;
+  border-left: 4px solid #D4A64A;
+  border-radius: 7px;
+}
+
+.counseling-welcome-note svg {
+  color: #6E1F61;
+  flex-shrink: 0;
+}
+
+.counseling-welcome-note p {
+  color: #3D1738;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  font-style: italic;
+  font-weight: 600;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* VISION AND MISSION */
+
+.counseling-vision {
+  background: #F7F3F7;
+}
+
+.counseling-vision-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 55px;
+  align-items: start;
+}
+
+.counseling-vision-heading {
+  position: sticky;
+  top: 110px;
+}
+
+.counseling-vision-heading h2 {
+  font-size: clamp(30px, 3.5vw, 39px);
+}
+
+.counseling-vision-heading > p {
+  color: #665568;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0 0 17px;
+}
+
+.counseling-vision-list {
+  padding: 30px;
+  background: #fff;
+  border: 1px solid #E8DFE7;
+  border-radius: 11px;
+  box-shadow: 0 8px 25px rgba(61, 23, 56, 0.045);
+}
+
+.counseling-vision-list h3 {
+  color: #6E1F61;
+  font-size: 13px;
+  letter-spacing: 1px;
+  margin: 0 0 20px;
+}
+
+.counseling-vision-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 13px 0;
+  border-bottom: 1px solid #E8DFE7;
+}
+
+.counseling-vision-item:last-child {
+  border-bottom: 0;
+}
+
+.counseling-vision-item > span {
+  min-width: 31px;
+  color: #D4A64A;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.counseling-vision-item p {
+  color: #665568;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* CONTACT PANELS */
+
+.counseling-contact-section {
+  background: #fff;
+}
+
+.counseling-contact-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.counseling-contact-panel {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 30px;
+  background: #FCF9FC;
+  border: 1px solid #E8DFE7;
+  border-radius: 11px;
+  box-shadow: 0 7px 22px rgba(61, 23, 56, 0.045);
+}
+
+.counseling-contact-icon {
+  width: 55px;
+  height: 55px;
+  min-width: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  border-radius: 12px;
+}
+
+.counseling-contact-icon.whatsapp-icon {
+  background: #6E1F61;
+}
+
+.counseling-contact-icon.phone-icon {
+  background: #3D1738;
+}
+
+.counseling-contact-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.counseling-contact-content h3 {
+  color: #3D1738;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  line-height: 1.4;
+  margin: 0 0 8px;
+}
+
+.counseling-contact-content > p {
+  color: #665568;
+  font-size: 13px;
+  line-height: 1.65;
+  margin: 0 0 17px;
+}
+
+.counseling-number-list {
+  display: grid;
+  gap: 9px;
+}
+
+.counseling-number-list a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 8px;
+  color: #6E1F61;
+  border-bottom: 1px solid #E8DFE7;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.counseling-number-list a:hover {
+  color: #D4A64A;
+}
+
+/* COUNSELLING AREAS */
+
+.counseling-areas {
+  background: #F7F3F7;
+}
+
+.counseling-areas-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.counseling-area-card {
+  padding: 26px 28px;
+  background: #fff;
+  border: 1px solid #E8DFE7;
+  border-radius: 10px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.counseling-area-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(110, 31, 97, 0.35);
+  box-shadow: 0 12px 27px rgba(61, 23, 56, 0.08);
+}
+
+.counseling-area-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.counseling-area-number {
+  color: #B8A8B6;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.counseling-area-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6E1F61;
+  background: #F0E5EF;
+  border-radius: 10px;
+}
+
+.counseling-area-card h3 {
+  color: #3D1738;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  line-height: 1.4;
+  margin: 0 0 11px;
+}
+
+.counseling-area-card p {
+  color: #665568;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* CONTACT STRIP */
+
+.counseling-contact-strip {
+  background: linear-gradient(115deg, #3D1738, #6E1F61);
+  color: #fff;
+}
+
+.counseling-contact-strip-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.counseling-contact-strip-inner > div:first-child > span {
+  color: #F2CE83;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.counseling-contact-strip-inner h2 {
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(27px, 3.5vw, 38px);
+  line-height: 1.25;
+  margin: 13px 0;
+}
+
+.counseling-contact-strip-inner p {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.counseling-strip-numbers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.counseling-strip-numbers a {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px 12px;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.counseling-strip-numbers a:hover {
+  color: #3D1738;
+  background: #F2CE83;
+}
+
+/* BIBLE VERSES */
+
+.counseling-bible {
+  background: #fff;
+}
+
+.counseling-kjv-label {
+  display: inline-block !important;
+  margin-top: 17px !important;
+  padding: 7px 13px;
+  color: #6E1F61 !important;
+  background: #F0E5EF;
+  border-radius: 20px;
+  font-size: 10px !important;
+  letter-spacing: 1.3px;
+}
+
+.counseling-bible-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.counseling-bible-card {
+  padding: 27px 29px;
+  background: #FCF9FC;
+  border: 1px solid #E8DFE7;
+  border-radius: 10px;
+}
+
+.counseling-bible-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 17px;
+}
+
+.counseling-bible-card-top > span {
+  color: #B7A7B5;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.counseling-bible-card-top svg {
+  color: #D4A64A;
+}
+
+.counseling-bible-card h3 {
+  color: #6E1F61;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  margin: 0 0 12px;
+}
+
+.counseling-bible-card p {
+  color: #665568;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.9;
+  margin: 0;
+}
+
+/* HOW TO RECEIVE COUNSELLING */
+
+.counseling-how {
+  background: #F7F3F7;
+}
+
+.counseling-how-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.counseling-how-heading {
+  max-width: 750px;
+  margin-bottom: 40px;
+}
+
+.counseling-how-heading > p {
+  color: #665568;
+  font-size: 14px;
+  line-height: 1.85;
+  margin: 0;
+}
+
+.counseling-how-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 28px;
+  align-items: stretch;
+}
+
+.counseling-steps {
+  display: grid;
+  gap: 13px;
+}
+
+.counseling-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 17px 20px;
+  background: #fff;
+  border: 1px solid #E8DFE7;
+  border-radius: 8px;
+}
+
+.counseling-step > span {
+  width: 37px;
+  height: 37px;
+  min-width: 37px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6E1F61;
+  background: #F0E5EF;
+  border-radius: 50%;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+}
+
+.counseling-step p {
+  color: #665568;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 6px 0 0;
+}
+
+.counseling-how-side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 35px 28px;
+  color: #fff;
+  background: #3D1738;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.counseling-how-side-icon {
+  width: 68px;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #F2CE83;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+.counseling-how-side h3 {
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 24px;
+  line-height: 1.35;
+  margin: 0 0 15px;
+}
+
+.counseling-how-side > p {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.counseling-how-platforms {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.counseling-how-platforms span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 13px;
+  color: #F2CE83;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.counseling-privacy-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  margin-top: 24px;
+  padding: 17px 20px;
+  background: #FBF3E3;
+  border-left: 4px solid #D4A64A;
+  border-radius: 6px;
+}
+
+.counseling-privacy-note svg {
+  color: #956A16;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.counseling-privacy-note p {
+  color: #665568;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* HEARTFELT INVITATION */
+
+.counseling-invitation {
+  background: #fff;
+}
+
+.counseling-invitation-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.counseling-invitation-icon,
+.counseling-support-icon {
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 22px;
+  color: #6E1F61;
+  background: #F0E5EF;
+  border-radius: 50%;
+}
+
+.counseling-invitation-copy {
+  margin-top: 25px;
+  text-align: left;
+}
+
+.counseling-invitation-copy p {
+  color: #665568;
+  font-size: 15px;
+  line-height: 1.9;
+  margin: 0 0 17px;
+}
+
+.counseling-invitation-copy .counseling-invitation-highlight {
+  color: #6E1F61;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 21px;
+  font-weight: 700;
+  text-align: center;
+  margin: 25px 0;
+}
+
+.counseling-invite-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  margin-top: 18px;
+  padding: 14px 23px;
+  color: #fff;
+  background: #6E1F61;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.counseling-invite-link:hover {
+  color: #fff;
+  background: #3D1738;
+}
+
+/* CONTACT DETAILS */
+
+.counseling-contact-details {
+  background: #F7F3F7;
+}
+
+.counseling-contact-details-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.counseling-contact-details-heading {
+  margin-bottom: 35px;
+}
+
+.counseling-contact-details-heading > p {
+  color: #665568;
+  font-size: 15px;
+  margin: 0 0 8px;
+}
+
+.counseling-contact-details-heading > strong {
+  color: #6E1F61;
+  font-size: 14px;
+}
+
+.counseling-details-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.counseling-detail-card {
+  padding: 28px 24px;
+  background: #fff;
+  border: 1px solid #E8DFE7;
+  border-radius: 10px;
+}
+
+.counseling-detail-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 17px;
+  color: #6E1F61;
+  background: #F0E5EF;
+  border-radius: 10px;
+}
+
+.counseling-detail-card h3 {
+  color: #3D1738;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  margin: 0 0 17px;
+}
+
+.counseling-detail-card > a {
+  display: block;
+  color: #665568;
+  font-size: 13px;
+  line-height: 1.9;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.counseling-detail-card > a:hover {
+  color: #6E1F61;
+}
+
+.counseling-detail-card > p {
+  color: #665568;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0 0 15px;
+}
+
+.counseling-detail-card > .counseling-whatsapp-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  padding: 10px 13px;
+  color: #fff;
+  background: #6E1F61;
+  border-radius: 5px;
+  font-weight: 700;
+}
+
+/* SUPPORT */
+
+.counseling-support {
+  background: #fff;
+  text-align: center;
+}
+
+.counseling-support-inner {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.counseling-support-inner > p {
+  color: #665568;
+  font-size: 15px;
+  line-height: 1.9;
+  margin: 0 auto 17px;
+}
+
+.counseling-support-inner blockquote {
+  margin: 32px 0 0;
+  padding: 25px 30px;
+  color: #3D1738;
+  background: #FBF3E3;
+  border-left: 4px solid #D4A64A;
+  border-radius: 7px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  font-style: italic;
+  line-height: 1.8;
+}
+
+.counseling-support-inner blockquote strong {
+  display: block;
+  margin-top: 12px;
+  color: #6E1F61;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  letter-spacing: 1px;
+}
+
+/* CLOSING */
+
+.counseling-closing {
+  padding: 75px 7%;
+  color: #fff;
+  background: linear-gradient(120deg, #281329, #3D1738 60%, #6E1F61);
+  text-align: center;
+}
+
+.counseling-closing-inner {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.counseling-closing-icon {
+  color: #F2CE83;
+  margin-bottom: 17px;
+}
+
+.counseling-closing-inner > span {
+  color: #F2CE83;
+}
+
+.counseling-closing-inner > h2 {
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(27px, 4vw, 39px);
+  line-height: 1.4;
+  margin: 0 auto 20px;
+}
+
+.counseling-closing-inner > h3 {
+  color: #F2CE83;
+  font-size: 14px;
+  letter-spacing: 1px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.counseling-closing-divider {
+  width: 75px;
+  height: 2px;
+  margin: 28px auto;
+  background: #D4A64A;
+}
+
+.counseling-closing-inner > p {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0 auto 14px;
+}
+
+.counseling-closing-amen {
+  color: #F2CE83;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 23px;
+  font-style: italic;
+  margin: 25px 0;
+}
+
+.counseling-closing-founder {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-top: 30px;
+}
+
+.counseling-closing-founder strong {
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 21px;
+}
+
+.counseling-closing-founder span {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1024px) {
+  .prayer-counseling-page .counseling-section {
+    padding: 70px 5%;
+  }
+
+  .counseling-vision-inner {
+    gap: 30px;
+  }
+
+  .counseling-contact-panel {
+    padding: 24px 19px;
+  }
+
+  .counseling-details-grid {
+    gap: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .prayer-counseling-page .counseling-section {
+    padding: 58px 6%;
+  }
+
+  .counseling-hero {
+    min-height: 420px;
+  }
+
+  .counseling-hero-content {
+    padding: 65px 20px;
+  }
+
+  .counseling-hero h1 {
+    font-size: clamp(34px, 8vw, 48px);
+  }
+
+  .counseling-hero-verse {
+    font-size: 13px;
+  }
+
+  .counseling-vision-inner {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .counseling-vision-heading {
+    position: static;
+  }
+
+  .counseling-contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .counseling-contact-strip-inner {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .counseling-how-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .counseling-details-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .prayer-counseling-page .counseling-section {
+    padding: 48px 5%;
+  }
+
+  .counseling-hero {
+    min-height: 390px;
+  }
+
+  .counseling-eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+  }
+
+  .counseling-hero h1 {
+    font-size: 33px;
+  }
+
+  .counseling-hero-content > p {
+    font-size: 14px;
+  }
+
+  .counseling-hero-verse {
+    gap: 8px;
+    font-size: 12px;
+  }
+
+  .counseling-intro-heading h2 {
+    font-size: 30px;
+  }
+
+  .counseling-intro-copy p,
+  .counseling-vision-heading > p {
+    font-size: 14px;
+    line-height: 1.85;
+  }
+
+  .counseling-welcome-note {
+    align-items: flex-start;
+    padding: 18px;
+  }
+
+  .counseling-welcome-note p {
+    font-size: 15px;
+  }
+
+  .counseling-vision-list {
+    padding: 22px 18px;
+  }
+
+  .counseling-contact-panel {
+    gap: 13px;
+    padding: 20px 14px;
+  }
+
+  .counseling-contact-icon {
+    width: 43px;
+    height: 43px;
+    min-width: 43px;
+  }
+
+  .counseling-contact-content h3 {
+    font-size: 16px;
+  }
+
+  .counseling-number-list a {
+    font-size: 12px;
+  }
+
+  .counseling-areas-grid,
+  .counseling-bible-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .counseling-area-card {
+    padding: 22px;
+  }
+
+  .counseling-area-card h3 {
+    font-size: 18px;
+  }
+
+  .counseling-strip-numbers {
+    grid-template-columns: 1fr;
+  }
+
+  .counseling-bible-card {
+    padding: 23px 20px;
+  }
+
+  .counseling-bible-card p {
+    font-size: 13px;
+  }
+
+  .counseling-step {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .counseling-step p {
+    font-size: 13px;
+  }
+
+  .counseling-how-side {
+    padding: 28px 20px;
+  }
+
+  .counseling-invitation-copy p {
+    font-size: 14px;
+    line-height: 1.85;
+  }
+
+  .counseling-support-inner blockquote {
+    padding: 20px;
+    font-size: 15px;
+  }
+
+  .counseling-closing {
+    padding: 55px 6%;
+  }
+
+  .counseling-closing-inner > h3 {
+    font-size: 12px;
+  }
+}

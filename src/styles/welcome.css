@@ -1,0 +1,234 @@
+﻿
+.welcome-section {
+  background: #ffffff;
+  padding: 90px 0;
+}
+
+.welcome-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 35fr) minmax(0, 65fr);
+  align-items: center;
+  gap: 40px;
+}
+
+/* Image */
+.welcome-image-wrapper {
+  position: relative;
+  padding: 0 0 35px 35px;
+}
+
+.welcome-image-wrapper::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 30px;
+  width: 75%;
+  height: 85%;
+  border: 3px solid #d4a64a;
+  border-radius: 12px;
+}
+
+.welcome-image {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 440px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: var(--shadow-md);
+}
+
+.welcome-image-caption {
+  position: absolute;
+  right: -15px;
+  bottom: 0;
+  background: #6e1f61;
+  color: #ffffff;
+  padding: 20px 24px;
+  border-left: 4px solid #d4a64a;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.welcome-image-caption span {
+  color: #d4a64a;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.welcome-image-caption strong {
+  font-family: var(--font-heading);
+  font-size: 16px;
+}
+
+/* Main introduction */
+.welcome-content {
+  min-width: 0;
+}
+
+.welcome-eyebrow {
+  display: inline-block;
+  color: #d4a64a;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.welcome-content h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(32px, 3.5vw, 45px);
+  color: #6e1f61;
+  line-height: 1.25;
+  margin-bottom: 20px;
+}
+
+.welcome-content h2 span {
+  color: #d4a64a;
+}
+
+.welcome-description {
+  color: #665568;
+  font-size: 15px;
+  line-height: 1.85;
+  margin-bottom: 15px;
+  text-align: justify;
+}
+
+/* Remaining two paragraphs */
+.welcome-continuation {
+  margin-top: 35px;
+  padding: 25px 30px;
+  background: #fcf9fc;
+  border-left: 4px solid #d4a64a;
+  border-radius: 6px;
+}
+
+.welcome-continuation .welcome-description:last-child {
+  margin-bottom: 0;
+}
+
+/* Four ministry values */
+.welcome-values {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 25px;
+  margin: 35px 0 25px;
+}
+
+.welcome-value {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.welcome-value-icon {
+  flex-shrink: 0;
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fbf3e3;
+  color: #d4a64a;
+  border-radius: 50%;
+}
+
+.welcome-value h3 {
+  color: #6e1f61;
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.welcome-value p {
+  color: #665568;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.welcome-link {
+  display: inline-flex;
+  align-items: center;
+  color: #d4a64a;
+  font-weight: 700;
+  font-size: 14px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.welcome-link:hover {
+  color: #6e1f61;
+  transform: translateX(5px);
+}
+
+/* Tablet */
+@media (max-width: 1000px) {
+  .welcome-grid {
+    grid-template-columns: minmax(0, 38fr) minmax(0, 62fr);
+    gap: 30px;
+  }
+
+  .welcome-image {
+    height: 400px;
+  }
+
+  .welcome-values {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .welcome-section {
+    padding: 65px 0;
+  }
+
+  .welcome-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .welcome-image-wrapper {
+    max-width: 550px;
+  }
+
+  .welcome-image {
+    height: 380px;
+  }
+
+  .welcome-content h2 {
+    font-size: 34px;
+  }
+
+  .welcome-description {
+    text-align: left;
+  }
+
+  .welcome-continuation {
+    margin-top: 25px;
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .welcome-image {
+    height: 310px;
+  }
+
+  .welcome-image-caption {
+    right: 0;
+    padding: 15px 18px;
+  }
+
+  .welcome-image-caption strong {
+    font-size: 14px;
+  }
+
+  .welcome-values {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
