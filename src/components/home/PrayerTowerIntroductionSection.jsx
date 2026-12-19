@@ -11,7 +11,7 @@ import {
   Cross,
   BookOpen,
 } from "lucide-react";
-import "../../styles/prayer-tower-home.css";
+import "../../styles/prayer-tower-introduction.css";
 
 const prayerServices = [
   {
