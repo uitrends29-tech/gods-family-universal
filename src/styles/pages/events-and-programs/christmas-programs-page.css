@@ -1,0 +1,1949 @@
+
+/* ==========================================
+   CHRISTMAS & NEW YEAR PROGRAMS
+   GOD'S FAMILY – THE UNIVERSAL FAMILY
+   Royal Plum / Purple / Gold Theme
+========================================== */
+
+.cp-page {
+  --cp-primary: #6e1f61;
+  --cp-deep: #3d1738;
+  --cp-dark: #2b1028;
+  --cp-accent: #d4a64a;
+  --cp-gold-light: #edce86;
+  --cp-bg: #f7f3f7;
+  --cp-light: #fcf9fc;
+  --cp-text: #281d29;
+  --cp-muted: #665568;
+  --cp-border: #e8dfe7;
+
+  overflow: hidden;
+  background: var(--cp-light);
+  color: var(--cp-text);
+}
+
+.cp-page *,
+.cp-page *::before,
+.cp-page *::after {
+  box-sizing: border-box;
+}
+
+.cp-container {
+  width: min(1180px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.cp-section-space {
+  padding: 100px 0;
+}
+
+.cp-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--cp-primary);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2.3px;
+  line-height: 1.6;
+  text-transform: uppercase;
+}
+
+.cp-eyebrow::before {
+  width: 25px;
+  height: 2px;
+  background: var(--cp-accent);
+  content: "";
+}
+
+/* ==========================================
+   HERO
+========================================== */
+
+.cp-hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 720px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 77% 42%, rgba(212,166,74,.16), transparent 27%),
+    linear-gradient(115deg, #291027 0%, #42173d 48%, #6e1f61 100%);
+  color: #fff;
+}
+
+.cp-hero-pattern {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background-image:
+    radial-gradient(rgba(255,255,255,.12) 1px, transparent 1px);
+  background-size: 34px 34px;
+  opacity: .25;
+}
+
+.cp-star {
+  position: absolute;
+  color: rgba(237,206,134,.7);
+}
+
+.cp-star-one {
+  top: 12%;
+  left: 9%;
+  font-size: 35px;
+}
+
+.cp-star-two {
+  top: 25%;
+  right: 12%;
+  font-size: 48px;
+}
+
+.cp-star-three {
+  right: 38%;
+  bottom: 14%;
+  font-size: 24px;
+}
+
+.cp-star-four {
+  top: 66%;
+  left: 4%;
+  font-size: 42px;
+}
+
+.cp-star-five {
+  top: 8%;
+  right: 38%;
+  font-size: 22px;
+}
+
+.cp-hero-layout {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  align-items: center;
+  gap: 55px;
+  padding-top: 90px;
+  padding-bottom: 85px;
+}
+
+.cp-hero-content {
+  max-width: 650px;
+}
+
+.cp-hero-kicker {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--cp-gold-light);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+}
+
+.cp-hero-kicker span {
+  width: 30px;
+  height: 1px;
+  background: var(--cp-accent);
+}
+
+.cp-hero-overline {
+  margin: 29px 0 13px;
+  color: var(--cp-gold-light);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.cp-hero h1 {
+  margin: 0;
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(55px, 6.5vw, 83px);
+  font-weight: 500;
+  letter-spacing: -2px;
+  line-height: .98;
+}
+
+.cp-hero h1 span {
+  display: block;
+  color: var(--cp-gold-light);
+}
+
+.cp-hero h1 small {
+  display: block;
+  margin-top: 14px;
+  color: rgba(255,255,255,.85);
+  font-family: Georgia, serif;
+  font-size: clamp(24px, 3vw, 34px);
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.25;
+}
+
+.cp-hero-tagline {
+  max-width: 560px;
+  margin: 25px 0 14px;
+  color: var(--cp-gold-light);
+  font-family: Georgia, serif;
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+.cp-hero-description {
+  max-width: 540px;
+  margin: 0;
+  color: rgba(255,255,255,.76);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.cp-hero-verse {
+  max-width: 535px;
+  margin-top: 26px;
+  padding: 19px 23px;
+  border-left: 2px solid var(--cp-accent);
+  background: rgba(255,255,255,.075);
+}
+
+.cp-hero-verse svg {
+  margin-bottom: 7px;
+  color: var(--cp-gold-light);
+}
+
+.cp-hero-verse p {
+  margin: 0 0 11px;
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: 16px;
+  font-style: italic;
+  line-height: 1.75;
+}
+
+.cp-hero-verse strong {
+  color: var(--cp-gold-light);
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.cp-hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  margin-top: 28px;
+  padding: 15px 20px;
+  border: 1px solid var(--cp-accent);
+  background: var(--cp-accent);
+  color: var(--cp-deep);
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: .3s ease;
+}
+
+.cp-hero-button:hover {
+  transform: translateY(-3px);
+  background: transparent;
+  color: #fff;
+}
+
+/* Hero artwork */
+
+.cp-hero-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: min(100%, 450px);
+  aspect-ratio: 1;
+  margin: auto;
+}
+
+.cp-art-orbit {
+  position: absolute;
+  border: 1px solid rgba(237,206,134,.35);
+  border-radius: 50%;
+}
+
+.cp-art-orbit-one {
+  inset: 4%;
+}
+
+.cp-art-orbit-two {
+  inset: 14%;
+  border-style: dashed;
+  animation: cpOrbit 55s linear infinite;
+}
+
+@keyframes cpOrbit {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.cp-art-glow {
+  position: absolute;
+  width: 65%;
+  height: 65%;
+  border-radius: 50%;
+  background: rgba(212,166,74,.13);
+  filter: blur(35px);
+}
+
+.cp-christmas-emblem {
+  position: relative;
+  z-index: 1;
+  width: 67%;
+  aspect-ratio: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(237,206,134,.7);
+  border-radius: 50%;
+  background: linear-gradient(145deg, #713767, #351332);
+  box-shadow: 0 25px 80px rgba(0,0,0,.25);
+  text-align: center;
+}
+
+.cp-emblem-top {
+  display: grid;
+  place-items: center;
+  margin-bottom: 8px;
+  color: var(--cp-gold-light);
+}
+
+.cp-emblem-cross {
+  display: grid;
+  place-items: center;
+  color: var(--cp-gold-light);
+}
+
+.cp-emblem-divider {
+  width: 45px;
+  height: 1px;
+  margin: 12px 0;
+  background: var(--cp-accent);
+}
+
+.cp-christmas-emblem > span {
+  color: rgba(255,255,255,.7);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.cp-christmas-emblem > strong {
+  margin-top: 5px;
+  color: var(--cp-gold-light);
+  font-family: Georgia, serif;
+  font-size: 19px;
+  letter-spacing: 1px;
+}
+
+.cp-christmas-emblem > small {
+  margin-top: 11px;
+  color: rgba(255,255,255,.7);
+  font-size: 8px;
+  letter-spacing: 1.5px;
+}
+
+.cp-floating-card {
+  position: absolute;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 17px;
+  border: 1px solid rgba(212,166,74,.35);
+  background: #fff;
+  color: var(--cp-deep);
+  box-shadow: 0 12px 35px rgba(0,0,0,.2);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.cp-floating-card svg {
+  color: var(--cp-primary);
+}
+
+.cp-floating-card-top {
+  top: 15%;
+  right: -3%;
+}
+
+.cp-floating-card-bottom {
+  bottom: 14%;
+  left: -3%;
+}
+
+.cp-hero-bottom {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 23px;
+  min-height: 55px;
+  padding: 12px 20px;
+  border-top: 1px solid rgba(255,255,255,.14);
+  background: rgba(25,7,24,.25);
+}
+
+.cp-hero-bottom span {
+  color: #eadbe8;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.cp-hero-bottom i {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--cp-accent);
+}
+
+/* ==========================================
+   INTRODUCTION
+========================================== */
+
+.cp-introduction {
+  background: #fff;
+}
+
+.cp-intro-layout {
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  align-items: center;
+  gap: 80px;
+}
+
+.cp-intro-heading h2 {
+  margin: 20px 0;
+  color: var(--cp-deep);
+  font-family: Georgia, serif;
+  font-size: clamp(35px, 4vw, 48px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.cp-intro-heading h2 span {
+  display: block;
+  color: var(--cp-primary);
+}
+
+.cp-heading-decoration {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--cp-accent);
+}
+
+.cp-heading-decoration span {
+  width: 45px;
+  height: 1px;
+  background: var(--cp-accent);
+}
+
+.cp-intro-copy {
+  padding-left: 30px;
+  border-left: 2px solid var(--cp-accent);
+}
+
+.cp-intro-copy p {
+  margin: 0 0 17px;
+  color: var(--cp-muted);
+  font-size: 13px;
+  line-height: 2;
+}
+
+.cp-intro-copy p:last-child {
+  margin-bottom: 0;
+}
+
+/* ==========================================
+   SECTION HEADINGS
+========================================== */
+
+.cp-section-heading {
+  max-width: 780px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.cp-section-heading .cp-eyebrow {
+  justify-content: center;
+}
+
+.cp-section-heading h2 {
+  margin: 17px 0 14px;
+  color: var(--cp-deep);
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 4vw, 45px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.cp-section-heading > p {
+  margin: 0;
+  color: var(--cp-muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* ==========================================
+   OUTREACH
+========================================== */
+
+.cp-outreach {
+  background: var(--cp-bg);
+}
+
+.cp-outreach-layout {
+  display: grid;
+  grid-template-columns: .75fr 1.25fr;
+  align-items: center;
+  gap: 75px;
+}
+
+.cp-outreach-visual {
+  min-height: 430px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border: 1px solid var(--cp-border);
+}
+
+.cp-outreach-circle {
+  width: 245px;
+  height: 245px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(110,31,97,.35);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 12px rgba(110,31,97,.035),
+    0 0 0 24px rgba(110,31,97,.025);
+}
+
+.cp-outreach-inner {
+  width: 82%;
+  height: 82%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  border-radius: 50%;
+  background: var(--cp-deep);
+  color: var(--cp-gold-light);
+}
+
+.cp-outreach-inner span {
+  color: #fff;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.cp-outreach-caption {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 35px;
+  color: var(--cp-primary);
+  font-family: Georgia, serif;
+  font-size: 17px;
+}
+
+.cp-outreach-caption svg {
+  color: var(--cp-accent);
+}
+
+.cp-outreach-content > p {
+  margin: 0 0 16px;
+  color: var(--cp-muted);
+  font-size: 13px;
+  line-height: 1.95;
+}
+
+.cp-outreach-content h3 {
+  margin: 25px 0 15px;
+  color: var(--cp-primary);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.cp-outreach-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px;
+}
+
+.cp-outreach-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 43px;
+  padding: 10px 12px;
+  border: 1px solid var(--cp-border);
+  background: #fff;
+  color: var(--cp-text);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.cp-outreach-group svg {
+  flex-shrink: 0;
+  color: var(--cp-primary);
+}
+
+/* ==========================================
+   ACTIVITIES
+========================================== */
+
+.cp-activities {
+  background: #fff;
+}
+
+.cp-activity-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.cp-activity-card {
+  position: relative;
+  min-height: 205px;
+  padding: 24px;
+  border: 1px solid var(--cp-border);
+  background: var(--cp-light);
+  transition: .3s ease;
+}
+
+.cp-activity-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(110,31,97,.45);
+  box-shadow: 0 15px 35px rgba(61,23,56,.07);
+}
+
+.cp-activity-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.cp-activity-number {
+  color: #d9cbd7;
+  font-family: Georgia, serif;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.cp-activity-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(110,31,97,.2);
+  border-radius: 50%;
+  background: #fff;
+  color: var(--cp-primary);
+  transition: .3s ease;
+}
+
+.cp-activity-card:hover .cp-activity-icon {
+  background: var(--cp-primary);
+  color: #fff;
+}
+
+.cp-activity-card h3 {
+  margin: 0 0 10px;
+  color: var(--cp-deep);
+  font-family: Georgia, serif;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.cp-activity-card p {
+  margin: 0;
+  color: var(--cp-muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.cp-activity-line {
+  width: 35px;
+  height: 2px;
+  margin-top: 18px;
+  background: var(--cp-accent);
+}
+
+.cp-activities-closing {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-top: 28px;
+  padding: 21px 24px;
+  border-left: 3px solid var(--cp-accent);
+  background: var(--cp-bg);
+}
+
+.cp-activities-closing svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--cp-primary);
+}
+
+.cp-activities-closing p {
+  margin: 0;
+  color: var(--cp-deep);
+  font-family: Georgia, serif;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   PRAYER CONTACTS
+========================================== */
+
+.cp-prayer-section {
+  background: var(--cp-deep);
+  color: #fff;
+}
+
+.cp-prayer-intro {
+  max-width: 700px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.cp-prayer-intro .cp-eyebrow {
+  color: var(--cp-gold-light);
+  justify-content: center;
+}
+
+.cp-prayer-intro h2 {
+  margin: 16px 0 13px;
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 4vw, 43px);
+  font-weight: 500;
+}
+
+.cp-prayer-intro > p {
+  margin: 0;
+  color: rgba(255,255,255,.72);
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.cp-prayer-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.cp-prayer-panel {
+  padding: 25px;
+  border: 1px solid rgba(237,206,134,.3);
+  background: rgba(255,255,255,.06);
+}
+
+.cp-prayer-panel-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  margin-bottom: 21px;
+}
+
+.cp-prayer-icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border: 1px solid rgba(237,206,134,.5);
+  border-radius: 50%;
+  color: var(--cp-gold-light);
+}
+
+.cp-prayer-eyebrow {
+  color: var(--cp-gold-light);
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.cp-prayer-panel h3 {
+  margin: 6px 0 0;
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.cp-prayer-number-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.cp-prayer-number {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 45px;
+  padding: 9px 10px;
+  border: 1px solid rgba(255,255,255,.15);
+  color: #fff;
+  text-decoration: none;
+  font-size: 11px;
+  transition: .3s ease;
+}
+
+.cp-prayer-number > svg:first-child {
+  flex-shrink: 0;
+  color: var(--cp-gold-light);
+}
+
+.cp-prayer-number > span {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+.cp-prayer-number > svg:last-child {
+  flex-shrink: 0;
+  color: var(--cp-gold-light);
+}
+
+.cp-prayer-number:hover {
+  border-color: var(--cp-accent);
+  background: rgba(255,255,255,.1);
+}
+
+.cp-prayer-note {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0 0;
+  color: rgba(255,255,255,.65);
+  font-size: 10px;
+}
+
+/* ==========================================
+   SCRIPTURES
+========================================== */
+
+.cp-scriptures {
+  background: var(--cp-bg);
+}
+
+.cp-scripture-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.cp-scripture-card {
+  position: relative;
+  min-height: 220px;
+  padding: 27px;
+  border: 1px solid var(--cp-border);
+  background: #fff;
+  transition: .3s ease;
+}
+
+.cp-scripture-card:hover {
+  border-color: rgba(110,31,97,.4);
+  box-shadow: 0 12px 30px rgba(61,23,56,.06);
+}
+
+.cp-scripture-number {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  color: #e4dbe3;
+  font-family: Georgia, serif;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.cp-scripture-quote-icon {
+  color: var(--cp-accent);
+}
+
+.cp-scripture-card p {
+  margin: 15px 0 17px;
+  color: var(--cp-muted);
+  font-family: Georgia, serif;
+  font-size: 13px;
+  font-style: italic;
+  line-height: 1.9;
+}
+
+.cp-scripture-card strong {
+  color: var(--cp-primary);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.cp-scripture-featured {
+  grid-column: span 2;
+  min-height: 180px;
+  border-color: var(--cp-primary);
+  background: var(--cp-deep);
+}
+
+.cp-scripture-featured .cp-scripture-number {
+  color: rgba(255,255,255,.13);
+}
+
+.cp-scripture-featured .cp-scripture-quote-icon {
+  color: var(--cp-gold-light);
+}
+
+.cp-scripture-featured p {
+  max-width: 900px;
+  color: #fff;
+  font-size: 16px;
+}
+
+.cp-scripture-featured strong {
+  color: var(--cp-gold-light);
+}
+
+/* ==========================================
+   PRAYER REMINDER
+========================================== */
+
+.cp-prayer-reminder {
+  padding: 45px 0;
+  background: #fff;
+  border-top: 1px solid var(--cp-border);
+  border-bottom: 1px solid var(--cp-border);
+}
+
+.cp-prayer-reminder-inner {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.cp-prayer-reminder h2 {
+  margin: 11px 0 8px;
+  color: var(--cp-deep);
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: 500;
+}
+
+.cp-prayer-reminder-inner > div:first-child p {
+  margin: 0;
+  color: var(--cp-muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.cp-prayer-reminder-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.cp-prayer-reminder-links a {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 12px;
+  border: 1px solid var(--cp-border);
+  background: var(--cp-light);
+  color: var(--cp-deep);
+  font-size: 11px;
+  text-decoration: none;
+  transition: .3s ease;
+}
+
+.cp-prayer-reminder-links a svg {
+  flex-shrink: 0;
+  color: var(--cp-primary);
+}
+
+.cp-prayer-reminder-links a:hover {
+  border-color: var(--cp-primary);
+  color: var(--cp-primary);
+}
+
+/* ==========================================
+   INVITATION
+========================================== */
+
+.cp-invitation {
+  background: #fff;
+}
+
+.cp-invitation-layout {
+  display: grid;
+  grid-template-columns: .7fr 1.3fr;
+  align-items: start;
+  gap: 70px;
+}
+
+.cp-invitation-art {
+  position: sticky;
+  top: 100px;
+  min-height: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  background: var(--cp-bg);
+  border: 1px solid var(--cp-border);
+  text-align: center;
+}
+
+.cp-invitation-art-circle {
+  width: 145px;
+  height: 145px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(110,31,97,.3);
+  border-radius: 50%;
+  background: #fff;
+  color: var(--cp-primary);
+  box-shadow: 0 0 0 12px rgba(110,31,97,.04);
+}
+
+.cp-invitation-art > span {
+  margin-top: 29px;
+  color: var(--cp-muted);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.cp-invitation-art > strong {
+  margin-top: 10px;
+  color: var(--cp-deep);
+  font-family: Georgia, serif;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.cp-invitation-content h2 {
+  margin: 16px 0 22px;
+  color: var(--cp-deep);
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 3.8vw, 44px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.cp-invitation-content > p {
+  margin: 0 0 16px;
+  color: var(--cp-muted);
+  font-size: 13px;
+  line-height: 1.95;
+}
+
+.cp-invitation-content .cp-invitation-greeting {
+  color: var(--cp-primary);
+  font-family: Georgia, serif;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.cp-invitation-content h3 {
+  margin: 26px 0 15px;
+  color: var(--cp-primary);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.cp-sponsorship-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cp-sponsorship-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 13px 15px;
+  border: 1px solid var(--cp-border);
+  background: var(--cp-light);
+  transition: .3s ease;
+}
+
+.cp-sponsorship-item:hover {
+  border-color: rgba(110,31,97,.4);
+  transform: translateX(3px);
+}
+
+.cp-sponsorship-item > span {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--cp-primary);
+}
+
+.cp-sponsorship-item strong {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--cp-deep);
+  font-size: 12px;
+}
+
+.cp-sponsorship-item p {
+  margin: 0;
+  color: var(--cp-muted);
+  font-size: 11px;
+  line-height: 1.65;
+}
+
+.cp-invitation-highlight {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  margin: 23px 0;
+  padding: 19px;
+  border-left: 3px solid var(--cp-accent);
+  background: var(--cp-bg);
+}
+
+.cp-invitation-highlight svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--cp-primary);
+}
+
+.cp-invitation-highlight p {
+  margin: 0;
+  color: var(--cp-deep);
+  font-family: Georgia, serif;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   MOTTO
+========================================== */
+
+.cp-motto-section {
+  position: relative;
+  overflow: hidden;
+  padding: 85px 0;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(212,166,74,.13), transparent 43%),
+    linear-gradient(120deg, #32132f, #54204d);
+  color: #fff;
+  text-align: center;
+}
+
+.cp-motto-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cp-motto-icon {
+  width: 82px;
+  height: 82px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 25px;
+  border: 1px solid rgba(237,206,134,.6);
+  border-radius: 50%;
+  color: var(--cp-gold-light);
+}
+
+.cp-motto-section .cp-eyebrow {
+  color: var(--cp-gold-light);
+}
+
+.cp-motto-inner h2 {
+  margin: 18px 0 10px;
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: clamp(29px, 4vw, 43px);
+  font-weight: 500;
+}
+
+.cp-motto-divider {
+  width: 55px;
+  height: 2px;
+  margin: 20px 0;
+  background: var(--cp-accent);
+}
+
+.cp-motto-main {
+  max-width: 780px;
+  margin: 0;
+  color: var(--cp-gold-light);
+  font-family: Georgia, serif;
+  font-size: clamp(17px, 2.2vw, 22px);
+  line-height: 1.7;
+}
+
+.cp-motto-invitation {
+  max-width: 750px;
+  margin: 22px 0 0;
+  color: rgba(255,255,255,.8);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.cp-motto-blessing {
+  margin: 18px 0 0;
+  color: var(--cp-gold-light);
+  font-family: Georgia, serif;
+  font-size: 16px;
+  font-style: italic;
+  line-height: 1.8;
+}
+
+.cp-motto-stars {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: 28px;
+  color: var(--cp-gold-light);
+}
+
+/* ==========================================
+   CONTACT
+========================================== */
+
+.cp-contact-section {
+  background: var(--cp-bg);
+}
+
+.cp-contact-heading {
+  max-width: 700px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.cp-contact-heading .cp-eyebrow {
+  justify-content: center;
+}
+
+.cp-contact-heading h2 {
+  margin: 16px 0 11px;
+  color: var(--cp-deep);
+  font-family: Georgia, serif;
+  font-size: 42px;
+  font-weight: 500;
+}
+
+.cp-contact-heading > p {
+  margin: 0;
+  color: var(--cp-muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.cp-contact-card {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  border: 1px solid var(--cp-border);
+  background: #fff;
+}
+
+.cp-contact-ministry {
+  min-height: 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 35px;
+  background: var(--cp-deep);
+  color: #fff;
+  text-align: center;
+}
+
+.cp-contact-ministry-icon {
+  width: 75px;
+  height: 75px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(237,206,134,.6);
+  border-radius: 50%;
+  color: var(--cp-gold-light);
+}
+
+.cp-contact-ministry h3 {
+  margin: 22px 0 8px;
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: 21px;
+  font-weight: 500;
+}
+
+.cp-contact-ministry > span {
+  color: rgba(255,255,255,.68);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.cp-contact-ministry > strong {
+  margin-top: 9px;
+  color: var(--cp-gold-light);
+  font-family: Georgia, serif;
+  font-size: 19px;
+}
+
+.cp-contact-ministry-line {
+  width: 45px;
+  height: 1px;
+  margin: 22px 0;
+  background: var(--cp-accent);
+}
+
+.cp-contact-ministry > p {
+  margin: 0;
+  color: rgba(255,255,255,.72);
+  font-size: 11px;
+}
+
+.cp-contact-details {
+  padding: 35px;
+}
+
+.cp-contact-detail-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--cp-primary);
+}
+
+.cp-contact-detail-heading h3 {
+  margin: 0;
+  color: var(--cp-deep);
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.cp-contact-phone-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 20px 0 27px;
+}
+
+.cp-contact-phone-list a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 49px;
+  padding: 11px 13px;
+  border: 1px solid var(--cp-border);
+  background: var(--cp-light);
+  color: var(--cp-deep);
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: .3s ease;
+}
+
+.cp-contact-phone-list a svg:first-child {
+  flex-shrink: 0;
+  color: var(--cp-primary);
+}
+
+.cp-contact-phone-list a svg:last-child {
+  margin-left: auto;
+  color: var(--cp-accent);
+}
+
+.cp-contact-phone-list a:hover {
+  border-color: var(--cp-primary);
+  background: var(--cp-bg);
+}
+
+.cp-email-heading {
+  padding-top: 20px;
+  border-top: 1px solid var(--cp-border);
+}
+
+.cp-email-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 17px;
+}
+
+.cp-email-list a {
+  color: var(--cp-muted);
+  font-size: 13px;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.cp-email-list a:hover {
+  color: var(--cp-primary);
+}
+
+/* ==========================================
+   FINAL CLOSING
+========================================== */
+
+.cp-final-section {
+  padding: 85px 0;
+  background:
+    radial-gradient(circle at center, rgba(212,166,74,.13), transparent 40%),
+    linear-gradient(120deg, #32132f, #54204d);
+  color: #fff;
+  text-align: center;
+}
+
+.cp-final-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cp-final-symbol {
+  width: 75px;
+  height: 75px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 25px;
+  border: 1px solid rgba(237,206,134,.6);
+  border-radius: 50%;
+  color: var(--cp-gold-light);
+}
+
+.cp-final-section .cp-eyebrow {
+  color: var(--cp-gold-light);
+}
+
+.cp-final-inner h2 {
+  max-width: 850px;
+  margin: 22px 0;
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 4.2vw, 46px);
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.cp-final-divider {
+  width: 55px;
+  height: 2px;
+  margin: 7px 0 25px;
+  background: var(--cp-accent);
+}
+
+.cp-final-motto {
+  max-width: 800px;
+  margin: 0;
+  color: var(--cp-gold-light);
+  font-family: Georgia, serif;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.cp-final-blessing {
+  max-width: 760px;
+  margin: 20px 0 0;
+  color: rgba(255,255,255,.78);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.cp-final-decoration {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: 30px;
+  color: var(--cp-gold-light);
+}
+
+.cp-final-decoration span {
+  width: 40px;
+  height: 1px;
+  background: var(--cp-accent);
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1000px) {
+  .cp-hero-layout {
+    gap: 25px;
+  }
+
+  .cp-hero h1 {
+    font-size: 65px;
+  }
+
+  .cp-intro-layout {
+    gap: 45px;
+  }
+
+  .cp-outreach-layout {
+    gap: 40px;
+  }
+
+  .cp-invitation-layout {
+    gap: 40px;
+  }
+}
+
+/* ==========================================
+   TABLET / MOBILE
+========================================== */
+
+@media (max-width: 768px) {
+  .cp-container {
+    width: min(100% - 36px, 620px);
+  }
+
+  .cp-section-space {
+    padding: 70px 0;
+  }
+
+  .cp-hero {
+    min-height: auto;
+  }
+
+  .cp-hero-layout {
+    grid-template-columns: 1fr;
+    gap: 45px;
+    padding-top: 70px;
+    padding-bottom: 60px;
+  }
+
+  .cp-hero h1 {
+    font-size: clamp(48px, 10vw, 67px);
+  }
+
+  .cp-hero-art {
+    width: min(100%, 370px);
+  }
+
+  .cp-floating-card-top {
+    right: 0;
+  }
+
+  .cp-floating-card-bottom {
+    left: 0;
+  }
+
+  .cp-hero-bottom {
+    gap: 13px;
+  }
+
+  .cp-hero-bottom span {
+    font-size: 8px;
+  }
+
+  .cp-intro-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .cp-intro-copy {
+    padding-left: 23px;
+  }
+
+  .cp-outreach-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .cp-outreach-visual {
+    min-height: 330px;
+  }
+
+  .cp-activity-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cp-prayer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cp-prayer-reminder-inner {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .cp-invitation-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .cp-invitation-art {
+    position: static;
+    min-height: 280px;
+  }
+
+  .cp-contact-card {
+    grid-template-columns: 1fr;
+  }
+
+  .cp-contact-ministry {
+    min-height: 290px;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 480px) {
+  .cp-container {
+    width: calc(100% - 30px);
+  }
+
+  .cp-section-space {
+    padding: 58px 0;
+  }
+
+  .cp-hero-layout {
+    padding-top: 55px;
+  }
+
+  .cp-hero-kicker {
+    font-size: 8px;
+    letter-spacing: 1.7px;
+  }
+
+  .cp-hero-overline {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .cp-hero h1 {
+    font-size: 47px;
+    letter-spacing: -1px;
+  }
+
+  .cp-hero h1 small {
+    font-size: 24px;
+  }
+
+  .cp-hero-tagline {
+    font-size: 16px;
+  }
+
+  .cp-hero-description {
+    font-size: 12px;
+  }
+
+  .cp-hero-verse {
+    padding: 16px;
+  }
+
+  .cp-hero-verse p {
+    font-size: 14px;
+  }
+
+  .cp-hero-button {
+    width: 100%;
+    font-size: 10px;
+  }
+
+  .cp-hero-art {
+    width: min(100%, 310px);
+  }
+
+  .cp-emblem-cross svg {
+    width: 55px;
+  }
+
+  .cp-christmas-emblem > strong {
+    font-size: 15px;
+  }
+
+  .cp-christmas-emblem > small {
+    font-size: 7px;
+  }
+
+  .cp-floating-card {
+    gap: 7px;
+    padding: 10px;
+    font-size: 9px;
+  }
+
+  .cp-floating-card svg {
+    width: 16px;
+  }
+
+  .cp-hero-bottom {
+    gap: 9px;
+    padding: 13px 7px;
+  }
+
+  .cp-hero-bottom span {
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+
+  .cp-intro-heading h2 {
+    font-size: 35px;
+  }
+
+  .cp-intro-copy p {
+    font-size: 12px;
+  }
+
+  .cp-section-heading {
+    margin-bottom: 35px;
+  }
+
+  .cp-section-heading h2 {
+    font-size: 31px;
+  }
+
+  .cp-section-heading > p {
+    font-size: 12px;
+  }
+
+  .cp-outreach-visual {
+    min-height: 290px;
+  }
+
+  .cp-outreach-circle {
+    width: 195px;
+    height: 195px;
+  }
+
+  .cp-outreach-inner svg {
+    width: 52px;
+  }
+
+  .cp-outreach-content > p {
+    font-size: 12px;
+  }
+
+  .cp-outreach-groups {
+    grid-template-columns: 1fr;
+  }
+
+  .cp-activity-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .cp-activity-card {
+    min-height: auto;
+    padding: 21px;
+  }
+
+  .cp-activity-top {
+    margin-bottom: 15px;
+  }
+
+  .cp-activity-card h3 {
+    font-size: 17px;
+  }
+
+  .cp-activities-closing {
+    padding: 17px;
+  }
+
+  .cp-activities-closing p {
+    font-size: 13px;
+  }
+
+  .cp-prayer-intro h2 {
+    font-size: 31px;
+  }
+
+  .cp-prayer-panel {
+    padding: 19px 15px;
+  }
+
+  .cp-prayer-panel h3 {
+    font-size: 15px;
+  }
+
+  .cp-prayer-number-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cp-prayer-number {
+    font-size: 12px;
+  }
+
+  .cp-prayer-note {
+    align-items: flex-start;
+    font-size: 9px;
+    line-height: 1.6;
+  }
+
+  .cp-scripture-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cp-scripture-featured {
+    grid-column: auto;
+  }
+
+  .cp-scripture-card {
+    min-height: auto;
+    padding: 22px 20px;
+  }
+
+  .cp-scripture-card p {
+    font-size: 12px;
+  }
+
+  .cp-scripture-featured p {
+    font-size: 14px;
+  }
+
+  .cp-prayer-reminder {
+    padding: 35px 0;
+  }
+
+  .cp-prayer-reminder h2 {
+    font-size: 23px;
+  }
+
+  .cp-prayer-reminder-links {
+    grid-template-columns: 1fr;
+  }
+
+  .cp-invitation-art {
+    min-height: 250px;
+  }
+
+  .cp-invitation-art-circle {
+    width: 115px;
+    height: 115px;
+  }
+
+  .cp-invitation-art-circle svg {
+    width: 55px;
+  }
+
+  .cp-invitation-content h2 {
+    font-size: 32px;
+  }
+
+  .cp-invitation-content > p {
+    font-size: 12px;
+  }
+
+  .cp-sponsorship-item {
+    align-items: flex-start;
+    padding: 12px;
+  }
+
+  .cp-sponsorship-item > span {
+    width: 37px;
+    height: 37px;
+  }
+
+  .cp-sponsorship-item strong {
+    font-size: 11px;
+  }
+
+  .cp-sponsorship-item p {
+    font-size: 10px;
+  }
+
+  .cp-invitation-highlight {
+    padding: 15px;
+  }
+
+  .cp-invitation-highlight p {
+    font-size: 12px;
+  }
+
+  .cp-motto-section,
+  .cp-final-section {
+    padding: 65px 0;
+  }
+
+  .cp-motto-inner h2 {
+    font-size: 30px;
+  }
+
+  .cp-motto-main {
+    font-size: 17px;
+  }
+
+  .cp-motto-invitation {
+    font-size: 12px;
+  }
+
+  .cp-motto-blessing {
+    font-size: 14px;
+  }
+
+  .cp-contact-heading h2 {
+    font-size: 35px;
+  }
+
+  .cp-contact-ministry {
+    min-height: 270px;
+    padding: 27px 18px;
+  }
+
+  .cp-contact-details {
+    padding: 23px 17px;
+  }
+
+  .cp-contact-detail-heading h3 {
+    font-size: 17px;
+  }
+
+  .cp-contact-phone-list a {
+    font-size: 11px;
+  }
+
+  .cp-final-inner h2 {
+    font-size: 30px;
+  }
+
+  .cp-final-motto {
+    font-size: 14px;
+  }
+
+  .cp-final-blessing {
+    font-size: 12px;
+  }
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .cp-page *,
+  .cp-page *::before,
+  .cp-page *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+}

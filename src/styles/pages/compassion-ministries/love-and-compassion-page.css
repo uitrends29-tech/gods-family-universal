@@ -1,0 +1,1649 @@
+
+/* =========================================
+   LOVE AND COMPASSION MINISTRY
+   Royal Plum & Gold Theme
+========================================= */
+
+.compassion-page {
+  --comp-primary: #6e1f61;
+  --comp-dark: #3d1738;
+  --comp-accent: #d4a64a;
+  --comp-bg: #f7f3f7;
+  --comp-light: #fcf9fc;
+  --comp-text: #281d29;
+  --comp-muted: #665568;
+  --comp-border: #e8dfe7;
+
+  width: 100%;
+  overflow: hidden;
+  background: var(--comp-light);
+  color: var(--comp-text);
+  font-family: inherit;
+}
+
+.compassion-page * {
+  box-sizing: border-box;
+}
+
+.compassion-page a {
+  text-decoration: none;
+}
+
+.compassion-container {
+  width: min(1160px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.compassion-page .section-padding {
+  padding: 100px 0;
+}
+
+.compassion-eyebrow {
+  display: inline-block;
+  margin-bottom: 15px;
+  color: var(--comp-primary);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2.3px;
+  text-transform: uppercase;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.compassion-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 78% 45%, rgba(212, 166, 74, 0.13), transparent 30%),
+    linear-gradient(120deg, #291127 0%, #3d1738 50%, #6e1f61 100%);
+  color: #fff;
+}
+
+.compassion-hero-pattern {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  opacity: 0.12;
+  background-image:
+    radial-gradient(circle, #ffffff 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.compassion-hero-inner {
+  width: min(1160px, calc(100% - 48px));
+  min-height: 620px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: 55px;
+  padding: 85px 0 95px;
+}
+
+.compassion-hero-label {
+  display: inline-block;
+  margin-bottom: 25px;
+  color: var(--comp-accent);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+}
+
+.compassion-hero-content h1 {
+  max-width: 700px;
+  margin: 0 0 20px;
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(40px, 5.3vw, 68px);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -1.5px;
+}
+
+.compassion-hero-subtitle {
+  max-width: 610px;
+  margin: 0 0 30px;
+  color: #f2e7ef;
+  font-size: 19px;
+  line-height: 1.7;
+}
+
+.compassion-hero-verse {
+  position: relative;
+  max-width: 600px;
+  margin: 0 0 32px;
+  padding: 22px 25px 22px 30px;
+  border-left: 3px solid var(--comp-accent);
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.compassion-hero-verse p {
+  margin: 0 0 12px;
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  font-style: italic;
+  line-height: 1.8;
+}
+
+.compassion-hero-verse strong {
+  color: var(--comp-accent);
+  font-size: 11px;
+  letter-spacing: 1.7px;
+}
+
+.compassion-quote-mark {
+  position: absolute;
+  top: -17px;
+  left: 9px;
+  color: var(--comp-accent);
+  font-family: Georgia, serif;
+  font-size: 52px;
+  line-height: 1;
+  opacity: 0.8;
+}
+
+.compassion-hero-button,
+.compassion-support-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 51px;
+  padding: 0 25px;
+  border: 1px solid var(--comp-accent);
+  border-radius: 3px;
+  background: var(--comp-accent);
+  color: #32172e;
+  font-size: 13px;
+  font-weight: 800;
+  transition: 0.25s ease;
+}
+
+.compassion-hero-button:hover,
+.compassion-support-button:hover {
+  background: transparent;
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+/* Hero artwork */
+
+.compassion-hero-art {
+  position: relative;
+  display: flex;
+  min-height: 400px;
+  align-items: center;
+  justify-content: center;
+}
+
+.compassion-art-circle {
+  position: absolute;
+  border: 1px solid rgba(212, 166, 74, 0.35);
+  border-radius: 50%;
+}
+
+.compassion-art-circle-one {
+  width: 340px;
+  height: 340px;
+}
+
+.compassion-art-circle-two {
+  width: 275px;
+  height: 275px;
+  border-style: dashed;
+  animation: compassion-rotate 45s linear infinite;
+}
+
+@keyframes compassion-rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.compassion-heart-emblem {
+  position: relative;
+  display: flex;
+  width: 205px;
+  height: 205px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border: 1px solid rgba(212, 166, 74, 0.7);
+  border-radius: 50%;
+  background: linear-gradient(145deg, #7d376f, #3d1738);
+  color: var(--comp-accent);
+  box-shadow: 0 25px 65px rgba(0, 0, 0, 0.25);
+}
+
+.compassion-heart-emblem svg:last-child {
+  margin-top: -33px;
+  color: #fff;
+}
+
+.compassion-art-caption {
+  position: absolute;
+  bottom: 30px;
+  color: var(--comp-accent);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.compassion-art-small {
+  position: absolute;
+  top: 40px;
+  right: 15px;
+  color: #e9dce8;
+  font-family: Georgia, serif;
+  font-size: 14px;
+  font-style: italic;
+}
+
+.compassion-hero-bottom {
+  display: flex;
+  min-height: 55px;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(25px, 7vw, 100px);
+  border-top: 1px solid rgba(255, 255, 255, 0.13);
+  background: rgba(0, 0, 0, 0.12);
+}
+
+.compassion-hero-bottom span {
+  color: #ead9e8;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* =========================================
+   SECTION HEADINGS
+========================================= */
+
+.compassion-section-heading {
+  max-width: 750px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.compassion-section-heading h2 {
+  margin: 0;
+  color: var(--comp-dark);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(30px, 3.7vw, 43px);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.compassion-section-heading > p {
+  margin: 17px auto 0;
+  color: var(--comp-muted);
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.compassion-heading-line {
+  display: block;
+  width: 55px;
+  height: 3px;
+  margin: 22px auto 0;
+  background: var(--comp-accent);
+}
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.compassion-introduction {
+  display: grid;
+  width: min(1120px, calc(100% - 48px));
+  grid-template-columns: 0.32fr 0.68fr;
+  gap: 75px;
+  margin: 0 auto;
+  padding: 105px 0;
+}
+
+.compassion-intro-aside {
+  position: relative;
+  display: flex;
+  min-height: 340px;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 35px;
+  overflow: hidden;
+  background: var(--comp-bg);
+}
+
+.compassion-intro-number {
+  position: absolute;
+  top: 12px;
+  right: 17px;
+  color: rgba(110, 31, 97, 0.1);
+  font-family: Georgia, serif;
+  font-size: 85px;
+  font-weight: 700;
+}
+
+.compassion-intro-icon {
+  display: flex;
+  width: 100px;
+  height: 100px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--comp-accent);
+  border-radius: 50%;
+  color: var(--comp-primary);
+}
+
+.compassion-intro-aside > p {
+  max-width: 230px;
+  margin: 28px 0 18px;
+  color: var(--comp-dark);
+  font-family: Georgia, serif;
+  font-size: 23px;
+  line-height: 1.5;
+}
+
+.compassion-intro-aside-line {
+  width: 45px;
+  height: 3px;
+  background: var(--comp-accent);
+}
+
+.compassion-intro-content h2 {
+  margin: 0 0 24px;
+  color: var(--comp-dark);
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 3.2vw, 40px);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.compassion-intro-content > p {
+  margin: 0 0 17px;
+  color: var(--comp-muted);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.compassion-intro-content .compassion-intro-highlight {
+  margin-top: 25px;
+  padding: 17px 20px;
+  border-left: 3px solid var(--comp-accent);
+  background: var(--comp-bg);
+  color: var(--comp-dark);
+  font-family: Georgia, serif;
+  font-size: 17px;
+  font-style: italic;
+}
+
+/* =========================================
+   VISION
+========================================= */
+
+.compassion-vision {
+  padding: 75px 24px;
+  background: var(--comp-bg);
+}
+
+.compassion-vision-inner {
+  display: grid;
+  width: min(1000px, 100%);
+  grid-template-columns: 110px 1fr;
+  align-items: start;
+  gap: 35px;
+  margin: 0 auto;
+}
+
+.compassion-vision-icon {
+  display: flex;
+  width: 95px;
+  height: 95px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--comp-primary);
+  color: var(--comp-accent);
+}
+
+.compassion-vision h2 {
+  margin: 0 0 18px;
+  color: var(--comp-dark);
+  font-family: Georgia, serif;
+  font-size: 35px;
+  font-weight: 600;
+}
+
+.compassion-vision p {
+  margin: 0 0 13px;
+  color: var(--comp-muted);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* =========================================
+   MISSION
+========================================= */
+
+.compassion-mission {
+  background: #fff;
+}
+
+.compassion-mission-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 35px;
+}
+
+.compassion-mission-item {
+  display: grid;
+  grid-template-columns: 38px 20px 1fr;
+  align-items: start;
+  gap: 13px;
+  padding: 22px 5px;
+  border-bottom: 1px solid var(--comp-border);
+}
+
+.compassion-mission-index {
+  color: #b99b66;
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.compassion-mission-item > svg {
+  margin-top: 3px;
+  color: var(--comp-primary);
+}
+
+.compassion-mission-item p {
+  margin: 0;
+  color: var(--comp-text);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+/* =========================================
+   SPECIAL AREAS OF SERVICE
+========================================= */
+
+.compassion-services {
+  background: var(--comp-bg);
+}
+
+.compassion-services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.compassion-service-card {
+  position: relative;
+  min-width: 0;
+  padding: 30px 30px 35px;
+  border: 1px solid var(--comp-border);
+  background: #fff;
+  transition: 0.3s ease;
+}
+
+.compassion-service-card:hover {
+  border-color: var(--comp-accent);
+  box-shadow: 0 15px 35px rgba(61, 23, 56, 0.08);
+  transform: translateY(-4px);
+}
+
+.compassion-service-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.compassion-service-number {
+  color: rgba(110, 31, 97, 0.17);
+  font-family: Georgia, serif;
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.compassion-service-icon {
+  display: flex;
+  width: 55px;
+  height: 55px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--comp-bg);
+  color: var(--comp-primary);
+}
+
+.compassion-service-card h3 {
+  margin: 0 0 15px;
+  color: var(--comp-dark);
+  font-family: Georgia, serif;
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.compassion-service-card p {
+  margin: 0 0 13px;
+  color: var(--comp-muted);
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.compassion-service-bottom-line {
+  display: block;
+  width: 40px;
+  height: 3px;
+  margin-top: 22px;
+  background: var(--comp-accent);
+}
+
+/* =========================================
+   APPROACH / PRINCIPLES
+========================================= */
+
+.compassion-approach {
+  background: #fff;
+}
+
+.compassion-approach-layout {
+  display: grid;
+  grid-template-columns: 0.75fr 1.25fr;
+  gap: 70px;
+}
+
+.compassion-approach-intro h2 {
+  margin: 0 0 22px;
+  color: var(--comp-dark);
+  font-family: Georgia, serif;
+  font-size: 39px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.compassion-approach-intro > p {
+  color: var(--comp-muted);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.compassion-approach-symbol {
+  display: flex;
+  width: 185px;
+  height: 185px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 40px;
+  border: 1px solid var(--comp-accent);
+  border-radius: 50%;
+  color: var(--comp-primary);
+}
+
+.compassion-approach-symbol span {
+  color: var(--comp-dark);
+  font-family: Georgia, serif;
+  font-size: 16px;
+  font-style: italic;
+}
+
+.compassion-principle {
+  display: grid;
+  grid-template-columns: 42px 1fr;
+  gap: 18px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--comp-border);
+}
+
+.compassion-principle > span {
+  color: #b99b66;
+  font-family: Georgia, serif;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.compassion-principle h3 {
+  margin: 0 0 7px;
+  color: var(--comp-dark);
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.compassion-principle p {
+  margin: 0;
+  color: var(--comp-muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.compassion-nonconditional {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 45px;
+  padding: 22px 25px;
+  border-left: 4px solid var(--comp-accent);
+  background: var(--comp-bg);
+  color: var(--comp-primary);
+}
+
+.compassion-nonconditional > svg {
+  flex-shrink: 0;
+}
+
+.compassion-nonconditional p {
+  margin: 0;
+  color: var(--comp-dark);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.8;
+}
+
+/* =========================================
+   BELIEF
+========================================= */
+
+.compassion-belief {
+  padding: 85px 24px;
+  background: linear-gradient(115deg, #3d1738, #6e1f61);
+  color: #fff;
+}
+
+.compassion-belief-inner {
+  display: grid;
+  width: min(1000px, 100%);
+  grid-template-columns: 100px 1fr;
+  gap: 40px;
+  margin: 0 auto;
+}
+
+.compassion-belief-symbol {
+  display: flex;
+  width: 90px;
+  height: 90px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--comp-accent);
+  border-radius: 50%;
+  color: var(--comp-accent);
+}
+
+.compassion-belief .compassion-eyebrow {
+  color: var(--comp-accent);
+}
+
+.compassion-belief h2 {
+  margin: 0 0 22px;
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: 37px;
+  font-weight: 600;
+}
+
+.compassion-belief p {
+  margin: 0 0 15px;
+  color: #eadfea;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* =========================================
+   BIBLE VERSES
+========================================= */
+
+.compassion-scriptures {
+  background: var(--comp-bg);
+}
+
+.compassion-verses-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.compassion-verse-card {
+  position: relative;
+  min-height: 205px;
+  padding: 25px 28px 35px;
+  overflow: hidden;
+  border: 1px solid var(--comp-border);
+  background: #fff;
+  transition: 0.25s ease;
+}
+
+.compassion-verse-card:hover {
+  border-color: var(--comp-accent);
+  transform: translateY(-3px);
+}
+
+.compassion-verse-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.compassion-verse-top span {
+  color: rgba(110, 31, 97, 0.25);
+  font-family: Georgia, serif;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.compassion-verse-top svg {
+  color: var(--comp-primary);
+}
+
+.compassion-verse-card h3 {
+  margin: 0 0 12px;
+  color: var(--comp-primary);
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.compassion-verse-card p {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  color: var(--comp-muted);
+  font-family: Georgia, serif;
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.85;
+}
+
+.compassion-verse-decoration {
+  position: absolute;
+  right: 14px;
+  bottom: 3px;
+  color: rgba(212, 166, 74, 0.2);
+  font-size: 50px;
+}
+
+/* =========================================
+   JOIN HANDS
+========================================= */
+
+.compassion-join {
+  background: #fff;
+}
+
+.compassion-join-heading {
+  max-width: 900px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.compassion-join-heading h2 {
+  margin: 0 0 8px;
+  color: var(--comp-dark);
+  font-family: Georgia, serif;
+  font-size: 43px;
+  font-weight: 600;
+}
+
+.compassion-join-heading h3 {
+  margin: 0 0 25px;
+  color: var(--comp-primary);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.compassion-join-heading > p {
+  margin: 0 0 14px;
+  color: var(--comp-muted);
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.compassion-join-contact {
+  padding: 30px;
+  border: 1px solid var(--comp-border);
+  background: var(--comp-bg);
+}
+
+.compassion-join-contact-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+  color: var(--comp-primary);
+}
+
+.compassion-join-contact-heading > svg {
+  flex-shrink: 0;
+}
+
+.compassion-join-contact-heading h3 {
+  margin: 0 0 4px;
+  color: var(--comp-dark);
+  font-family: Georgia, serif;
+  font-size: 20px;
+}
+
+.compassion-join-contact-heading p {
+  margin: 0;
+  color: var(--comp-muted);
+  font-size: 13px;
+}
+
+.compassion-whatsapp-list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.compassion-whatsapp-link {
+  display: flex;
+  min-width: 0;
+  min-height: 47px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+  padding: 10px 12px;
+  border: 1px solid #dfd1df;
+  background: #fff;
+  color: var(--comp-dark);
+  font-size: 12px;
+  font-weight: 700;
+  transition: 0.25s ease;
+}
+
+.compassion-whatsapp-link > svg:first-child {
+  flex-shrink: 0;
+  color: var(--comp-primary);
+}
+
+.compassion-whatsapp-link > svg:last-child {
+  flex-shrink: 0;
+  color: #b99b66;
+}
+
+.compassion-whatsapp-link:hover {
+  border-color: var(--comp-primary);
+  background: var(--comp-primary);
+  color: #fff;
+}
+
+.compassion-whatsapp-link:hover svg {
+  color: #fff;
+}
+
+.compassion-join-contact-divider {
+  height: 1px;
+  margin: 30px 0;
+  background: var(--comp-border);
+}
+
+.compassion-participation {
+  margin-top: 55px;
+}
+
+.compassion-participation > h3 {
+  margin: 0 0 25px;
+  color: var(--comp-dark);
+  font-family: Georgia, serif;
+  font-size: 27px;
+}
+
+.compassion-participation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 35px;
+}
+
+.compassion-participation-item {
+  display: grid;
+  grid-template-columns: 35px 20px 1fr;
+  align-items: start;
+  gap: 12px;
+  padding: 17px 0;
+  border-bottom: 1px solid var(--comp-border);
+}
+
+.compassion-participation-item > span {
+  color: #b99b66;
+  font-family: Georgia, serif;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.compassion-participation-item > svg {
+  margin-top: 3px;
+  color: var(--comp-primary);
+}
+
+.compassion-participation-item p {
+  margin: 0;
+  color: var(--comp-muted);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.compassion-join-ending {
+  margin: 30px 0 0;
+  color: var(--comp-muted);
+  font-size: 15px;
+  line-height: 1.85;
+  text-align: center;
+}
+
+/* =========================================
+   SUPPORT
+========================================= */
+
+.compassion-support {
+  background: var(--comp-bg);
+}
+
+.compassion-support-layout {
+  display: grid;
+  grid-template-columns: 1fr 0.85fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.compassion-support-content h2 {
+  margin: 0 0 22px;
+  color: var(--comp-dark);
+  font-family: Georgia, serif;
+  font-size: 41px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.compassion-support-content > p {
+  margin: 0 0 15px;
+  color: var(--comp-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.compassion-support-button {
+  margin-top: 18px;
+}
+
+.compassion-support-button:hover {
+  border-color: var(--comp-primary);
+  color: var(--comp-primary);
+}
+
+.compassion-support-list-panel {
+  padding: 35px;
+  border-top: 4px solid var(--comp-accent);
+  background: #fff;
+  box-shadow: 0 15px 40px rgba(61, 23, 56, 0.06);
+}
+
+.compassion-support-list-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+  color: var(--comp-primary);
+}
+
+.compassion-support-list-heading h3 {
+  margin: 0;
+  color: var(--comp-dark);
+  font-family: Georgia, serif;
+  font-size: 22px;
+  line-height: 1.4;
+}
+
+.compassion-support-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--comp-border);
+}
+
+.compassion-support-item:last-child {
+  border-bottom: 0;
+}
+
+.compassion-support-item svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--comp-primary);
+}
+
+.compassion-support-item p {
+  margin: 0;
+  color: var(--comp-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   CONTACT
+========================================= */
+
+.compassion-contact {
+  background: #fff;
+}
+
+.compassion-contact-card {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  overflow: hidden;
+  border: 1px solid var(--comp-border);
+}
+
+.compassion-contact-main {
+  padding: 45px;
+}
+
+.compassion-contact-label {
+  color: var(--comp-primary);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.compassion-contact-main > h3 {
+  margin: 12px 0 3px;
+  color: var(--comp-dark);
+  font-family: Georgia, serif;
+  font-size: 32px;
+}
+
+.compassion-founder-role {
+  margin: 0 0 32px;
+  color: var(--comp-muted);
+  font-size: 13px;
+}
+
+.compassion-contact-group {
+  margin-top: 24px;
+}
+
+.compassion-contact-group h4 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 13px;
+  color: var(--comp-dark);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.compassion-contact-group h4 svg {
+  color: var(--comp-primary);
+}
+
+.compassion-contact-group > a {
+  display: block;
+  width: fit-content;
+  margin: 8px 0;
+  color: var(--comp-muted);
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.compassion-contact-group > a:hover {
+  color: var(--comp-primary);
+}
+
+.compassion-contact-side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 40px;
+  background: linear-gradient(145deg, #6e1f61, #3d1738);
+  color: #fff;
+  text-align: center;
+}
+
+.compassion-contact-side-icon {
+  display: flex;
+  width: 110px;
+  height: 110px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 28px;
+  border: 1px solid var(--comp-accent);
+  border-radius: 50%;
+  color: var(--comp-accent);
+}
+
+.compassion-contact-side > span {
+  color: var(--comp-accent);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.compassion-contact-side h3 {
+  max-width: 400px;
+  margin: 18px 0;
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: 500;
+  line-height: 1.65;
+}
+
+.compassion-contact-side p {
+  margin: 0;
+  color: #eadfea;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   CLOSING
+========================================= */
+
+.compassion-closing {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 75px 24px 65px;
+  background: #291127;
+  color: #fff;
+  text-align: center;
+}
+
+.compassion-closing-icon {
+  display: flex;
+  width: 75px;
+  height: 75px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 28px;
+  border: 1px solid var(--comp-accent);
+  border-radius: 50%;
+  color: var(--comp-accent);
+}
+
+.compassion-closing h2 {
+  max-width: 900px;
+  margin: 0;
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: clamp(22px, 3vw, 34px);
+  font-weight: 500;
+  line-height: 1.55;
+}
+
+.compassion-closing > p {
+  max-width: 700px;
+  margin: 20px 0 25px;
+  color: #e7dce6;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.compassion-closing > span {
+  color: var(--comp-accent);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.compassion-closing-line {
+  width: 55px;
+  height: 2px;
+  margin: 25px 0;
+  background: var(--comp-accent);
+}
+
+.compassion-closing > strong {
+  color: #fff;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+/* =========================================
+   RESPONSIVE: TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .compassion-hero-inner {
+    grid-template-columns: 1fr 0.65fr;
+    gap: 20px;
+  }
+
+  .compassion-hero-art {
+    min-height: 300px;
+  }
+
+  .compassion-art-circle-one {
+    width: 260px;
+    height: 260px;
+  }
+
+  .compassion-art-circle-two {
+    width: 215px;
+    height: 215px;
+  }
+
+  .compassion-heart-emblem {
+    width: 160px;
+    height: 160px;
+  }
+
+  .compassion-heart-emblem > svg:first-child {
+    width: 68px;
+  }
+
+  .compassion-heart-emblem > svg:last-child {
+    width: 38px;
+  }
+
+  .compassion-introduction {
+    gap: 35px;
+  }
+
+  .compassion-approach-layout {
+    gap: 35px;
+  }
+
+  .compassion-support-layout {
+    gap: 35px;
+  }
+
+  .compassion-whatsapp-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* =========================================
+   RESPONSIVE: MOBILE
+========================================= */
+
+@media (max-width: 640px) {
+  .compassion-container {
+    width: min(100% - 32px, 1160px);
+  }
+
+  .compassion-page .section-padding {
+    padding: 65px 0;
+  }
+
+  /* Hero */
+
+  .compassion-hero-inner {
+    width: calc(100% - 36px);
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 65px 0 35px;
+  }
+
+  .compassion-hero-label {
+    font-size: 10px;
+    letter-spacing: 1.7px;
+  }
+
+  .compassion-hero-content h1 {
+    font-size: 40px;
+    letter-spacing: -0.8px;
+  }
+
+  .compassion-hero-subtitle {
+    font-size: 16px;
+  }
+
+  .compassion-hero-verse {
+    padding: 20px 17px 20px 23px;
+  }
+
+  .compassion-hero-verse p {
+    font-size: 14px;
+  }
+
+  .compassion-hero-art {
+    min-height: 260px;
+  }
+
+  .compassion-art-circle-one {
+    width: 230px;
+    height: 230px;
+  }
+
+  .compassion-art-circle-two {
+    width: 190px;
+    height: 190px;
+  }
+
+  .compassion-heart-emblem {
+    width: 145px;
+    height: 145px;
+  }
+
+  .compassion-art-caption {
+    bottom: 0;
+  }
+
+  .compassion-art-small {
+    top: 5px;
+    right: 0;
+  }
+
+  .compassion-hero-bottom {
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    padding: 15px;
+  }
+
+  .compassion-hero-bottom span {
+    font-size: 9px;
+  }
+
+  /* Section headings */
+
+  .compassion-section-heading {
+    margin-bottom: 35px;
+  }
+
+  .compassion-section-heading h2 {
+    font-size: 30px;
+  }
+
+  .compassion-section-heading > p {
+    font-size: 14px;
+  }
+
+  /* Introduction */
+
+  .compassion-introduction {
+    width: calc(100% - 36px);
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 65px 0;
+  }
+
+  .compassion-intro-aside {
+    min-height: 230px;
+    padding: 27px;
+  }
+
+  .compassion-intro-number {
+    font-size: 65px;
+  }
+
+  .compassion-intro-icon {
+    width: 75px;
+    height: 75px;
+  }
+
+  .compassion-intro-icon svg {
+    width: 42px;
+  }
+
+  .compassion-intro-aside > p {
+    max-width: 280px;
+    margin: 18px 0 12px;
+    font-size: 20px;
+  }
+
+  .compassion-intro-content h2 {
+    font-size: 31px;
+  }
+
+  .compassion-intro-content > p {
+    font-size: 14px;
+  }
+
+  /* Vision */
+
+  .compassion-vision {
+    padding: 55px 20px;
+  }
+
+  .compassion-vision-inner {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .compassion-vision-icon {
+    width: 75px;
+    height: 75px;
+  }
+
+  .compassion-vision h2 {
+    font-size: 29px;
+  }
+
+  /* Mission */
+
+  .compassion-mission-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .compassion-mission-item {
+    grid-template-columns: 30px 19px 1fr;
+    gap: 9px;
+    padding: 17px 0;
+  }
+
+  .compassion-mission-item p {
+    font-size: 13px;
+  }
+
+  /* Service areas */
+
+  .compassion-services-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .compassion-service-card {
+    padding: 24px 22px 28px;
+  }
+
+  .compassion-service-card h3 {
+    font-size: 20px;
+  }
+
+  /* Approach */
+
+  .compassion-approach-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .compassion-approach-intro h2 {
+    font-size: 32px;
+  }
+
+  .compassion-approach-symbol {
+    width: 140px;
+    height: 140px;
+    margin-top: 25px;
+  }
+
+  .compassion-principle {
+    grid-template-columns: 32px 1fr;
+    gap: 12px;
+  }
+
+  .compassion-nonconditional {
+    align-items: flex-start;
+    padding: 18px;
+  }
+
+  /* Belief */
+
+  .compassion-belief {
+    padding: 60px 22px;
+  }
+
+  .compassion-belief-inner {
+    grid-template-columns: 1fr;
+    gap: 23px;
+  }
+
+  .compassion-belief-symbol {
+    width: 75px;
+    height: 75px;
+  }
+
+  .compassion-belief h2 {
+    font-size: 30px;
+  }
+
+  /* Scriptures */
+
+  .compassion-verses-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .compassion-verse-card {
+    min-height: auto;
+    padding: 22px;
+  }
+
+  /* Join hands */
+
+  .compassion-join-heading h2 {
+    font-size: 34px;
+  }
+
+  .compassion-join-heading h3 {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .compassion-join-contact {
+    padding: 20px 15px;
+  }
+
+  .compassion-join-contact-heading h3 {
+    font-size: 17px;
+  }
+
+  .compassion-whatsapp-list {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .compassion-whatsapp-link {
+    min-height: 45px;
+    font-size: 13px;
+  }
+
+  .compassion-participation {
+    margin-top: 40px;
+  }
+
+  .compassion-participation > h3 {
+    font-size: 23px;
+  }
+
+  .compassion-participation-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .compassion-participation-item {
+    grid-template-columns: 28px 18px 1fr;
+    gap: 9px;
+  }
+
+  /* Support */
+
+  .compassion-support-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .compassion-support-content h2 {
+    font-size: 32px;
+  }
+
+  .compassion-support-list-panel {
+    padding: 25px 20px;
+  }
+
+  .compassion-support-list-heading h3 {
+    font-size: 19px;
+  }
+
+  /* Contact */
+
+  .compassion-contact-card {
+    grid-template-columns: 1fr;
+  }
+
+  .compassion-contact-main {
+    padding: 30px 22px;
+  }
+
+  .compassion-contact-main > h3 {
+    font-size: 28px;
+  }
+
+  .compassion-contact-side {
+    padding: 40px 22px;
+  }
+
+  .compassion-contact-side h3 {
+    font-size: 21px;
+  }
+
+  /* Closing */
+
+  .compassion-closing {
+    padding: 60px 22px;
+  }
+
+  .compassion-closing h2 {
+    font-size: 23px;
+  }
+
+  .compassion-closing > p {
+    font-size: 14px;
+  }
+
+  .compassion-closing > strong {
+    font-size: 10px;
+    line-height: 1.8;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .compassion-hero-content h1 {
+    font-size: 34px;
+  }
+
+  .compassion-hero-subtitle {
+    font-size: 15px;
+  }
+
+  .compassion-section-heading h2 {
+    font-size: 27px;
+  }
+
+  .compassion-intro-content h2,
+  .compassion-support-content h2 {
+    font-size: 28px;
+  }
+
+  .compassion-service-card {
+    padding: 21px 17px;
+  }
+
+  .compassion-contact-main {
+    padding: 25px 17px;
+  }
+}

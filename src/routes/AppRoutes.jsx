@@ -26,6 +26,33 @@ import Baptism from "../pages/Evangelism/Baptism";
 import SoulWinning from "../pages/Evangelism/SoulWinning";
 import Discipleship from "../pages/Evangelism/Discipleship";
 import ChurchPlanting from "../pages/Evangelism/ChurchPlanting";
+import Blessings from "../pages/Blessings/Blessings";
+import BabyBlessing from "../pages/Blessings/BabyBlessing";
+import ChildrenBlessing from "../pages/Blessings/ChildrenBlessing";
+import FamilyBlessing from "../pages/Blessings/FamilyBlessing";
+import MultipleMinistries from "../pages/MultipleMinistries/MultipleMinistries";
+import VillageMinistry from "../pages/MultipleMinistries/VillageMinistry";
+import GospelLiterature from "../pages/MultipleMinistries/GospelLiterature";
+import SocialMediaMinistry from "../pages/MultipleMinistries/SocialMediaMinistry";
+import WhatsAppMinistry from "../pages/MultipleMinistries/WhatsAppMinistry";
+import LoveAndCompassion from "../pages/CompassionMinistries/CompassionMinistries";
+import BlindAndDisabled from "../pages/CompassionMinistries/BlindAndDisabled";
+import OrphansAndWidows from "../pages/CompassionMinistries/OrphansAndWidows";
+import VisitingTheSick from "../pages/CompassionMinistries/VisitingTheSick";
+import CMC from "../pages/CompassionMinistries/CMC";
+import EventsAndPrograms from "../pages/EventsAndPrograms/EventsAndPrograms";
+import EventsAndCamps from "../pages/EventsAndPrograms/EventsAndCamps";
+import SundaySchools from "../pages/EventsAndPrograms/SundaySchools";
+import ChristmasPrograms from "../pages/EventsAndPrograms/ChristmasPrograms";
+import Donations from "../pages/Donations/Donations";
+import GeneralDonation from "../pages/Donations/GeneralDonation";
+import OnlineDonation from "../pages/Donations/OnlineDonation";
+import Membership from "../pages/Donations/Membership";
+import DonationForm from "../pages/Donations/DonationForm";
+import ContactUs from "../pages/Contact/ContactUs";
+import Gallery from "../pages/Gallery/Gallery";
+import PhotoGallery from "../pages/Gallery/PhotoGallery";
+import VideoGallery from "../pages/Gallery/VideoGallery";
 
 function AppRoutes() {
   const implementedRoutes = {
@@ -51,6 +78,33 @@ function AppRoutes() {
     "/evangelism/soul-winning": <SoulWinning />,
     "/evangelism/discipleship": <Discipleship />,
     "/evangelism/church-planting": <ChurchPlanting />,
+    "/blessings": <Blessings />,
+    "/blessings/baby-blessing": <BabyBlessing />,
+    "/blessings/children-blessing": <ChildrenBlessing />,
+    "/blessings/family-blessing": <FamilyBlessing />,
+    "/multiple-ministries": <MultipleMinistries />,
+    "/multiple-ministries/village-ministry": <VillageMinistry />,
+    "/multiple-ministries/gospel-literature": <GospelLiterature />,
+    "/multiple-ministries/social-media-ministry": <SocialMediaMinistry />,
+    "/multiple-ministries/whatsapp-ministry": <WhatsAppMinistry />,
+    "/compassion-ministries": <LoveAndCompassion />,
+    "/compassion-ministries/blind-and-disabled": <BlindAndDisabled />,
+    "/compassion-ministries/orphans-and-widows": <OrphansAndWidows />,
+    "/compassion-ministries/visiting-the-sick": <VisitingTheSick />,
+    "/compassion-ministries/cmc": <CMC />,
+    "/events-and-programs": <EventsAndPrograms />,
+    "/events-and-programs/events-and-camps": <EventsAndCamps />,
+    "/events-and-programs/sunday-schools": <SundaySchools />,
+    "/events-and-programs/christmas-programs": <ChristmasPrograms />,
+    "/donations": <Donations />,
+    "/donations/general-donation": <GeneralDonation />,
+    "/donations/online-donation": <OnlineDonation />,
+    "/donations/membership-form": <Membership />,
+    "/donations/donation-form": <DonationForm />,
+    "/contact-us": <ContactUs />,
+    "/gallery" : <Gallery />,
+    "/gallery/photo-gallery": <PhotoGallery />,
+    "/gallery/video-gallery": <VideoGallery />
   };
 
   return (

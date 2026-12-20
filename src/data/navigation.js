@@ -1,4 +1,3 @@
-
 const navigation = [
   {
     title: "Home",
@@ -13,7 +12,7 @@ const navigation = [
       { title: "Mission Statement", path: "/about-us/mission-statement" },
       { title: "Mission Faith and Belief", path: "/about-us/faith-and-belief" },
       { title: "Our Goal", path: "/about-us/our-goal" },
-      { title: "Contact Us Form", path: "/about-us/contact-form" },
+      // { title: "Contact Us Form", path: "/about-us/contact-us" },
     ],
   },
   {
@@ -29,10 +28,22 @@ const navigation = [
     title: "Prayer Tower",
     path: "/prayer-tower",
     children: [
-      { title: "Online Prayer Tower", path: "/prayer-tower/online-prayer-tower" },
-      { title: "Prayer and Counseling", path: "/prayer-tower/prayer-counseling" },
-      { title: "Online Prayer Meeting", path: "/prayer-tower/online-prayer-meeting" },
-      { title: "Fasting Prayer Meeting", path: "/prayer-tower/fasting-prayer-meeting" },
+      {
+        title: "Online Prayer Tower",
+        path: "/prayer-tower/online-prayer-tower",
+      },
+      {
+        title: "Prayer and Counseling",
+        path: "/prayer-tower/prayer-counseling",
+      },
+      {
+        title: "Online Prayer Meeting",
+        path: "/prayer-tower/online-prayer-meeting",
+      },
+      {
+        title: "Fasting Prayer Meeting",
+        path: "/prayer-tower/fasting-prayer-meeting",
+      },
     ],
   },
   {
@@ -59,28 +70,53 @@ const navigation = [
     title: "Multiple Ministries",
     path: "/multiple-ministries",
     children: [
-      { title: "Village Ministry", path: "/multiple-ministries/village-ministry" },
-      { title: "Literature Ministries", path: "/multiple-ministries/literature-ministries" },
-      { title: "Social Media Ministries", path: "/multiple-ministries/social-media-ministries" },
-      { title: "WhatsApp Ministry", path: "/multiple-ministries/whatsapp-ministry" },
+      {
+        title: "Village Ministry",
+        path: "/multiple-ministries/village-ministry",
+      },
+      {
+        title: "Literature Ministries",
+        path: "/multiple-ministries/gospel-literature",
+      },
+      {
+        title: "Social Media Ministries",
+        path: "/multiple-ministries/social-media-ministry",
+      },
+      {
+        title: "WhatsApp Ministry",
+        path: "/multiple-ministries/whatsapp-ministry",
+      },
     ],
   },
   {
     title: "Compassion Ministries",
     path: "/compassion-ministries",
     children: [
-      { title: "Blind and Disabled", path: "/compassion-ministries/blind-and-disabled" },
-      { title: "Orphans and Widow", path: "/compassion-ministries/orphans-and-widow" },
-      { title: "Visiting the Sick", path: "/compassion-ministries/visiting-the-sick" },
+      {
+        title: "Blind and Disabled",
+        path: "/compassion-ministries/blind-and-disabled",
+      },
+      {
+        title: "Orphans and Widow",
+        path: "/compassion-ministries/orphans-and-widows",
+      },
+      {
+        title: "Visiting the Sick",
+        path: "/compassion-ministries/visiting-the-sick",
+      },
+      {
+        title: "C.M.C.",
+        path: "/compassion-ministries/cmc",
+      },
     ],
   },
   {
     title: "Events and Programs",
-    path: "/events",
+    path: "/events-and-programs",
     children: [
-      { title: "Events and Camps", path: "/events/events-and-camps" },
-      { title: "Sunday Schools", path: "/events/sunday-schools" },
-      { title: "Christmas Programs", path: "/events/christmas-programs" },
+      { title: "Events and Camps", path: "/events-and-programs/events-and-camps" },
+      { title: "Sunday Schools", path: "/events-and-programs/sunday-schools" },
+      { title: "Christmas Programs", path: "/events-and-programs/christmas-programs" },
     ],
   },
   {
@@ -97,16 +133,14 @@ const navigation = [
     title: "Gallery",
     path: "/gallery",
     children: [
-      { title: "Photo Gallery", path: "/gallery/photos" },
-      { title: "Video Gallery", path: "/gallery/videos" },
+      { title: "Photo Gallery", path: "/gallery/photo-gallery" },
+      { title: "Video Gallery", path: "/gallery/video-gallery" },
     ],
   },
   {
     title: "Contact Us",
     path: "/contact-us",
-    children: [
-      { title: "Contact Form", path: "/contact-us/contact-form" },
-    ],
+    // children: [{ title: "Contact Form", path: "/contact-us" }],
   },
 ];
 

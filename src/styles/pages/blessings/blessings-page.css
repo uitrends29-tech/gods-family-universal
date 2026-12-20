@@ -1,0 +1,1236 @@
+
+/* =========================================
+   BLESSINGS PAGE
+   Theme: Plum, Purple & Gold
+========================================= */
+
+.blessings-page {
+  --blessing-primary: #6e1f61;
+  --blessing-dark: #3d1738;
+  --blessing-accent: #d4a64a;
+  --blessing-bg: #f7f3f7;
+  --blessing-light: #fcf9fc;
+  --blessing-text: #281d29;
+  --blessing-muted: #665568;
+  --blessing-border: #e8dfe7;
+
+  width: 100%;
+  overflow: hidden;
+  color: var(--blessing-text);
+  background: #ffffff;
+}
+
+.blessings-page * {
+  box-sizing: border-box;
+}
+
+.blessings-page a {
+  text-decoration: none;
+}
+
+.blessing-eyebrow {
+  display: inline-block;
+  color: var(--blessing-primary);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.blessings-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 650px;
+  padding: 90px 24px 75px;
+  overflow: hidden;
+  color: #ffffff;
+  text-align: center;
+  background:
+    radial-gradient(
+      circle at 15% 20%,
+      rgba(212, 166, 74, 0.16),
+      transparent 28%
+    ),
+    radial-gradient(
+      circle at 85% 80%,
+      rgba(255, 255, 255, 0.08),
+      transparent 30%
+    ),
+    linear-gradient(135deg, #281027 0%, #3d1738 48%, #6e1f61 100%);
+}
+
+.blessings-hero-decoration {
+  position: absolute;
+  border: 1px solid rgba(212, 166, 74, 0.24);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.blessings-hero-decoration-one {
+  top: -180px;
+  right: -110px;
+  width: 500px;
+  height: 500px;
+}
+
+.blessings-hero-decoration-two {
+  bottom: -260px;
+  left: -130px;
+  width: 570px;
+  height: 570px;
+}
+
+.blessings-hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 950px;
+  margin: auto;
+}
+
+.blessings-hero-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 27px;
+  padding: 10px 19px;
+  border: 1px solid rgba(212, 166, 74, 0.55);
+  border-radius: 30px;
+  color: #f3d99d;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.blessings-hero-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 82px;
+  height: 82px;
+  margin: 0 auto 22px;
+  border: 1px solid rgba(212, 166, 74, 0.65);
+  border-radius: 50%;
+  color: var(--blessing-accent);
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.blessings-hero-icon svg {
+  width: 39px;
+  height: 39px;
+  stroke-width: 1.5;
+}
+
+.blessings-hero h1 {
+  margin: 0 0 16px;
+  color: #ffffff;
+  font-size: clamp(42px, 6vw, 72px);
+  font-weight: 850;
+  letter-spacing: 5px;
+  line-height: 1.1;
+}
+
+.blessings-hero h2 {
+  max-width: 760px;
+  margin: 0 auto 28px;
+  color: #f5e9f3;
+  font-size: clamp(19px, 2.4vw, 27px);
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.blessings-hero-verse {
+  max-width: 720px;
+  margin: 0 auto 30px;
+  padding: 23px 30px;
+  border-top: 1px solid rgba(212, 166, 74, 0.45);
+  border-bottom: 1px solid rgba(212, 166, 74, 0.45);
+}
+
+.blessings-hero-verse svg {
+  color: var(--blessing-accent);
+}
+
+.blessings-hero-verse p {
+  margin: 12px 0;
+  color: #ffffff;
+  font-family: Georgia, serif;
+  font-size: 18px;
+  font-style: italic;
+  line-height: 1.8;
+}
+
+.blessings-hero-verse span {
+  color: #e7c778;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.blessings-hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 50px;
+  padding: 14px 25px;
+  border-radius: 4px;
+  color: var(--blessing-dark);
+  background: var(--blessing-accent);
+  font-size: 13px;
+  font-weight: 800;
+  transition: 0.25s ease;
+}
+
+.blessings-hero-button:hover {
+  color: var(--blessing-dark);
+  background: #f0d18b;
+  transform: translateY(-3px);
+}
+
+.blessings-hero-bottom {
+  position: absolute;
+  right: 15px;
+  bottom: 23px;
+  left: 15px;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.blessings-hero-bottom span {
+  padding: 0 9px;
+  color: var(--blessing-accent);
+}
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.blessings-introduction {
+  display: grid;
+  grid-template-columns: 0.78fr 1.5fr;
+  align-items: center;
+  gap: 65px;
+  max-width: 1240px;
+  margin: auto;
+  padding: 100px 35px;
+}
+
+.blessings-intro-visual {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 390px;
+  border-radius: 180px 180px 12px 12px;
+  background: linear-gradient(145deg, #f3e9f1, #fcf8e9);
+}
+
+.blessings-intro-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 190px;
+  height: 190px;
+  border: 1px solid rgba(212, 166, 74, 0.75);
+  border-radius: 50%;
+  color: #ffffff;
+  background: linear-gradient(145deg, #6e1f61, #3d1738);
+  box-shadow: 0 15px 40px rgba(61, 23, 56, 0.2);
+}
+
+.blessings-intro-circle svg {
+  stroke-width: 1.35;
+}
+
+.blessings-intro-small-icon {
+  position: absolute;
+  top: 65px;
+  right: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border: 1px solid var(--blessing-accent);
+  border-radius: 50%;
+  color: var(--blessing-primary);
+  background: #ffffff;
+}
+
+.blessings-intro-visual > span {
+  margin-top: 30px;
+  color: var(--blessing-primary);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+.blessings-intro-content h2 {
+  margin: 12px 0 22px;
+  color: var(--blessing-dark);
+  font-size: clamp(25px, 3vw, 36px);
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.blessings-intro-content p {
+  margin: 0 0 16px;
+  color: var(--blessing-muted);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* =========================================
+   COMMON SECTION HEADING
+========================================= */
+
+.blessings-section-heading {
+  max-width: 760px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+
+.blessings-section-heading h2 {
+  margin: 12px 0;
+  color: var(--blessing-dark);
+  font-size: clamp(25px, 3vw, 36px);
+  font-weight: 850;
+  line-height: 1.35;
+}
+
+.blessings-section-heading p {
+  margin: 0;
+  color: var(--blessing-muted);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.blessings-heading-line {
+  width: 65px;
+  height: 3px;
+  margin: 22px auto 0;
+  background: var(--blessing-accent);
+}
+
+/* =========================================
+   THREE BLESSINGS MINISTRIES
+========================================= */
+
+.blessings-three-section {
+  padding: 95px 30px 105px;
+  background: var(--blessing-bg);
+}
+
+.blessings-three-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.blessings-ministry-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  padding: 32px 28px 25px;
+  border: 1px solid var(--blessing-border);
+  border-radius: 9px;
+  background: #ffffff;
+  box-shadow: 0 8px 28px rgba(61, 23, 56, 0.045);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.blessings-ministry-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 18px 38px rgba(61, 23, 56, 0.11);
+}
+
+.blessings-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.blessings-card-number {
+  color: #e8dce7;
+  font-size: 43px;
+  font-weight: 850;
+  line-height: 1;
+}
+
+.blessings-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 67px;
+  height: 67px;
+  border-radius: 50%;
+  color: var(--blessing-primary);
+  background: #f5edf4;
+}
+
+.blessings-card-icon svg {
+  stroke-width: 1.6;
+}
+
+.blessings-ministry-card h3 {
+  margin: 0 0 9px;
+  color: var(--blessing-dark);
+  font-size: 21px;
+  font-weight: 850;
+  line-height: 1.35;
+}
+
+.blessings-ministry-card h4 {
+  margin: 0 0 18px;
+  color: #a47b35;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  line-height: 1.7;
+}
+
+.blessings-ministry-card > p {
+  flex: 1;
+  margin: 0 0 25px;
+  color: var(--blessing-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.blessings-card-bottom {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding-top: 17px;
+  border-top: 1px solid var(--blessing-border);
+  color: var(--blessing-primary);
+}
+
+.blessings-card-bottom svg {
+  color: var(--blessing-accent);
+}
+
+.blessings-card-bottom span {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* =========================================
+   PRAYER CONTACT BANDS
+========================================= */
+
+.blessing-prayer-contact {
+  padding: 78px 30px;
+  color: #ffffff;
+  background: linear-gradient(120deg, #3d1738, #6e1f61);
+}
+
+.blessing-prayer-contact-inner {
+  max-width: 1160px;
+  margin: auto;
+}
+
+.blessing-prayer-contact .blessing-eyebrow {
+  color: #e7c778;
+}
+
+.blessing-prayer-contact-heading {
+  max-width: 700px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+.blessing-prayer-contact-heading h2 {
+  margin: 12px 0;
+  color: #ffffff;
+  font-size: clamp(27px, 3vw, 37px);
+  font-weight: 850;
+}
+
+.blessing-prayer-contact-heading p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.blessing-contact-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.blessing-contact-column {
+  display: grid;
+  grid-template-columns: 55px minmax(0, 1fr);
+  gap: 17px;
+  padding: 27px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.075);
+}
+
+.blessing-contact-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 53px;
+  height: 53px;
+  border-radius: 50%;
+  color: var(--blessing-dark);
+  background: var(--blessing-accent);
+}
+
+.blessing-contact-column h3 {
+  margin: 3px 0 17px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 750;
+  line-height: 1.5;
+}
+
+.blessing-whatsapp-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.blessing-whatsapp-links a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+  padding: 11px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.07);
+  font-size: 12px;
+  font-weight: 650;
+  transition: 0.25s ease;
+}
+
+.blessing-whatsapp-links a svg:first-child {
+  flex-shrink: 0;
+  color: #e7c778;
+}
+
+.blessing-whatsapp-links a svg:last-child {
+  flex-shrink: 0;
+  opacity: 0.7;
+}
+
+.blessing-whatsapp-links a:hover {
+  border-color: var(--blessing-accent);
+  color: #ffffff;
+  background: rgba(212, 166, 74, 0.17);
+}
+
+/* Light version */
+
+.blessing-prayer-contact-light {
+  color: var(--blessing-text);
+  background: var(--blessing-bg);
+}
+
+.blessing-prayer-contact-light .blessing-prayer-contact-heading h2 {
+  color: var(--blessing-dark);
+}
+
+.blessing-prayer-contact-light .blessing-prayer-contact-heading p {
+  color: var(--blessing-muted);
+}
+
+.blessing-prayer-contact-light .blessing-contact-column {
+  border-color: var(--blessing-border);
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(61, 23, 56, 0.05);
+}
+
+.blessing-prayer-contact-light .blessing-contact-column h3 {
+  color: var(--blessing-dark);
+}
+
+.blessing-prayer-contact-light .blessing-contact-icon {
+  color: #ffffff;
+  background: var(--blessing-primary);
+}
+
+.blessing-prayer-contact-light .blessing-whatsapp-links a {
+  border-color: var(--blessing-border);
+  color: var(--blessing-primary);
+  background: #faf6fa;
+}
+
+.blessing-prayer-contact-light .blessing-whatsapp-links a svg:first-child {
+  color: var(--blessing-primary);
+}
+
+.blessing-prayer-contact-light .blessing-whatsapp-links a:hover {
+  border-color: var(--blessing-accent);
+  background: #f8f0df;
+}
+
+/* =========================================
+   BIBLE SCRIPTURES
+========================================= */
+
+.blessings-scriptures {
+  padding: 100px 30px;
+  background: #ffffff;
+}
+
+.blessings-scriptures-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.blessings-scripture-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 250px;
+  padding: 25px 24px;
+  border: 1px solid var(--blessing-border);
+  border-radius: 7px;
+  background: var(--blessing-light);
+  transition: 0.25s ease;
+}
+
+.blessings-scripture-card:hover {
+  border-color: var(--blessing-accent);
+  transform: translateY(-4px);
+}
+
+.blessings-scripture-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 17px;
+  color: var(--blessing-primary);
+}
+
+.blessings-scripture-number {
+  color: #b8a3b5;
+  font-size: 13px;
+  font-weight: 850;
+  letter-spacing: 1px;
+}
+
+.blessings-scripture-top svg {
+  color: var(--blessing-accent);
+}
+
+.blessings-scripture-card h3 {
+  margin: 0 0 12px;
+  color: var(--blessing-primary);
+  font-size: 18px;
+  font-weight: 850;
+}
+
+.blessings-scripture-card p {
+  flex: 1;
+  margin: 0 0 18px;
+  color: var(--blessing-muted);
+  font-family: Georgia, serif;
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.85;
+}
+
+.blessings-scripture-version {
+  padding-top: 13px;
+  border-top: 1px solid var(--blessing-border);
+  color: #9b783c;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+/* =========================================
+   PERSONAL INVITATION
+========================================= */
+
+.blessings-invitation {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  align-items: start;
+  gap: 35px;
+  max-width: 1120px;
+  margin: auto;
+  padding: 100px 35px;
+}
+
+.blessings-invitation-symbol {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 105px;
+  height: 105px;
+  border-radius: 50%;
+  color: #ffffff;
+  background: linear-gradient(145deg, #6e1f61, #3d1738);
+  box-shadow: 0 12px 30px rgba(61, 23, 56, 0.18);
+}
+
+.blessings-invitation-symbol svg {
+  stroke-width: 1.5;
+}
+
+.blessings-invitation-content h2 {
+  margin: 12px 0 22px;
+  color: var(--blessing-dark);
+  font-size: clamp(25px, 3vw, 35px);
+  font-weight: 850;
+  line-height: 1.35;
+}
+
+.blessings-invitation-content > p {
+  margin: 0 0 17px;
+  color: var(--blessing-muted);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.blessings-invitation-highlight {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 25px 0;
+  padding: 18px 21px;
+  border-left: 4px solid var(--blessing-accent);
+  color: var(--blessing-primary);
+  background: #f8f2f7;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.blessings-invitation-highlight svg {
+  flex-shrink: 0;
+  color: var(--blessing-accent);
+}
+
+.blessings-invitation-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+  padding: 15px 23px;
+  border-radius: 4px;
+  color: #ffffff;
+  background: var(--blessing-primary);
+  font-size: 13px;
+  font-weight: 750;
+  transition: 0.25s ease;
+}
+
+.blessings-invitation-button:hover {
+  color: #ffffff;
+  background: var(--blessing-dark);
+  transform: translateY(-3px);
+}
+
+/* =========================================
+   CONTACT DETAILS
+========================================= */
+
+.blessings-contact-section {
+  padding: 95px 25px 105px;
+  background: var(--blessing-bg);
+}
+
+.blessings-contact-heading {
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+.blessings-contact-heading h2 {
+  margin: 12px 0 8px;
+  color: var(--blessing-dark);
+  font-size: clamp(26px, 3vw, 37px);
+  font-weight: 850;
+}
+
+.blessings-contact-heading p {
+  margin: 0;
+  color: var(--blessing-muted);
+  font-size: 15px;
+}
+
+.blessings-contact-card {
+  max-width: 760px;
+  margin: auto;
+  padding: 42px;
+  border: 1px solid var(--blessing-border);
+  border-radius: 9px;
+  background: #ffffff;
+  box-shadow: 0 12px 35px rgba(61, 23, 56, 0.07);
+  text-align: center;
+}
+
+.blessings-contact-founder-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 17px;
+  border-radius: 50%;
+  color: #ffffff;
+  background: var(--blessing-primary);
+}
+
+.blessings-contact-card > span {
+  color: #a47b35;
+  font-size: 11px;
+  font-weight: 850;
+  letter-spacing: 2px;
+}
+
+.blessings-contact-card > h3 {
+  margin: 9px 0 5px;
+  color: var(--blessing-dark);
+  font-size: 27px;
+  font-weight: 850;
+}
+
+.blessings-contact-card > p {
+  color: var(--blessing-muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.blessings-contact-divider {
+  width: 75px;
+  height: 3px;
+  margin: 26px auto;
+  background: var(--blessing-accent);
+}
+
+.blessings-contact-details {
+  display: grid;
+  gap: 25px;
+  text-align: left;
+}
+
+.blessings-contact-detail {
+  display: grid;
+  grid-template-columns: 45px minmax(0, 1fr);
+  gap: 15px;
+  padding: 20px;
+  border-radius: 6px;
+  background: var(--blessing-light);
+}
+
+.blessings-contact-detail > svg {
+  margin-top: 3px;
+  color: var(--blessing-primary);
+}
+
+.blessings-contact-detail h4 {
+  margin: 0 0 13px;
+  color: var(--blessing-dark);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.blessings-contact-detail .blessing-whatsapp-links {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.blessings-contact-detail .blessing-whatsapp-links a {
+  border-color: var(--blessing-border);
+  color: var(--blessing-primary);
+  background: #ffffff;
+}
+
+.blessings-contact-detail .blessing-whatsapp-links a svg:first-child {
+  color: var(--blessing-primary);
+}
+
+.blessings-contact-detail .blessing-whatsapp-links a:hover {
+  border-color: var(--blessing-accent);
+  background: #f8f0df;
+}
+
+.blessings-contact-detail > div > a {
+  display: block;
+  width: fit-content;
+  margin: 8px 0;
+  color: var(--blessing-primary);
+  font-size: 14px;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.blessings-contact-detail > div > a:hover {
+  color: #a47b35;
+  text-decoration: underline;
+}
+
+.blessings-contact-card .blessings-contact-note {
+  margin: 25px 0 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--blessing-border);
+  color: var(--blessing-muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   CLOSING
+========================================= */
+
+.blessings-closing {
+  position: relative;
+  padding: 75px 25px;
+  color: #ffffff;
+  background: linear-gradient(125deg, #281027, #3d1738 55%, #6e1f61);
+  text-align: center;
+}
+
+.blessings-closing-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 66px;
+  height: 66px;
+  margin: 0 auto 22px;
+  border: 1px solid rgba(212, 166, 74, 0.6);
+  border-radius: 50%;
+  color: var(--blessing-accent);
+}
+
+.blessings-closing h2 {
+  margin: 0 0 10px;
+  color: #ffffff;
+  font-size: clamp(25px, 3vw, 35px);
+  font-weight: 850;
+  letter-spacing: 1.5px;
+}
+
+.blessings-closing h3 {
+  margin: 0;
+  color: #e7c778;
+  font-size: 16px;
+  font-weight: 550;
+}
+
+.blessings-closing-divider {
+  width: 65px;
+  height: 2px;
+  margin: 25px auto;
+  background: var(--blessing-accent);
+}
+
+.blessings-closing-motto {
+  max-width: 760px;
+  margin: 0 auto 17px;
+  color: #f6edf5;
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-style: italic;
+  line-height: 1.8;
+}
+
+.blessings-closing-blessing {
+  margin: 0;
+  color: #e7c778;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* =========================================
+   RESPONSIVE - TABLETS
+========================================= */
+
+@media (max-width: 1024px) {
+  .blessings-introduction {
+    grid-template-columns: 0.7fr 1.3fr;
+    gap: 35px;
+    padding: 75px 28px;
+  }
+
+  .blessings-intro-visual {
+    min-height: 340px;
+  }
+
+  .blessings-intro-circle {
+    width: 155px;
+    height: 155px;
+  }
+
+  .blessings-three-grid {
+    gap: 17px;
+  }
+
+  .blessings-ministry-card {
+    padding: 26px 20px 22px;
+  }
+
+  .blessings-scriptures-grid {
+    gap: 15px;
+  }
+
+  .blessing-contact-column {
+    grid-template-columns: 45px minmax(0, 1fr);
+    gap: 12px;
+    padding: 21px 17px;
+  }
+}
+
+@media (max-width: 768px) {
+  .blessings-hero {
+    min-height: 590px;
+    padding: 75px 20px;
+  }
+
+  .blessings-hero h1 {
+    letter-spacing: 3px;
+  }
+
+  .blessings-hero-verse {
+    padding: 20px 15px;
+  }
+
+  .blessings-hero-verse p {
+    font-size: 16px;
+  }
+
+  .blessings-introduction {
+    grid-template-columns: 1fr;
+    gap: 38px;
+    padding: 70px 24px;
+  }
+
+  .blessings-intro-visual {
+    min-height: 290px;
+    max-width: 420px;
+    width: 100%;
+    margin: auto;
+    border-radius: 150px 150px 10px 10px;
+  }
+
+  .blessings-intro-circle {
+    width: 145px;
+    height: 145px;
+  }
+
+  .blessings-three-section,
+  .blessings-scriptures {
+    padding: 75px 22px;
+  }
+
+  .blessings-three-grid {
+    grid-template-columns: 1fr;
+    max-width: 560px;
+  }
+
+  .blessings-ministry-card {
+    padding: 28px;
+  }
+
+  .blessings-ministry-card > p {
+    font-size: 14px;
+  }
+
+  .blessing-contact-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .blessings-scriptures-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .blessings-invitation {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 75px 25px;
+  }
+
+  .blessings-invitation-symbol {
+    width: 80px;
+    height: 80px;
+  }
+
+  .blessings-invitation-symbol svg {
+    width: 43px;
+  }
+
+  .blessings-contact-card {
+    padding: 32px 22px;
+  }
+}
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 520px) {
+  .blessings-hero {
+    min-height: 560px;
+    padding: 65px 17px;
+  }
+
+  .blessings-hero-label {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+  }
+
+  .blessings-hero-icon {
+    width: 68px;
+    height: 68px;
+  }
+
+  .blessings-hero-icon svg {
+    width: 32px;
+  }
+
+  .blessings-hero h1 {
+    font-size: 40px;
+    letter-spacing: 2px;
+  }
+
+  .blessings-hero h2 {
+    font-size: 18px;
+  }
+
+  .blessings-hero-verse p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .blessings-hero-bottom {
+    font-size: 8px;
+    letter-spacing: 1.5px;
+  }
+
+  .blessings-introduction {
+    padding: 60px 20px;
+  }
+
+  .blessings-intro-content h2 {
+    font-size: 26px;
+  }
+
+  .blessings-intro-content p {
+    font-size: 14px;
+    line-height: 1.85;
+  }
+
+  .blessings-three-section,
+  .blessings-scriptures {
+    padding: 65px 17px;
+  }
+
+  .blessings-section-heading {
+    margin-bottom: 35px;
+  }
+
+  .blessings-section-heading h2 {
+    font-size: 25px;
+  }
+
+  .blessings-ministry-card {
+    padding: 25px 21px;
+  }
+
+  .blessing-prayer-contact {
+    padding: 65px 17px;
+  }
+
+  .blessing-prayer-contact-heading h2 {
+    font-size: 27px;
+  }
+
+  .blessing-contact-column {
+    grid-template-columns: 1fr;
+    padding: 22px 17px;
+  }
+
+  .blessing-contact-icon {
+    width: 47px;
+    height: 47px;
+  }
+
+  .blessing-whatsapp-links {
+    grid-template-columns: 1fr;
+  }
+
+  .blessing-whatsapp-links a {
+    font-size: 12px;
+  }
+
+  .blessings-scriptures-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .blessings-scripture-card {
+    min-height: auto;
+  }
+
+  .blessings-invitation {
+    padding: 65px 20px;
+  }
+
+  .blessings-invitation-content h2 {
+    font-size: 26px;
+  }
+
+  .blessings-invitation-content > p {
+    font-size: 14px;
+  }
+
+  .blessings-invitation-highlight {
+    align-items: flex-start;
+    font-size: 13px;
+  }
+
+  .blessings-contact-section {
+    padding: 65px 16px;
+  }
+
+  .blessings-contact-card {
+    padding: 28px 17px;
+  }
+
+  .blessings-contact-card > h3 {
+    font-size: 24px;
+  }
+
+  .blessings-contact-detail {
+    grid-template-columns: 1fr;
+    padding: 17px;
+  }
+
+  .blessings-contact-detail .blessing-whatsapp-links {
+    grid-template-columns: 1fr;
+  }
+
+  .blessings-closing {
+    padding: 65px 20px;
+  }
+
+  .blessings-closing-motto {
+    font-size: 16px;
+  }
+}

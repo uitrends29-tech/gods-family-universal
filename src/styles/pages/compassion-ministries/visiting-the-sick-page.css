@@ -1,0 +1,1797 @@
+
+/* =========================================
+   VISITING THE SICK
+   GOD'S FAMILY – COMPASSION MINISTRIES
+========================================= */
+
+.vts-page {
+  --vts-primary: #6e1f61;
+  --vts-deep: #3d1738;
+  --vts-accent: #d4a64a;
+  --vts-bg: #f7f3f7;
+  --vts-light: #fcf9fc;
+  --vts-text: #281d29;
+  --vts-muted: #665568;
+  --vts-border: #e8dfe7;
+
+  width: 100%;
+  overflow: hidden;
+  background: #fff;
+  color: var(--vts-text);
+}
+
+.vts-page *,
+.vts-page *::before,
+.vts-page *::after {
+  box-sizing: border-box;
+}
+
+.vts-page a {
+  text-decoration: none;
+}
+
+.vts-page p {
+  line-height: 1.85;
+}
+
+.vts-container {
+  width: min(1160px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.vts-section-space {
+  padding: 100px 0;
+}
+
+.vts-eyebrow {
+  display: inline-block;
+  color: var(--vts-primary);
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 1.9px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.vts-hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 78% 35%, rgba(212,166,74,.15), transparent 28%),
+    linear-gradient(125deg, #30132d 0%, #4c1b45 52%, #6e1f61 100%);
+  color: #fff;
+}
+
+.vts-hero-pattern,
+.vts-final-pattern {
+  position: absolute;
+  inset: 0;
+  opacity: .12;
+  background-image: radial-gradient(rgba(255,255,255,.7) .7px, transparent .7px);
+  background-size: 23px 23px;
+  pointer-events: none;
+}
+
+.vts-hero-inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  align-items: center;
+  gap: 55px;
+  width: min(1160px, calc(100% - 48px));
+  min-height: 610px;
+  margin: 0 auto;
+  padding: 85px 0 75px;
+}
+
+.vts-hero-content {
+  max-width: 680px;
+}
+
+.vts-hero-kicker {
+  display: block;
+  margin-bottom: 25px;
+  color: #e9cb8a;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.vts-hero-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 22px;
+  padding: 9px 14px;
+  border: 1px solid rgba(232,199,127,.4);
+  color: #f0dcae;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.vts-hero-label svg {
+  color: var(--vts-accent);
+}
+
+.vts-hero h1 {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(48px, 6.7vw, 79px);
+  font-weight: 850;
+  letter-spacing: -3px;
+  line-height: .97;
+}
+
+.vts-hero h1 span {
+  display: block;
+  margin-top: 10px;
+  color: #e9c77f;
+}
+
+.vts-hero h2 {
+  max-width: 590px;
+  margin: 26px 0;
+  color: rgba(255,255,255,.9);
+  font-family: Georgia, serif;
+  font-size: clamp(19px, 2.5vw, 27px);
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.vts-hero-verse {
+  position: relative;
+  max-width: 550px;
+  margin-top: 30px;
+  padding: 22px 24px;
+  border-left: 3px solid var(--vts-accent);
+  background: rgba(255,255,255,.075);
+}
+
+.vts-quote-mark {
+  position: absolute;
+  top: -12px;
+  left: 13px;
+  color: var(--vts-accent);
+  font-family: Georgia, serif;
+  font-size: 57px;
+  line-height: 1;
+  opacity: .8;
+}
+
+.vts-hero-verse p {
+  position: relative;
+  margin: 0 0 12px;
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: 18px;
+  font-style: italic;
+}
+
+.vts-hero-verse strong {
+  color: #e9c77f;
+  font-size: 10px;
+  letter-spacing: 1.7px;
+}
+
+.vts-hero-button,
+.vts-final-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 29px;
+  padding: 15px 22px;
+  background: var(--vts-accent);
+  color: #32132f;
+  font-size: 11px;
+  font-weight: 850;
+  letter-spacing: .5px;
+  transition: .25s ease;
+}
+
+.vts-hero-button:hover,
+.vts-final-button:hover {
+  transform: translateY(-3px);
+  background: #e8c477;
+}
+
+/* Hero visual */
+
+.vts-hero-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 430px;
+}
+
+.vts-visual-orbit {
+  position: absolute;
+  width: 330px;
+  height: 330px;
+  border: 1px solid rgba(232,199,127,.4);
+  border-radius: 50%;
+}
+
+.vts-orbit-two {
+  width: 265px;
+  height: 265px;
+  border-style: dashed;
+  border-color: rgba(255,255,255,.25);
+}
+
+.vts-visual-center {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 220px;
+  height: 220px;
+  border: 1px solid rgba(232,199,127,.45);
+  border-radius: 50%;
+  background: rgba(255,255,255,.07);
+  box-shadow: 0 25px 65px rgba(0,0,0,.2);
+}
+
+.vts-visual-cross {
+  display: grid;
+  place-items: center;
+  width: 115px;
+  height: 115px;
+  border: 1px solid rgba(232,199,127,.5);
+  border-radius: 50%;
+  color: #f0dcae;
+}
+
+.vts-visual-heart {
+  position: absolute;
+  right: 25px;
+  bottom: 28px;
+  display: grid;
+  place-items: center;
+  width: 65px;
+  height: 65px;
+  border: 5px solid #4c1b45;
+  border-radius: 50%;
+  background: var(--vts-accent);
+  color: var(--vts-deep);
+}
+
+.vts-floating-card {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 16px;
+  border: 1px solid rgba(255,255,255,.15);
+  background: rgba(255,255,255,.1);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 750;
+  backdrop-filter: blur(8px);
+}
+
+.vts-floating-card svg {
+  color: var(--vts-accent);
+}
+
+.vts-floating-top {
+  top: 55px;
+  left: -5px;
+}
+
+.vts-floating-bottom {
+  right: -8px;
+  bottom: 105px;
+}
+
+.vts-visual-caption {
+  position: absolute;
+  bottom: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  color: #e9c77f;
+  font-size: 9px;
+  font-weight: 850;
+  letter-spacing: 1.6px;
+}
+
+.vts-caption-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--vts-accent);
+}
+
+.vts-hero-footer {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 55px;
+  padding: 19px 20px;
+  border-top: 1px solid rgba(255,255,255,.13);
+  background: rgba(0,0,0,.1);
+}
+
+.vts-hero-footer span {
+  color: #f0dcae;
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 2px;
+}
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.vts-introduction {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  align-items: center;
+  gap: 75px;
+  width: min(1100px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 105px 0;
+}
+
+.vts-intro-visual {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 450px;
+  padding: 30px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at center, rgba(212,166,74,.16), transparent 45%),
+    linear-gradient(145deg, #4c1b45, #6e1f61);
+  color: #fff;
+}
+
+.vts-intro-visual::before,
+.vts-intro-visual::after {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 270px;
+  height: 270px;
+  border: 1px solid rgba(232,199,127,.22);
+  border-radius: 50%;
+  content: "";
+  transform: translate(-50%, -50%);
+}
+
+.vts-intro-visual::after {
+  width: 210px;
+  height: 210px;
+  border-style: dashed;
+}
+
+.vts-intro-top,
+.vts-intro-bottom {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: #e9c77f;
+  font-size: 9px;
+  font-weight: 850;
+  letter-spacing: 1.7px;
+}
+
+.vts-intro-symbol {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+  margin: auto;
+  color: var(--vts-accent);
+}
+
+.vts-intro-symbol-ring {
+  display: grid;
+  place-items: center;
+  width: 150px;
+  height: 150px;
+  border: 1px solid rgba(232,199,127,.5);
+  border-radius: 50%;
+  background: rgba(255,255,255,.06);
+}
+
+.vts-intro-symbol > span {
+  color: #f0dcae;
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 2px;
+}
+
+.vts-intro-content h2 {
+  margin: 13px 0 23px;
+  color: var(--vts-deep);
+  font-size: clamp(28px, 3.5vw, 40px);
+  line-height: 1.2;
+}
+
+.vts-intro-content > p {
+  margin: 0 0 16px;
+  color: var(--vts-muted);
+  font-size: 13px;
+}
+
+.vts-intro-highlight {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 24px;
+  padding: 18px 20px;
+  border-left: 3px solid var(--vts-accent);
+  background: var(--vts-bg);
+  color: var(--vts-primary);
+}
+
+.vts-intro-highlight svg {
+  flex-shrink: 0;
+}
+
+.vts-intro-highlight strong {
+  color: var(--vts-deep);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   SECTION HEADINGS AND NUMBER HEADINGS
+========================================= */
+
+.vts-section-heading {
+  max-width: 790px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.vts-section-heading h2 {
+  margin: 13px 0 16px;
+  color: var(--vts-deep);
+  font-size: clamp(29px, 4vw, 42px);
+  line-height: 1.2;
+}
+
+.vts-section-heading > p {
+  max-width: 700px;
+  margin: 0 auto;
+  color: var(--vts-muted);
+  font-size: 14px;
+}
+
+.vts-heading-line {
+  display: block;
+  width: 60px;
+  height: 3px;
+  margin: 22px auto 0;
+  background: var(--vts-accent);
+}
+
+.vts-number-heading {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 45px;
+}
+
+.vts-section-number {
+  color: rgba(110,31,97,.14);
+  font-size: 82px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.vts-number-heading h2 {
+  max-width: 750px;
+  margin: 8px 0 0;
+  color: var(--vts-deep);
+  font-size: clamp(27px, 3.5vw, 39px);
+  line-height: 1.2;
+}
+
+/* =========================================
+   SHARED NUMBERED LIST
+========================================= */
+
+.vts-numbered-list {
+  display: grid;
+  gap: 0;
+}
+
+.vts-numbered-item {
+  display: grid;
+  grid-template-columns: 29px 20px 1fr;
+  align-items: start;
+  gap: 12px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--vts-border);
+}
+
+.vts-item-number {
+  color: #b18b45;
+  font-size: 10px;
+  font-weight: 850;
+}
+
+.vts-numbered-item > svg {
+  margin-top: 2px;
+  color: var(--vts-primary);
+}
+
+.vts-numbered-item p {
+  margin: 0;
+  color: var(--vts-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   HEALING PRAYER SECTION
+========================================= */
+
+.vts-prayer-section {
+  background: var(--vts-bg);
+}
+
+.vts-prayer-layout {
+  display: grid;
+  grid-template-columns: 1.25fr .75fr;
+  align-items: start;
+  gap: 35px;
+}
+
+.vts-prayer-main {
+  padding: 35px;
+  background: #fff;
+}
+
+.vts-prayer-intro {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.vts-round-icon {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--vts-bg);
+  color: var(--vts-primary);
+}
+
+.vts-prayer-intro h3 {
+  margin: 3px 0 10px;
+  color: var(--vts-deep);
+  font-size: 23px;
+}
+
+.vts-prayer-intro p,
+.vts-prayer-description {
+  margin: 0;
+  color: var(--vts-muted);
+  font-size: 13px;
+}
+
+.vts-prayer-description {
+  margin-bottom: 28px;
+}
+
+.vts-prayer-list-heading,
+.vts-fasting-list-heading,
+.vts-invitation-subheading {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin: 25px 0 10px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--vts-border);
+  color: var(--vts-primary);
+}
+
+.vts-prayer-list-heading h3,
+.vts-fasting-list-heading h3,
+.vts-invitation-subheading h3 {
+  margin: 0;
+  color: var(--vts-deep);
+  font-size: 13px;
+  letter-spacing: .7px;
+}
+
+.vts-prayer-belief {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-top: 28px;
+  padding: 22px;
+  border-left: 3px solid var(--vts-accent);
+  background: var(--vts-bg);
+  color: var(--vts-primary);
+}
+
+.vts-prayer-belief svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.vts-prayer-belief p {
+  margin: 0;
+  color: var(--vts-deep);
+  font-size: 13px;
+}
+
+/* Prayer sidebar and contact boxes */
+
+.vts-prayer-sidebar {
+  padding: 30px;
+  background: var(--vts-deep);
+  color: #fff;
+}
+
+.vts-sidebar-icon {
+  display: grid;
+  place-items: center;
+  width: 70px;
+  height: 70px;
+  margin-bottom: 23px;
+  border: 1px solid rgba(232,199,127,.5);
+  border-radius: 50%;
+  color: var(--vts-accent);
+}
+
+.vts-prayer-sidebar > .vts-eyebrow {
+  color: #e9c77f;
+}
+
+.vts-prayer-sidebar > h3 {
+  margin: 9px 0 12px;
+  color: #fff;
+  font-size: 27px;
+}
+
+.vts-prayer-sidebar > p {
+  margin: 0 0 24px;
+  color: rgba(255,255,255,.78);
+  font-size: 13px;
+}
+
+.vts-contact-box {
+  margin-top: 18px;
+  padding: 20px;
+  border: 1px solid var(--vts-border);
+  background: #fff;
+}
+
+.vts-contact-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 17px;
+}
+
+.vts-contact-icon {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 43px;
+  height: 43px;
+  border-radius: 50%;
+  background: #f0f7f0;
+  color: #398b58;
+}
+
+.vts-contact-heading > div > .vts-eyebrow {
+  color: var(--vts-primary);
+  font-size: 8px;
+  letter-spacing: 1.1px;
+}
+
+.vts-contact-heading h3 {
+  margin: 4px 0 0;
+  color: var(--vts-deep);
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.vts-contact-list {
+  display: grid;
+  gap: 8px;
+}
+
+.vts-contact-link {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 10px;
+  border: 1px solid var(--vts-border);
+  background: var(--vts-light);
+  color: var(--vts-deep);
+  font-size: 11px;
+  font-weight: 750;
+  transition: .2s ease;
+}
+
+.vts-contact-link svg:first-child {
+  flex-shrink: 0;
+  color: #398b58;
+}
+
+.vts-contact-link span {
+  flex: 1;
+}
+
+.vts-contact-link svg:last-child {
+  color: var(--vts-muted);
+}
+
+.vts-contact-link:hover {
+  transform: translateX(3px);
+  border-color: var(--vts-primary);
+}
+
+/* =========================================
+   HOSPITAL AND HOME VISITS
+========================================= */
+
+.vts-visits-section {
+  background: #fff;
+}
+
+.vts-visit-intro-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-bottom: 45px;
+}
+
+.vts-visit-intro-card {
+  padding: 32px;
+  border: 1px solid var(--vts-border);
+  background: var(--vts-light);
+}
+
+.vts-visit-icon {
+  display: grid;
+  place-items: center;
+  width: 65px;
+  height: 65px;
+  margin-bottom: 21px;
+  background: var(--vts-primary);
+  color: #fff;
+}
+
+.vts-visit-intro-card h3 {
+  margin: 0 0 12px;
+  color: var(--vts-deep);
+  font-size: 23px;
+}
+
+.vts-visit-intro-card p {
+  margin: 0;
+  color: var(--vts-muted);
+  font-size: 13px;
+}
+
+.vts-visit-activities {
+  display: grid;
+  grid-template-columns: .7fr 1.3fr;
+  gap: 45px;
+  padding: 38px;
+  background: var(--vts-bg);
+}
+
+.vts-visit-activities-heading {
+  align-self: start;
+  padding: 20px 0;
+}
+
+.vts-visit-activities-heading h3 {
+  margin: 12px 0;
+  color: var(--vts-deep);
+  font-size: 32px;
+}
+
+.vts-visit-activities-heading p {
+  margin: 0;
+  color: var(--vts-muted);
+  font-size: 13px;
+}
+
+.vts-visit-list .vts-numbered-item {
+  border-color: var(--vts-border);
+}
+
+.vts-visit-bottom {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin-top: 28px;
+  padding: 27px;
+  border: 1px solid var(--vts-border);
+}
+
+.vts-visit-bottom-icon {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: var(--vts-bg);
+  color: var(--vts-primary);
+}
+
+.vts-visit-bottom h3 {
+  margin: 0 0 8px;
+  color: var(--vts-deep);
+  font-size: 20px;
+}
+
+.vts-visit-bottom p {
+  margin: 0;
+  color: var(--vts-muted);
+  font-size: 13px;
+}
+
+.vts-privacy-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 14px !important;
+  color: var(--vts-primary) !important;
+  font-weight: 650;
+}
+
+.vts-privacy-note svg {
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+/* =========================================
+   FASTING PRAYER
+========================================= */
+
+.vts-fasting-section {
+  background: var(--vts-bg);
+}
+
+.vts-fasting-layout {
+  display: grid;
+  grid-template-columns: .72fr 1.28fr;
+  gap: 35px;
+  align-items: stretch;
+}
+
+.vts-fasting-art {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  padding: 35px;
+  background:
+    radial-gradient(circle at center, rgba(212,166,74,.16), transparent 45%),
+    linear-gradient(145deg, #4c1b45, #6e1f61);
+  color: #fff;
+  text-align: center;
+}
+
+.vts-fasting-art-circle {
+  display: grid;
+  place-items: center;
+  width: 125px;
+  height: 125px;
+  margin-bottom: 28px;
+  border: 1px solid rgba(232,199,127,.5);
+  border-radius: 50%;
+  color: var(--vts-accent);
+}
+
+.vts-fasting-art > span {
+  color: #e9c77f;
+  font-size: 9px;
+  font-weight: 850;
+  letter-spacing: 2px;
+}
+
+.vts-fasting-art h3 {
+  margin: 14px 0 10px;
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: 27px;
+}
+
+.vts-fasting-art p {
+  margin: 0;
+  color: rgba(255,255,255,.75);
+  font-size: 12px;
+}
+
+.vts-fasting-content {
+  padding: 32px;
+  background: #fff;
+}
+
+.vts-fasting-content > p {
+  margin: 0 0 17px;
+  color: var(--vts-muted);
+  font-size: 13px;
+}
+
+.vts-testimony-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-top: 25px;
+  padding: 20px;
+  background: var(--vts-bg);
+  color: var(--vts-primary);
+}
+
+.vts-testimony-note svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.vts-testimony-note p {
+  margin: 0;
+  color: var(--vts-muted);
+  font-size: 12px;
+}
+
+.vts-medical-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  margin-top: 30px;
+  padding: 25px;
+  border: 1px solid #e7d8b7;
+  background: #fffaf0;
+  color: #85652d;
+}
+
+.vts-medical-disclaimer > svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.vts-medical-disclaimer h3 {
+  margin: 0 0 8px;
+  color: #61461f;
+  font-size: 13px;
+  letter-spacing: .8px;
+}
+
+.vts-medical-disclaimer p {
+  margin: 0;
+  color: #6e5a3a;
+  font-size: 12px;
+}
+
+.vts-fasting-contacts {
+  display: grid;
+  grid-template-columns: .8fr 1fr 1fr;
+  align-items: start;
+  gap: 18px;
+  margin-top: 35px;
+}
+
+.vts-fasting-contacts > div:first-child {
+  padding: 20px 0;
+}
+
+.vts-fasting-contacts > div:first-child h3 {
+  margin: 10px 0;
+  color: var(--vts-deep);
+  font-size: 21px;
+  line-height: 1.35;
+}
+
+.vts-fasting-contacts > div:first-child p {
+  margin: 0;
+  color: var(--vts-muted);
+  font-size: 12px;
+}
+
+.vts-fasting-contacts .vts-contact-box {
+  margin-top: 0;
+  padding: 15px;
+}
+
+.vts-fasting-contacts .vts-contact-heading {
+  align-items: flex-start;
+}
+
+.vts-fasting-contacts .vts-contact-heading h3 {
+  font-size: 12px;
+}
+
+/* =========================================
+   SCRIPTURE CARDS
+========================================= */
+
+.vts-scripture-section {
+  background: #fff;
+}
+
+.vts-scripture-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.vts-scripture-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 260px;
+  padding: 29px;
+  border: 1px solid var(--vts-border);
+  background: var(--vts-light);
+}
+
+.vts-scripture-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--vts-primary);
+}
+
+.vts-scripture-top span {
+  color: #b18b45;
+  font-size: 11px;
+  font-weight: 850;
+}
+
+.vts-scripture-card h3 {
+  margin: 23px 0 12px;
+  color: var(--vts-primary);
+  font-size: 12px;
+  letter-spacing: 1.5px;
+}
+
+.vts-scripture-card > p {
+  flex: 1;
+  margin: 0 0 20px;
+  color: var(--vts-deep);
+  font-family: Georgia, serif;
+  font-size: 17px;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+.vts-scripture-card > strong {
+  color: var(--vts-muted);
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+.vts-scripture-featured {
+  border-color: var(--vts-deep);
+  background: var(--vts-deep);
+}
+
+.vts-scripture-featured .vts-scripture-top,
+.vts-scripture-featured h3 {
+  color: var(--vts-accent);
+}
+
+.vts-scripture-featured > p {
+  color: #fff;
+}
+
+.vts-scripture-featured > strong {
+  color: #e9c77f;
+}
+
+/* =========================================
+   INVITATION AND CONTACT
+========================================= */
+
+.vts-invitation-section {
+  background: var(--vts-bg);
+}
+
+.vts-invitation-layout {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 35px;
+  align-items: start;
+}
+
+.vts-invitation-content {
+  padding: 35px;
+  background: #fff;
+}
+
+.vts-invitation-content > p {
+  margin: 0 0 18px;
+  color: var(--vts-muted);
+  font-size: 13px;
+}
+
+.vts-invitation-subheading {
+  margin-top: 28px;
+}
+
+.vts-invitation-sidebar {
+  padding: 30px;
+  background: var(--vts-deep);
+  color: #fff;
+  scroll-margin-top: 110px;
+}
+
+.vts-invitation-sidebar-icon {
+  display: grid;
+  place-items: center;
+  width: 70px;
+  height: 70px;
+  margin-bottom: 23px;
+  border: 1px solid rgba(232,199,127,.5);
+  border-radius: 50%;
+  color: var(--vts-accent);
+}
+
+.vts-invitation-sidebar > .vts-eyebrow {
+  color: #e9c77f;
+}
+
+.vts-invitation-sidebar > h3 {
+  margin: 10px 0 12px;
+  color: #fff;
+  font-size: 25px;
+  line-height: 1.3;
+}
+
+.vts-invitation-sidebar > p {
+  margin: 0 0 20px;
+  color: rgba(255,255,255,.78);
+  font-size: 12px;
+}
+
+.vts-other-platforms {
+  margin-top: 22px;
+  padding: 19px;
+  background: rgba(255,255,255,.08);
+}
+
+.vts-other-platforms > p {
+  margin: 0 0 13px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.vts-other-platforms > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.vts-other-platforms span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 9px;
+  background: rgba(255,255,255,.1);
+  color: #f0dcae;
+  font-size: 10px;
+}
+
+.vts-other-platforms small {
+  display: block;
+  margin-top: 12px;
+  color: rgba(255,255,255,.7);
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.vts-information-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  margin-top: 27px;
+  padding: 20px;
+  background: var(--vts-bg);
+  color: var(--vts-primary);
+}
+
+.vts-information-note svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.vts-information-note p {
+  margin: 0;
+  color: var(--vts-muted);
+  font-size: 12px;
+}
+
+/* =========================================
+   SUPPORT
+========================================= */
+
+.vts-support-section {
+  background: #fff;
+}
+
+.vts-support-intro {
+  max-width: 900px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.vts-support-intro > p {
+  margin: 0 auto 14px;
+  color: var(--vts-muted);
+  font-size: 13px;
+}
+
+.vts-support-intro > p:first-child {
+  color: var(--vts-primary);
+  font-weight: 750;
+}
+
+.vts-support-layout {
+  display: grid;
+  grid-template-columns: .75fr 1.25fr;
+  gap: 35px;
+  padding: 35px;
+  background: var(--vts-bg);
+}
+
+.vts-support-card-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 28px;
+  background: var(--vts-deep);
+  color: #fff;
+}
+
+.vts-support-card-icon {
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 76px;
+  margin-bottom: 25px;
+  border: 1px solid rgba(232,199,127,.5);
+  border-radius: 50%;
+  color: var(--vts-accent);
+}
+
+.vts-support-card-heading > .vts-eyebrow {
+  color: #e9c77f;
+}
+
+.vts-support-card-heading h3 {
+  margin: 12px 0;
+  color: #fff;
+  font-size: 25px;
+  line-height: 1.3;
+}
+
+.vts-support-card-heading p {
+  margin: 0;
+  color: rgba(255,255,255,.75);
+  font-size: 12px;
+}
+
+.vts-support-list {
+  align-content: center;
+  padding: 10px 20px;
+  background: #fff;
+}
+
+.vts-support-closing {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 25px;
+  padding: 22px;
+  border-left: 3px solid var(--vts-accent);
+  background: var(--vts-light);
+  color: var(--vts-primary);
+}
+
+.vts-support-closing svg {
+  flex-shrink: 0;
+}
+
+.vts-support-closing p {
+  margin: 0;
+  color: var(--vts-deep);
+  font-size: 13px;
+  font-weight: 650;
+}
+
+/* =========================================
+   FINAL CTA
+========================================= */
+
+.vts-final-cta {
+  position: relative;
+  overflow: hidden;
+  padding: 90px 24px;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(212,166,74,.14), transparent 38%),
+    linear-gradient(130deg, #32132f, #6e1f61);
+  color: #fff;
+  text-align: center;
+}
+
+.vts-final-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.vts-final-icon {
+  display: grid;
+  place-items: center;
+  width: 95px;
+  height: 95px;
+  margin: 0 auto 27px;
+  border: 1px solid rgba(232,199,127,.55);
+  border-radius: 50%;
+  color: var(--vts-accent);
+}
+
+.vts-final-inner > .vts-eyebrow {
+  color: #e9c77f;
+}
+
+.vts-final-inner h2 {
+  margin: 16px 0 22px;
+  color: #fff;
+  font-size: clamp(29px, 4.5vw, 45px);
+  line-height: 1.25;
+}
+
+.vts-final-inner > p {
+  max-width: 750px;
+  margin: 0 auto 18px;
+  color: rgba(255,255,255,.82);
+  font-size: 13px;
+}
+
+.vts-final-ministry {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-top: 30px;
+}
+
+.vts-final-ministry strong {
+  color: #e9c77f;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.vts-final-ministry span {
+  color: rgba(255,255,255,.85);
+  font-size: 12px;
+}
+
+.vts-final-motto {
+  margin-top: 25px;
+  padding-top: 23px;
+  border-top: 1px solid rgba(255,255,255,.2);
+  color: #f0dcae;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+.vts-final-button {
+  margin-top: 28px;
+}
+
+.vts-final-inner .vts-final-blessing {
+  margin-top: 30px;
+  color: rgba(255,255,255,.75);
+  font-family: Georgia, serif;
+  font-size: 14px;
+  font-style: italic;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1024px) {
+  .vts-hero-inner {
+    gap: 28px;
+  }
+
+  .vts-visual-orbit {
+    width: 285px;
+    height: 285px;
+  }
+
+  .vts-orbit-two {
+    width: 230px;
+    height: 230px;
+  }
+
+  .vts-introduction {
+    gap: 45px;
+  }
+
+  .vts-prayer-layout,
+  .vts-invitation-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .vts-prayer-sidebar,
+  .vts-invitation-sidebar {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .vts-prayer-sidebar > .vts-eyebrow,
+  .vts-prayer-sidebar > h3,
+  .vts-prayer-sidebar > p,
+  .vts-invitation-sidebar > .vts-eyebrow,
+  .vts-invitation-sidebar > h3,
+  .vts-invitation-sidebar > p {
+    grid-column: 1 / -1;
+  }
+
+  .vts-prayer-sidebar .vts-contact-box,
+  .vts-invitation-sidebar .vts-contact-box {
+    margin-top: 0;
+  }
+
+  .vts-fasting-contacts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .vts-fasting-contacts > div:first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 768px) {
+  .vts-section-space {
+    padding: 72px 0;
+  }
+
+  .vts-container {
+    width: calc(100% - 36px);
+  }
+
+  .vts-hero-inner {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    padding: 65px 0 45px;
+  }
+
+  .vts-hero-content {
+    max-width: 100%;
+  }
+
+  .vts-hero h1 {
+    font-size: clamp(46px, 10vw, 68px);
+  }
+
+  .vts-hero-visual {
+    min-height: 360px;
+  }
+
+  .vts-visual-orbit {
+    width: 270px;
+    height: 270px;
+  }
+
+  .vts-orbit-two {
+    width: 220px;
+    height: 220px;
+  }
+
+  .vts-floating-top {
+    left: 3%;
+  }
+
+  .vts-floating-bottom {
+    right: 2%;
+  }
+
+  .vts-hero-footer {
+    gap: 17px 30px;
+  }
+
+  .vts-introduction {
+    grid-template-columns: 1fr;
+    gap: 38px;
+    width: calc(100% - 36px);
+    padding: 72px 0;
+  }
+
+  .vts-intro-visual {
+    min-height: 340px;
+  }
+
+  .vts-prayer-layout,
+  .vts-visit-activities,
+  .vts-fasting-layout,
+  .vts-support-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .vts-visit-activities {
+    gap: 15px;
+  }
+
+  .vts-fasting-art {
+    min-height: 310px;
+  }
+
+  .vts-prayer-sidebar,
+  .vts-invitation-sidebar {
+    display: block;
+  }
+
+  .vts-prayer-sidebar .vts-contact-box,
+  .vts-invitation-sidebar .vts-contact-box {
+    margin-top: 18px;
+  }
+
+  .vts-fasting-contacts {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .vts-scripture-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .vts-visit-intro-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .vts-section-space {
+    padding: 60px 0;
+  }
+
+  .vts-hero-inner {
+    width: calc(100% - 34px);
+  }
+
+  .vts-hero-kicker {
+    font-size: 9px;
+    letter-spacing: 1.3px;
+  }
+
+  .vts-hero h1 {
+    font-size: 45px;
+    letter-spacing: -1.5px;
+  }
+
+  .vts-hero h2 {
+    font-size: 19px;
+  }
+
+  .vts-hero-verse {
+    padding: 19px;
+  }
+
+  .vts-hero-verse p {
+    font-size: 16px;
+  }
+
+  .vts-hero-visual {
+    min-height: 315px;
+  }
+
+  .vts-visual-orbit {
+    width: 235px;
+    height: 235px;
+  }
+
+  .vts-orbit-two {
+    width: 195px;
+    height: 195px;
+  }
+
+  .vts-visual-center {
+    width: 175px;
+    height: 175px;
+  }
+
+  .vts-visual-cross {
+    width: 95px;
+    height: 95px;
+  }
+
+  .vts-visual-heart {
+    right: 15px;
+    bottom: 15px;
+    width: 55px;
+    height: 55px;
+  }
+
+  .vts-floating-card {
+    padding: 10px;
+    font-size: 9px;
+  }
+
+  .vts-floating-top {
+    top: 15px;
+    left: 0;
+  }
+
+  .vts-floating-bottom {
+    right: 0;
+    bottom: 48px;
+  }
+
+  .vts-visual-caption {
+    bottom: 7px;
+    gap: 7px;
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .vts-hero-footer {
+    gap: 13px 20px;
+  }
+
+  .vts-hero-footer span {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .vts-intro-visual {
+    min-height: 285px;
+    padding: 23px;
+  }
+
+  .vts-intro-content h2 {
+    font-size: 29px;
+  }
+
+  .vts-number-heading {
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .vts-section-number {
+    font-size: 54px;
+  }
+
+  .vts-number-heading h2 {
+    font-size: 25px;
+  }
+
+  .vts-prayer-main,
+  .vts-prayer-sidebar,
+  .vts-invitation-content,
+  .vts-invitation-sidebar {
+    padding: 22px 18px;
+  }
+
+  .vts-prayer-intro {
+    gap: 12px;
+  }
+
+  .vts-round-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .vts-prayer-intro h3 {
+    font-size: 19px;
+  }
+
+  .vts-numbered-item {
+    grid-template-columns: 23px 18px 1fr;
+    gap: 8px;
+  }
+
+  .vts-numbered-item p {
+    font-size: 12px;
+  }
+
+  .vts-contact-box {
+    padding: 15px;
+  }
+
+  .vts-contact-link {
+    font-size: 10px;
+  }
+
+  .vts-visit-intro-card {
+    padding: 25px 22px;
+  }
+
+  .vts-visit-activities {
+    padding: 23px 18px;
+  }
+
+  .vts-visit-activities-heading h3 {
+    font-size: 27px;
+  }
+
+  .vts-visit-bottom {
+    flex-direction: column;
+    padding: 22px;
+  }
+
+  .vts-fasting-content {
+    padding: 23px 18px;
+  }
+
+  .vts-fasting-contacts {
+    grid-template-columns: 1fr;
+  }
+
+  .vts-fasting-contacts > div:first-child {
+    grid-column: auto;
+  }
+
+  .vts-scripture-card {
+    min-height: auto;
+    padding: 24px 21px;
+  }
+
+  .vts-scripture-card > p {
+    font-size: 16px;
+  }
+
+  .vts-medical-disclaimer {
+    padding: 19px;
+  }
+
+  .vts-support-layout {
+    padding: 15px;
+  }
+
+  .vts-support-card-heading {
+    padding: 25px 20px;
+  }
+
+  .vts-support-list {
+    padding: 10px 15px;
+  }
+
+  .vts-support-closing {
+    align-items: flex-start;
+    padding: 18px;
+  }
+
+  .vts-final-cta {
+    padding: 68px 20px;
+  }
+
+  .vts-final-inner h2 {
+    font-size: 29px;
+  }
+
+  .vts-final-motto {
+    font-size: 15px;
+  }
+}

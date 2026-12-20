@@ -1,0 +1,1362 @@
+
+/* =========================================
+   BLIND AND DISABLED MINISTRY
+   GOD'S FAMILY – THE UNIVERSAL FAMILY
+========================================= */
+
+.blind-page {
+  --blind-primary: #6e1f61;
+  --blind-deep: #3d1738;
+  --blind-accent: #d4a64a;
+  --blind-bg: #f7f3f7;
+  --blind-light: #fcf9fc;
+  --blind-text: #281d29;
+  --blind-muted: #665568;
+  --blind-border: #e8dfe7;
+
+  width: 100%;
+  overflow: hidden;
+  background: #fff;
+  color: var(--blind-text);
+  font-family: inherit;
+}
+
+.blind-page *,
+.blind-page *::before,
+.blind-page *::after {
+  box-sizing: border-box;
+}
+
+.blind-container {
+  width: min(1160px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.blind-page a {
+  text-decoration: none;
+}
+
+.blind-page p {
+  line-height: 1.85;
+}
+
+/* =========================================
+   COMMON
+========================================= */
+
+.section-padding {
+  padding: 100px 0;
+}
+
+.blind-eyebrow {
+  display: inline-block;
+  color: var(--blind-primary);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.2px;
+  line-height: 1.6;
+}
+
+.blind-section-heading {
+  max-width: 760px;
+  margin: 0 auto 54px;
+  text-align: center;
+}
+
+.blind-section-heading h2 {
+  margin: 14px 0;
+  color: var(--blind-deep);
+  font-size: clamp(29px, 4vw, 43px);
+  font-weight: 750;
+  line-height: 1.2;
+}
+
+.blind-section-heading > p {
+  max-width: 690px;
+  margin: 0 auto;
+  color: var(--blind-muted);
+  font-size: 15px;
+}
+
+.blind-heading-decoration {
+  display: block;
+  width: 62px;
+  height: 3px;
+  margin: 22px auto 0;
+  background: var(--blind-accent);
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.blind-hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 80% 40%, rgba(212, 166, 74, 0.12), transparent 28%),
+    linear-gradient(120deg, #32132f 0%, #4c1b45 48%, #6e1f61 100%);
+  color: #fff;
+}
+
+.blind-hero-background {
+  position: absolute;
+  inset: 0;
+  opacity: 0.12;
+  background-image:
+    linear-gradient(45deg, transparent 48%, rgba(255,255,255,.1) 49%, transparent 50%),
+    linear-gradient(-45deg, transparent 48%, rgba(255,255,255,.08) 49%, transparent 50%);
+  background-size: 65px 65px;
+  pointer-events: none;
+}
+
+.blind-hero-inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 50px;
+  width: min(1160px, calc(100% - 48px));
+  min-height: 570px;
+  margin: 0 auto;
+  padding: 80px 0;
+}
+
+.blind-hero-content {
+  max-width: 690px;
+}
+
+.blind-hero-kicker {
+  display: inline-block;
+  margin-bottom: 24px;
+  color: #e9c77f;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+}
+
+.blind-hero h1 {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(42px, 6vw, 68px);
+  font-weight: 850;
+  line-height: 1.05;
+  letter-spacing: -2px;
+}
+
+.blind-hero h2 {
+  max-width: 600px;
+  margin: 19px 0;
+  color: #f2dba9;
+  font-size: clamp(21px, 2.8vw, 29px);
+  font-weight: 550;
+  line-height: 1.35;
+}
+
+.blind-hero-description {
+  max-width: 590px;
+  margin: 0 0 27px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 13px;
+  font-weight: 750;
+  letter-spacing: 1.3px;
+  line-height: 1.7;
+}
+
+.blind-hero-verse {
+  position: relative;
+  max-width: 570px;
+  padding: 18px 23px 20px;
+  border-left: 3px solid var(--blind-accent);
+  background: rgba(255, 255, 255, 0.075);
+}
+
+.blind-hero-verse > span {
+  position: absolute;
+  top: -10px;
+  left: 13px;
+  color: var(--blind-accent);
+  font-family: Georgia, serif;
+  font-size: 55px;
+  line-height: 1;
+  opacity: 0.8;
+}
+
+.blind-hero-verse p {
+  position: relative;
+  margin: 0 0 12px;
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: 16px;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+.blind-hero-verse strong {
+  color: #e8c77f;
+  font-size: 10px;
+  letter-spacing: 1.8px;
+}
+
+.blind-hero-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 30px;
+  padding: 14px 23px;
+  border-radius: 3px;
+  background: var(--blind-accent);
+  color: #32132f;
+  font-size: 13px;
+  font-weight: 800;
+  transition: 0.25s ease;
+}
+
+.blind-hero-button:hover {
+  transform: translateY(-3px);
+  background: #e5bd70;
+}
+
+/* Hero visual */
+
+.blind-hero-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+}
+
+.blind-hero-ring {
+  position: absolute;
+  width: 310px;
+  height: 310px;
+  border: 1px solid rgba(232, 199, 127, 0.32);
+  border-radius: 50%;
+}
+
+.blind-hero-ring.ring-two {
+  width: 250px;
+  height: 250px;
+  border-style: dashed;
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+.blind-hero-emblem {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 190px;
+  height: 190px;
+  border: 1px solid rgba(232, 199, 127, 0.55);
+  border-radius: 50%;
+  background: linear-gradient(145deg, rgba(255,255,255,.12), rgba(255,255,255,.025));
+  color: #e8c77f;
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.2);
+}
+
+.blind-hero-emblem > svg:last-child {
+  position: absolute;
+  right: 17px;
+  bottom: 20px;
+  color: #fff;
+  fill: rgba(212, 166, 74, 0.18);
+}
+
+.blind-hero-floating {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 17px;
+  border: 1px solid rgba(255,255,255,.14);
+  border-radius: 5px;
+  background: rgba(255,255,255,.11);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 750;
+  backdrop-filter: blur(8px);
+}
+
+.blind-hero-floating svg {
+  color: var(--blind-accent);
+}
+
+.floating-one {
+  top: 62px;
+  left: 0;
+}
+
+.floating-two {
+  right: -5px;
+  bottom: 65px;
+}
+
+.blind-hero-visual-caption {
+  position: absolute;
+  bottom: 8px;
+  color: #e8c77f;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2.6px;
+}
+
+.blind-hero-footer {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  gap: 75px;
+  padding: 19px 20px;
+  border-top: 1px solid rgba(255,255,255,.13);
+  background: rgba(0,0,0,.1);
+}
+
+.blind-hero-footer span {
+  color: #f0dcae;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.blind-introduction {
+  display: grid;
+  grid-template-columns: 0.78fr 1.22fr;
+  gap: 85px;
+  align-items: center;
+  width: min(1080px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 105px 0;
+}
+
+.blind-intro-left {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  min-height: 380px;
+  padding: 45px;
+  overflow: hidden;
+  background: var(--blind-bg);
+}
+
+.blind-intro-number {
+  position: absolute;
+  top: 17px;
+  right: 25px;
+  color: rgba(110, 31, 97, 0.1);
+  font-size: 90px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.blind-intro-symbol {
+  display: grid;
+  place-items: center;
+  width: 100px;
+  height: 100px;
+  margin-bottom: 28px;
+  border-radius: 50%;
+  background: var(--blind-primary);
+  color: #fff;
+}
+
+.blind-intro-left h3 {
+  max-width: 300px;
+  margin: 0;
+  color: var(--blind-deep);
+  font-family: Georgia, serif;
+  font-size: 27px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.blind-intro-line {
+  width: 65px;
+  height: 3px;
+  margin-top: 24px;
+  background: var(--blind-accent);
+}
+
+.blind-intro-content h2 {
+  margin: 13px 0 22px;
+  color: var(--blind-deep);
+  font-size: clamp(29px, 3.4vw, 39px);
+  font-weight: 750;
+  line-height: 1.2;
+}
+
+.blind-intro-content > p {
+  margin: 0 0 16px;
+  color: var(--blind-muted);
+  font-size: 15px;
+}
+
+.blind-intro-content .blind-intro-highlight {
+  margin-top: 23px;
+  padding: 16px 20px;
+  border-left: 3px solid var(--blind-accent);
+  background: var(--blind-bg);
+  color: var(--blind-deep);
+  font-weight: 650;
+}
+
+/* =========================================
+   OUTREACH
+========================================= */
+
+.blind-outreach {
+  background: var(--blind-bg);
+}
+
+.blind-outreach-layout {
+  display: grid;
+  grid-template-columns: 0.72fr 1.28fr;
+  gap: 75px;
+}
+
+.blind-outreach-heading {
+  position: relative;
+  align-self: start;
+  padding-top: 12px;
+}
+
+.blind-outreach-heading h2 {
+  margin: 16px 0 28px;
+  color: var(--blind-deep);
+  font-size: clamp(30px, 3.4vw, 40px);
+  line-height: 1.2;
+}
+
+.blind-outreach-icon {
+  display: grid;
+  place-items: center;
+  width: 115px;
+  height: 115px;
+  margin-bottom: 25px;
+  border: 1px solid rgba(110, 31, 97, .22);
+  border-radius: 50%;
+  color: var(--blind-primary);
+}
+
+.blind-outreach-heading > p {
+  max-width: 330px;
+  color: var(--blind-muted);
+  font-size: 15px;
+}
+
+.blind-outreach-content > p {
+  margin: 0 0 19px;
+  color: var(--blind-muted);
+  font-size: 15px;
+}
+
+.blind-jesus-teaching {
+  position: relative;
+  margin: 29px 0;
+  padding: 27px 30px;
+  border: 1px solid var(--blind-border);
+  background: #fff;
+}
+
+.blind-quote-mark {
+  display: block;
+  color: var(--blind-accent);
+  font-family: Georgia, serif;
+  font-size: 55px;
+  line-height: 0.8;
+}
+
+.blind-jesus-teaching p {
+  margin: 9px 0 13px;
+  color: var(--blind-deep);
+  font-family: Georgia, serif;
+  font-size: 18px;
+  font-style: italic;
+  line-height: 1.65;
+}
+
+.blind-jesus-teaching strong {
+  color: var(--blind-primary);
+  font-size: 10px;
+  letter-spacing: 1.8px;
+}
+
+/* =========================================
+   FELLOWSHIP PROGRAMMES
+========================================= */
+
+.blind-fellowship {
+  background: #fff;
+}
+
+.blind-program-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.blind-program-card {
+  position: relative;
+  min-height: 235px;
+  padding: 28px 23px;
+  overflow: hidden;
+  border: 1px solid var(--blind-border);
+  background: #fff;
+  transition: 0.3s ease;
+}
+
+.blind-program-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(110, 31, 97, .35);
+  box-shadow: 0 14px 35px rgba(61, 23, 56, .08);
+}
+
+.blind-program-number {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  color: rgba(110, 31, 97, .1);
+  font-size: 42px;
+  font-weight: 900;
+}
+
+.blind-program-icon {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  margin-bottom: 22px;
+  border-radius: 50%;
+  background: var(--blind-bg);
+  color: var(--blind-primary);
+}
+
+.blind-program-card h3 {
+  position: relative;
+  margin: 0 0 10px;
+  color: var(--blind-deep);
+  font-size: 17px;
+  font-weight: 750;
+}
+
+.blind-program-card p {
+  margin: 0;
+  color: var(--blind-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.blind-program-line {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background: var(--blind-accent);
+  transition: width 0.3s ease;
+}
+
+.blind-program-card:hover .blind-program-line {
+  width: 100%;
+}
+
+.blind-fellowship-message {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-top: 35px;
+  padding: 24px 30px;
+  background: var(--blind-bg);
+  color: var(--blind-primary);
+}
+
+.blind-fellowship-message svg {
+  flex-shrink: 0;
+}
+
+.blind-fellowship-message p {
+  margin: 0;
+  color: var(--blind-deep);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* =========================================
+   BRAILLE LITERATURE
+========================================= */
+
+.blind-braille {
+  background: var(--blind-bg);
+}
+
+.blind-braille-layout {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 85px;
+}
+
+.blind-braille-visual {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 390px;
+  padding: 35px;
+  background: linear-gradient(145deg, #4c1b45, #6e1f61);
+}
+
+.blind-braille-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: min(310px, 100%);
+  min-height: 255px;
+  padding: 28px;
+  border: 1px solid rgba(232, 199, 127, .45);
+  background: rgba(255,255,255,.07);
+  color: #e8c77f;
+}
+
+.blind-braille-dots {
+  display: grid;
+  grid-template-columns: repeat(6, 12px);
+  gap: 10px;
+  margin: 28px 0;
+}
+
+.blind-braille-dots span {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #f0dcae;
+  box-shadow: 0 2px 5px rgba(0,0,0,.2);
+}
+
+.blind-braille-card strong {
+  color: #fff;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  text-align: center;
+}
+
+.blind-braille-label {
+  margin-top: 23px;
+  color: #e8c77f;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+.blind-braille-content h2 {
+  margin: 15px 0 22px;
+  color: var(--blind-deep);
+  font-size: clamp(29px, 3.5vw, 40px);
+  line-height: 1.2;
+}
+
+.blind-braille-content > p {
+  margin: 0 0 19px;
+  color: var(--blind-muted);
+  font-size: 15px;
+}
+
+.blind-braille-content .blind-braille-highlight {
+  padding: 15px 19px;
+  border-left: 3px solid var(--blind-accent);
+  background: #fff;
+  color: var(--blind-deep);
+  font-weight: 650;
+}
+
+.blind-braille-features {
+  display: grid;
+  gap: 13px;
+  margin-top: 25px;
+}
+
+.blind-braille-features > div {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: var(--blind-primary);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.blind-braille-features svg {
+  flex-shrink: 0;
+}
+
+/* =========================================
+   SUPPORT
+========================================= */
+
+.blind-support {
+  background: #fff;
+}
+
+.blind-support-heading {
+  max-width: 850px;
+  margin: 0 auto 50px;
+  text-align: center;
+}
+
+.blind-support-heading h2 {
+  margin: 14px 0 22px;
+  color: var(--blind-deep);
+  font-size: clamp(29px, 4vw, 42px);
+  line-height: 1.2;
+}
+
+.blind-support-heading > p {
+  margin: 0 0 15px;
+  color: var(--blind-muted);
+  font-size: 15px;
+}
+
+.blind-support-heading > p:first-of-type {
+  color: var(--blind-primary);
+  font-weight: 750;
+}
+
+.blind-support-layout {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 35px;
+  align-items: stretch;
+}
+
+.blind-support-list {
+  padding: 35px;
+  border: 1px solid var(--blind-border);
+  background: var(--blind-light);
+}
+
+.blind-support-list h3 {
+  margin: 0 0 25px;
+  color: var(--blind-deep);
+  font-size: 22px;
+}
+
+.blind-support-item {
+  display: grid;
+  grid-template-columns: 32px 22px 1fr;
+  align-items: start;
+  gap: 12px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--blind-border);
+}
+
+.blind-support-item:last-child {
+  border-bottom: 0;
+}
+
+.blind-support-item > span {
+  color: #b38a40;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.blind-support-item svg {
+  margin-top: 2px;
+  color: var(--blind-primary);
+}
+
+.blind-support-item p {
+  margin: 0;
+  color: var(--blind-muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.blind-support-quote {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+  background: var(--blind-deep);
+  color: #fff;
+}
+
+.blind-support-quote-icon {
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 76px;
+  margin-bottom: 25px;
+  border: 1px solid rgba(232, 199, 127, .5);
+  border-radius: 50%;
+  color: var(--blind-accent);
+}
+
+.blind-support-quote > p {
+  margin: 0 0 17px;
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: 25px;
+  line-height: 1.5;
+}
+
+.blind-support-quote > span {
+  color: rgba(255,255,255,.73);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.blind-support-quote-line {
+  width: 65px;
+  height: 3px;
+  margin-top: 28px;
+  background: var(--blind-accent);
+}
+
+.blind-galatians-verse {
+  margin-top: 50px;
+  padding: 35px 40px;
+  border: 1px solid var(--blind-border);
+  background: var(--blind-bg);
+  text-align: center;
+}
+
+.blind-galatians-verse > p {
+  max-width: 750px;
+  margin: 13px auto;
+  color: var(--blind-deep);
+  font-family: Georgia, serif;
+  font-size: 21px;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+.blind-galatians-verse > strong {
+  color: var(--blind-primary);
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.blind-support-closing {
+  max-width: 850px;
+  margin: 35px auto 0;
+  color: var(--blind-muted);
+  font-size: 15px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* =========================================
+   JOIN HANDS
+========================================= */
+
+.blind-join {
+  position: relative;
+  overflow: hidden;
+  padding: 85px 24px;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(212, 166, 74, .13), transparent 35%),
+    linear-gradient(130deg, #32132f, #6e1f61);
+  color: #fff;
+  text-align: center;
+}
+
+.blind-join-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 790px;
+  margin: 0 auto;
+}
+
+.blind-join-icon {
+  display: grid;
+  place-items: center;
+  width: 105px;
+  height: 105px;
+  margin: 0 auto 26px;
+  border: 1px solid rgba(232,199,127,.55);
+  border-radius: 50%;
+  color: var(--blind-accent);
+}
+
+.blind-join .blind-eyebrow {
+  color: #e8c77f;
+}
+
+.blind-join h2 {
+  margin: 15px 0 20px;
+  color: #fff;
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.2;
+}
+
+.blind-join-inner > p {
+  margin: 0 auto 28px;
+  color: rgba(255,255,255,.82);
+  font-size: 15px;
+}
+
+.blind-join-inner > strong {
+  display: block;
+  color: #e8c77f;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.blind-join-inner > span {
+  display: block;
+  margin-top: 9px;
+  color: rgba(255,255,255,.8);
+  font-size: 13px;
+}
+
+.blind-join-motto {
+  margin-top: 29px;
+  padding-top: 23px;
+  border-top: 1px solid rgba(255,255,255,.2);
+  color: #f0dcae;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  font-style: italic;
+}
+
+/* =========================================
+   CONTACT
+========================================= */
+
+.blind-contact {
+  background: var(--blind-bg);
+}
+
+.blind-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.blind-contact-card {
+  padding: 30px 25px;
+  border: 1px solid var(--blind-border);
+  background: #fff;
+}
+
+.blind-contact-card-icon {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  margin-bottom: 20px;
+  border-radius: 50%;
+  background: var(--blind-bg);
+  color: var(--blind-primary);
+}
+
+.blind-contact-card h3 {
+  margin: 0 0 7px;
+  color: var(--blind-deep);
+  font-size: 19px;
+}
+
+.blind-contact-card > p {
+  margin: 0 0 18px;
+  color: var(--blind-muted);
+  font-size: 13px;
+}
+
+.blind-contact-links {
+  display: grid;
+  gap: 9px;
+}
+
+.blind-contact-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 11px 12px;
+  border: 1px solid var(--blind-border);
+  color: var(--blind-primary);
+  font-size: 12px;
+  font-weight: 750;
+  transition: 0.2s ease;
+}
+
+.blind-contact-link:hover {
+  border-color: var(--blind-primary);
+  background: var(--blind-bg);
+}
+
+.blind-contact-link svg:first-child {
+  flex-shrink: 0;
+  color: #398b58;
+}
+
+.blind-contact-link span {
+  flex: 1;
+}
+
+.blind-contact-link svg:last-child {
+  flex-shrink: 0;
+}
+
+.blind-contact-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 17px;
+  margin-top: 35px;
+  padding: 23px;
+  background: var(--blind-deep);
+  color: var(--blind-accent);
+}
+
+.blind-contact-footer svg {
+  flex-shrink: 0;
+}
+
+.blind-contact-footer p {
+  margin: 0;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* =========================================
+   CLOSING
+========================================= */
+
+.blind-closing {
+  padding: 75px 24px;
+  background: #32132f;
+  color: #fff;
+  text-align: center;
+}
+
+.blind-closing-heart {
+  display: grid;
+  place-items: center;
+  width: 75px;
+  height: 75px;
+  margin: 0 auto 24px;
+  border: 1px solid rgba(232,199,127,.5);
+  border-radius: 50%;
+  color: var(--blind-accent);
+}
+
+.blind-closing h2 {
+  max-width: 850px;
+  margin: 0 auto 20px;
+  color: #f0dcae;
+  font-size: clamp(20px, 3vw, 29px);
+  line-height: 1.5;
+}
+
+.blind-closing > p {
+  max-width: 680px;
+  margin: 0 auto 23px;
+  color: rgba(255,255,255,.76);
+  font-size: 14px;
+}
+
+.blind-closing > span {
+  display: block;
+  color: var(--blind-accent);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.blind-closing-line {
+  width: 60px;
+  height: 2px;
+  margin: 24px auto;
+  background: var(--blind-accent);
+}
+
+.blind-closing > strong {
+  color: #fff;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1024px) {
+  .blind-hero-inner {
+    gap: 25px;
+  }
+
+  .blind-hero-ring {
+    width: 270px;
+    height: 270px;
+  }
+
+  .blind-hero-ring.ring-two {
+    width: 220px;
+    height: 220px;
+  }
+
+  .blind-program-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .blind-introduction {
+    gap: 50px;
+  }
+
+  .blind-outreach-layout,
+  .blind-braille-layout {
+    gap: 45px;
+  }
+}
+
+@media (max-width: 768px) {
+  .section-padding {
+    padding: 70px 0;
+  }
+
+  .blind-container {
+    width: min(100% - 36px, 600px);
+  }
+
+  .blind-hero-inner {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    padding: 65px 0 50px;
+  }
+
+  .blind-hero-content {
+    max-width: 100%;
+  }
+
+  .blind-hero h1 {
+    font-size: clamp(40px, 10vw, 58px);
+  }
+
+  .blind-hero-visual {
+    min-height: 330px;
+  }
+
+  .blind-hero-ring {
+    width: 250px;
+    height: 250px;
+  }
+
+  .blind-hero-ring.ring-two {
+    width: 205px;
+    height: 205px;
+  }
+
+  .blind-hero-emblem {
+    width: 155px;
+    height: 155px;
+  }
+
+  .blind-hero-footer {
+    flex-wrap: wrap;
+    gap: 17px 35px;
+  }
+
+  .blind-introduction {
+    grid-template-columns: 1fr;
+    gap: 38px;
+    width: min(100% - 36px, 600px);
+    padding: 70px 0;
+  }
+
+  .blind-intro-left {
+    min-height: 300px;
+    padding: 35px;
+  }
+
+  .blind-outreach-layout,
+  .blind-braille-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .blind-outreach-heading h2,
+  .blind-braille-content h2 {
+    max-width: 550px;
+  }
+
+  .blind-outreach-icon {
+    width: 90px;
+    height: 90px;
+  }
+
+  .blind-program-grid {
+    gap: 15px;
+  }
+
+  .blind-program-card {
+    min-height: 215px;
+    padding: 23px 18px;
+  }
+
+  .blind-braille-visual {
+    min-height: 340px;
+  }
+
+  .blind-support-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .blind-contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .blind-contact-card {
+    padding: 27px;
+  }
+}
+
+@media (max-width: 480px) {
+  .blind-hero-inner {
+    width: calc(100% - 34px);
+  }
+
+  .blind-hero-kicker {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+  }
+
+  .blind-hero h1 {
+    font-size: 39px;
+    letter-spacing: -1px;
+  }
+
+  .blind-hero h2 {
+    font-size: 21px;
+  }
+
+  .blind-hero-description {
+    font-size: 11px;
+  }
+
+  .blind-hero-verse {
+    padding: 17px;
+  }
+
+  .blind-hero-verse p {
+    font-size: 14px;
+  }
+
+  .blind-hero-footer {
+    gap: 13px 22px;
+  }
+
+  .blind-hero-footer span {
+    font-size: 9px;
+    letter-spacing: 1.3px;
+  }
+
+  .blind-section-heading {
+    margin-bottom: 38px;
+  }
+
+  .blind-section-heading h2 {
+    font-size: 29px;
+  }
+
+  .blind-program-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .blind-program-card {
+    min-height: auto;
+    padding: 24px;
+  }
+
+  .blind-program-card p {
+    max-width: 290px;
+  }
+
+  .blind-fellowship-message {
+    align-items: flex-start;
+    padding: 20px;
+  }
+
+  .blind-fellowship-message p {
+    font-size: 13px;
+  }
+
+  .blind-jesus-teaching {
+    padding: 22px;
+  }
+
+  .blind-jesus-teaching p {
+    font-size: 16px;
+  }
+
+  .blind-braille-visual {
+    min-height: 300px;
+    padding: 25px;
+  }
+
+  .blind-support-list {
+    padding: 23px 18px;
+  }
+
+  .blind-support-list h3 {
+    font-size: 19px;
+  }
+
+  .blind-support-item {
+    grid-template-columns: 25px 19px 1fr;
+    gap: 8px;
+  }
+
+  .blind-support-item p {
+    font-size: 13px;
+  }
+
+  .blind-support-quote {
+    padding: 30px 25px;
+  }
+
+  .blind-support-quote > p {
+    font-size: 22px;
+  }
+
+  .blind-galatians-verse {
+    padding: 28px 20px;
+  }
+
+  .blind-galatians-verse > p {
+    font-size: 18px;
+  }
+
+  .blind-join {
+    padding: 65px 20px;
+  }
+
+  .blind-join h2 {
+    font-size: 29px;
+  }
+
+  .blind-contact-footer {
+    align-items: flex-start;
+    padding: 20px;
+  }
+
+  .blind-contact-footer p {
+    font-size: 13px;
+  }
+
+  .blind-closing {
+    padding: 60px 20px;
+  }
+}

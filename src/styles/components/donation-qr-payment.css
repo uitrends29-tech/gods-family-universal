@@ -1,0 +1,190 @@
+
+.donation-qr-component {
+  width: 100%;
+}
+
+.donation-qr-heading {
+  max-width: 760px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.donation-qr-eyebrow {
+  display: inline-block;
+  color: #6e1f61;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.donation-qr-heading h2 {
+  color: #3d1738;
+  font-size: clamp(25px, 3vw, 36px);
+  font-weight: 800;
+  margin: 0 0 15px;
+}
+
+.donation-qr-heading > p {
+  color: #665568;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.donation-qr-safety {
+  max-width: 850px;
+  margin: 0 auto 35px;
+  padding: 18px 22px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: #f7f3f7;
+  border: 1px solid #e8dfe7;
+  border-left: 4px solid #d4a64a;
+  border-radius: 10px;
+}
+
+.donation-qr-safety svg {
+  flex-shrink: 0;
+  color: #6e1f61;
+}
+
+.donation-qr-safety p {
+  color: #665568;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.donation-qr-grid {
+  max-width: 850px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.donation-qr-card {
+  min-width: 0;
+  padding: 25px;
+  background: #fff;
+  border: 1px solid #e8dfe7;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(61, 23, 56, 0.07);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.donation-qr-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(61, 23, 56, 0.12);
+}
+
+.donation-qr-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.donation-qr-icon {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  color: #6e1f61;
+  background: #f7f0f6;
+  border-radius: 50%;
+}
+
+.donation-qr-card-heading h3 {
+  color: #3d1738;
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.donation-qr-image-wrap {
+  min-height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+  padding: 10px;
+  background: #fff;
+  border: 1px solid #eee7ed;
+  border-radius: 12px;
+}
+
+.donation-qr-image {
+  display: block;
+  width: 100%;
+  max-width: 250px;
+  max-height: 280px;
+  height: auto;
+  object-fit: contain;
+}
+
+.donation-qr-placeholder {
+  min-height: 230px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #6e1f61;
+  background: #fcf9fc;
+  border: 1px dashed #d9c9d7;
+  border-radius: 10px;
+}
+
+.donation-qr-placeholder p {
+  margin: 12px 0 5px;
+  font-weight: 700;
+}
+
+.donation-qr-placeholder span {
+  color: #887b89;
+  font-size: 12px;
+}
+
+.donation-qr-mobile {
+  color: #3d1738;
+  font-size: 14px;
+  margin: 12px 0;
+}
+
+.donation-qr-scan-text {
+  color: #665568;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 10px 0 0;
+}
+
+.donation-qr-footer {
+  max-width: 750px;
+  margin: 28px auto 0;
+  color: #665568;
+  text-align: center;
+  line-height: 1.8;
+}
+
+@media (max-width: 650px) {
+  .donation-qr-grid {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+    gap: 20px;
+  }
+
+  .donation-qr-card {
+    padding: 18px;
+  }
+
+  .donation-qr-safety {
+    padding: 15px;
+  }
+
+  .donation-qr-image-wrap {
+    min-height: 230px;
+  }
+}

@@ -1,0 +1,440 @@
+/* =========================================
+   GOD'S FAMILY INDIA - CONTACT FORM
+========================================= */
+
+.gfi-contact-form-card {
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #e8dfe7;
+  border-radius: 18px;
+  padding: 32px;
+  box-shadow: 0 12px 35px rgba(61, 23, 56, 0.07);
+  overflow: hidden;
+}
+
+/* Form Header */
+
+.gfi-contact-form-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.gfi-contact-form-icon {
+  width: 58px;
+  height: 58px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6e1f61;
+  background: #f7edf5;
+  border: 1px solid #ead8e6;
+  border-radius: 15px;
+}
+
+.gfi-contact-form-heading {
+  flex: 1;
+}
+
+.gfi-contact-eyebrow {
+  display: inline-block;
+  color: #a47b2d;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  line-height: 1.6;
+}
+
+.gfi-contact-form-heading h2 {
+  color: #3d1738;
+  font-size: clamp(23px, 3vw, 30px);
+  font-weight: 750;
+  line-height: 1.25;
+  margin: 7px 0 9px;
+}
+
+.gfi-contact-form-heading p {
+  color: #665568;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+  max-width: 550px;
+}
+
+.gfi-contact-form-divider {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    #d4a64a,
+    #e8dfe7 65%,
+    transparent
+  );
+  margin-bottom: 28px;
+}
+
+/* Section Headings */
+
+.gfi-contact-form-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 22px;
+}
+
+.gfi-contact-section-number {
+  width: 39px;
+  height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #ffffff;
+  background: #6e1f61;
+  border-radius: 11px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.gfi-contact-form-section-heading h3 {
+  color: #3d1738;
+  font-size: 17px;
+  font-weight: 750;
+  margin: 0 0 4px;
+}
+
+.gfi-contact-form-section-heading p {
+  color: #817283;
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Form Grid */
+
+.gfi-contact-fields-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 19px 20px;
+}
+
+.gfi-contact-field {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.gfi-contact-field-full {
+  grid-column: 1 / -1;
+}
+
+.gfi-contact-field label {
+  color: #3d1738;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.gfi-contact-field label span,
+.gfi-contact-form-footer p span {
+  color: #b77c23;
+  font-weight: 800;
+}
+
+/* Inputs */
+
+.gfi-contact-field input,
+.gfi-contact-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #e5dce5;
+  border-radius: 9px;
+  background: #fcf9fc;
+  color: #281d29;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+}
+
+.gfi-contact-field input {
+  min-height: 47px;
+  padding: 0 14px;
+}
+
+.gfi-contact-field textarea {
+  min-height: 105px;
+  padding: 13px 14px;
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.gfi-contact-field input::placeholder,
+.gfi-contact-field textarea::placeholder {
+  color: #a69aa7;
+  font-size: 12px;
+  opacity: 1;
+}
+
+.gfi-contact-field input:hover,
+.gfi-contact-field textarea:hover {
+  border-color: #cbb5c8;
+}
+
+.gfi-contact-field input:focus,
+.gfi-contact-field textarea:focus {
+  border-color: #6e1f61;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(110, 31, 97, 0.09);
+}
+
+.gfi-contact-field input.has-error,
+.gfi-contact-field textarea.has-error {
+  border-color: #dc6262;
+  background: #fffafa;
+}
+
+/* Field Errors */
+
+.gfi-contact-error-text {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #c33d3d;
+  font-size: 11px;
+  line-height: 1.5;
+  margin-top: 6px;
+}
+
+/* Prayer Request Section */
+
+.gfi-contact-prayer-heading {
+  margin-top: 32px;
+  padding-top: 25px;
+  border-top: 1px solid #eee6ed;
+}
+
+.gfi-contact-prayer-heading .gfi-contact-section-number {
+  color: #3d1738;
+  background: #f4e9f1;
+  border: 1px solid #ead8e6;
+}
+
+/* Submission Error */
+
+.gfi-contact-submit-error {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 13px 15px;
+  margin-top: 20px;
+  color: #a52c2c;
+  background: #fff2f2;
+  border: 1px solid #f1cece;
+  border-radius: 9px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.gfi-contact-submit-error svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* Form Footer */
+
+.gfi-contact-form-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 28px;
+  padding-top: 22px;
+  border-top: 1px solid #eee6ed;
+}
+
+.gfi-contact-form-footer p {
+  color: #817283;
+  font-size: 12px;
+  margin: 0;
+}
+
+/* Submit Button */
+
+.gfi-contact-submit-btn {
+  min-height: 49px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  padding: 0 23px;
+  border: none;
+  border-radius: 9px;
+  color: #3d1738;
+  background: linear-gradient(135deg, #e3bd70, #d4a64a);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 5px 14px rgba(153, 111, 36, 0.15);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+}
+
+.gfi-contact-submit-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #edcb83, #d4a64a);
+  box-shadow: 0 8px 18px rgba(153, 111, 36, 0.23);
+}
+
+.gfi-contact-submit-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* Success Message */
+
+.gfi-contact-success {
+  max-width: 520px;
+  margin: 10px auto;
+  padding: 35px 25px;
+  text-align: center;
+  background: #fcf9fc;
+  border: 1px solid #ead8e6;
+  border-radius: 14px;
+}
+
+.gfi-contact-success-icon {
+  width: 72px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 18px;
+  color: #6e1f61;
+  background: #f3e8f1;
+  border-radius: 50%;
+}
+
+.gfi-contact-success h3 {
+  color: #3d1738;
+  font-size: 23px;
+  font-weight: 750;
+  margin: 10px 0;
+}
+
+.gfi-contact-success p {
+  color: #665568;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 12px 0 23px;
+}
+
+.gfi-contact-another-btn {
+  min-height: 44px;
+  padding: 0 20px;
+  color: #ffffff;
+  background: #6e1f61;
+  border: none;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.gfi-contact-another-btn:hover {
+  background: #3d1738;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 700px) {
+  .gfi-contact-form-card {
+    padding: 24px 20px;
+    border-radius: 14px;
+  }
+
+  .gfi-contact-form-top {
+    gap: 13px;
+  }
+
+  .gfi-contact-form-icon {
+    width: 49px;
+    height: 49px;
+  }
+
+  .gfi-contact-form-heading h2 {
+    font-size: 23px;
+  }
+
+  .gfi-contact-fields-grid {
+    gap: 17px;
+  }
+}
+
+@media (max-width: 520px) {
+  .gfi-contact-form-card {
+    padding: 21px 16px;
+  }
+
+  .gfi-contact-form-top {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .gfi-contact-form-heading h2 {
+    font-size: 22px;
+  }
+
+  .gfi-contact-fields-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .gfi-contact-field-full {
+    grid-column: auto;
+  }
+
+  .gfi-contact-form-footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .gfi-contact-submit-btn {
+    width: 100%;
+  }
+
+  .gfi-contact-success {
+    padding: 28px 17px;
+  }
+
+  .gfi-contact-success h3 {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 360px) {
+  .gfi-contact-form-card {
+    padding: 18px 13px;
+  }
+
+  .gfi-contact-form-heading h2 {
+    font-size: 20px;
+  }
+
+  .gfi-contact-form-section-heading h3 {
+    font-size: 15px;
+  }
+}

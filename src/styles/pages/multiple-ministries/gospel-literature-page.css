@@ -1,0 +1,1164 @@
+
+.gospel-literature-page {
+  --gl-primary: #6e1f61;
+  --gl-dark: #3d1738;
+  --gl-gold: #d4a64a;
+  --gl-bg: #f7f3f7;
+  --gl-light: #fcf9fc;
+  --gl-text: #281d29;
+  --gl-muted: #665568;
+  --gl-border: #e8dfe7;
+  color: var(--gl-text);
+  background: var(--gl-light);
+  overflow: hidden;
+}
+
+.gospel-literature-page * {
+  box-sizing: border-box;
+}
+
+.gospel-literature-page a {
+  text-decoration: none;
+}
+
+.gospel-small-label {
+  display: inline-block;
+  color: var(--gl-primary);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  line-height: 1.7;
+}
+
+/* HERO */
+
+.gospel-hero {
+  position: relative;
+  overflow: hidden;
+  color: white;
+  background: var(--gl-dark);
+}
+
+.gospel-hero::before {
+  content: "";
+  position: absolute;
+  width: 550px;
+  height: 550px;
+  top: -280px;
+  right: -100px;
+  border: 1px solid rgba(212,166,74,.2);
+  border-radius: 50%;
+  box-shadow: 0 0 0 45px rgba(212,166,74,.035),
+              0 0 0 90px rgba(212,166,74,.025);
+}
+
+.gospel-hero-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  min-height: 570px;
+  margin: auto;
+  padding: 90px 35px;
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  align-items: center;
+  gap: 35px;
+}
+
+.gospel-hero-content {
+  max-width: 680px;
+}
+
+.gospel-hero-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #e9c878;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.gospel-hero h1 {
+  margin: 27px 0 15px;
+  color: #fff;
+  font-size: clamp(48px, 6vw, 76px);
+  font-weight: 800;
+  letter-spacing: -2px;
+  line-height: .99;
+}
+
+.gospel-hero h1 span {
+  display: block;
+  color: var(--gl-gold);
+}
+
+.gospel-hero-subtitle {
+  max-width: 600px;
+  margin: 22px 0;
+  color: #eadce8;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.gospel-hero-verse {
+  max-width: 480px;
+  margin-top: 28px;
+  padding: 18px 22px;
+  border-left: 3px solid var(--gl-gold);
+  background: rgba(255,255,255,.07);
+}
+
+.gospel-hero-verse svg {
+  color: var(--gl-gold);
+}
+
+.gospel-hero-verse p {
+  margin: 8px 0;
+  color: white;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: .5px;
+}
+
+.gospel-hero-verse span {
+  color: #e9c878;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.gospel-primary-button,
+.gospel-support-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 27px;
+  padding: 14px 22px;
+  border-radius: 3px;
+  background: var(--gl-gold);
+  color: var(--gl-dark);
+  font-size: 13px;
+  font-weight: 800;
+  transition: .25s ease;
+}
+
+.gospel-primary-button:hover,
+.gospel-support-button:hover {
+  transform: translateY(-3px);
+  background: #edc66f;
+}
+
+.gospel-hero-art {
+  position: relative;
+  width: 320px;
+  height: 320px;
+  margin: auto;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(212,166,74,.35);
+  border-radius: 50%;
+  box-shadow: 0 0 0 25px rgba(212,166,74,.035),
+              0 0 0 50px rgba(212,166,74,.025);
+}
+
+.gospel-book-circle {
+  width: 175px;
+  height: 175px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(212,166,74,.5);
+  border-radius: 50%;
+  background: rgba(255,255,255,.04);
+  color: var(--gl-gold);
+}
+
+.gospel-book-circle svg {
+  width: 90px;
+  height: 90px;
+  stroke-width: 1;
+}
+
+.gospel-art-cross {
+  position: absolute;
+  top: 30px;
+  right: 37px;
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--gl-gold);
+  color: var(--gl-dark);
+}
+
+.gospel-art-cross svg {
+  width: 27px;
+}
+
+.gospel-art-word {
+  position: absolute;
+  color: #e9c878;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.gospel-art-word-one {
+  top: 35px;
+  left: 25px;
+}
+
+.gospel-art-word-two {
+  right: 5px;
+  bottom: 65px;
+}
+
+.gospel-art-word-three {
+  bottom: 20px;
+  left: 65px;
+}
+
+.gospel-hero-background-mark {
+  position: absolute;
+  right: 5%;
+  bottom: 55px;
+  color: rgba(255,255,255,.025);
+  font-size: clamp(100px, 17vw, 230px);
+  font-weight: 900;
+  letter-spacing: -12px;
+  pointer-events: none;
+}
+
+.gospel-hero-footer {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 35px;
+  padding: 17px;
+  background: rgba(20,8,20,.25);
+  color: #e9c878;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* INTRODUCTION */
+
+.gospel-introduction {
+  max-width: 1100px;
+  margin: auto;
+  padding: 95px 30px;
+}
+
+.gospel-intro-heading {
+  max-width: 650px;
+  margin-bottom: 35px;
+}
+
+.gospel-intro-heading h2 {
+  margin: 12px 0;
+  color: var(--gl-dark);
+  font-size: clamp(32px, 4.5vw, 48px);
+  line-height: 1.2;
+}
+
+.gospel-intro-heading h2 span {
+  display: block;
+  color: var(--gl-primary);
+}
+
+.gospel-heading-rule {
+  width: 65px;
+  height: 3px;
+  margin-top: 23px;
+  background: var(--gl-gold);
+}
+
+.gospel-intro-body {
+  max-width: 950px;
+  columns: 2;
+  column-gap: 55px;
+}
+
+.gospel-intro-body p {
+  margin: 0 0 19px;
+  color: var(--gl-muted);
+  font-size: 14px;
+  line-height: 1.95;
+  break-inside: avoid;
+}
+
+.gospel-intro-note {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 30px;
+  padding: 23px 27px;
+  border-left: 3px solid var(--gl-gold);
+  background: var(--gl-bg);
+}
+
+.gospel-intro-note svg {
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  color: var(--gl-primary);
+}
+
+.gospel-intro-note p {
+  margin: 0;
+  color: var(--gl-dark);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.8;
+}
+
+/* VISION */
+
+.gospel-vision {
+  padding: 85px 7%;
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 65px;
+  align-items: start;
+  background: var(--gl-bg);
+}
+
+.gospel-vision-main {
+  position: sticky;
+  top: 30px;
+}
+
+.gospel-vision-main h2 {
+  margin: 13px 0 20px;
+  color: var(--gl-dark);
+  font-size: clamp(29px, 3.5vw, 40px);
+  line-height: 1.25;
+}
+
+.gospel-vision-main > p {
+  color: var(--gl-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.gospel-vision-main h3 {
+  margin-top: 28px;
+  color: var(--gl-primary);
+  font-size: 16px;
+}
+
+.gospel-vision-list {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.gospel-vision-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  padding: 17px 20px;
+  border: 1px solid var(--gl-border);
+  background: #fff;
+}
+
+.gospel-vision-item span {
+  flex: 0 0 35px;
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #f3e8f1;
+  color: var(--gl-primary);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.gospel-vision-item p {
+  margin: 4px 0 0;
+  color: var(--gl-muted);
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+/* CONTACT STRIP */
+
+.gospel-contact-strip {
+  padding: 43px 7%;
+  background: var(--gl-primary);
+  color: #fff;
+}
+
+.gospel-contact-strip-inner {
+  max-width: 1150px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.gospel-contact-strip .gospel-small-label {
+  color: #edce82;
+}
+
+.gospel-contact-intro h2 {
+  margin: 7px 0;
+  color: #fff;
+  font-size: 25px;
+}
+
+.gospel-contact-intro p {
+  margin: 0;
+  color: #eadce8;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.gospel-contact-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.gospel-contact-links a {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px 12px;
+  border: 1px solid rgba(255,255,255,.25);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  transition: .2s ease;
+}
+
+.gospel-contact-links a:hover {
+  border-color: var(--gl-gold);
+  background: rgba(255,255,255,.1);
+}
+
+.gospel-contact-links a svg:first-child {
+  flex: 0 0 17px;
+  color: var(--gl-gold);
+}
+
+.gospel-contact-links a svg:last-child {
+  flex: 0 0 15px;
+  margin-left: auto;
+  color: var(--gl-gold);
+}
+
+/* ACTIVITIES */
+
+.gospel-activities {
+  padding: 95px 7%;
+}
+
+.gospel-section-heading {
+  max-width: 800px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.gospel-section-heading h2 {
+  margin: 12px 0 17px;
+  color: var(--gl-dark);
+  font-size: clamp(29px, 4vw, 43px);
+  line-height: 1.25;
+}
+
+.gospel-section-heading > p {
+  color: var(--gl-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.gospel-activities-list {
+  max-width: 1000px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.gospel-activity {
+  display: grid;
+  grid-template-columns: 55px 65px 1fr 35px;
+  align-items: center;
+  gap: 20px;
+  padding: 24px;
+  border: 1px solid var(--gl-border);
+  background: #fff;
+  transition: .25s ease;
+}
+
+.gospel-activity:hover {
+  border-color: var(--gl-gold);
+  box-shadow: 0 12px 30px rgba(61,23,56,.07);
+  transform: translateX(5px);
+}
+
+.gospel-activity-number {
+  color: #d9c8d6;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.gospel-activity-icon {
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #f4eaf2;
+  color: var(--gl-primary);
+}
+
+.gospel-activity-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.gospel-activity-content h3 {
+  margin: 0 0 8px;
+  color: var(--gl-dark);
+  font-size: 17px;
+}
+
+.gospel-activity-content p {
+  margin: 0;
+  color: var(--gl-muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.gospel-activity-arrow {
+  color: var(--gl-gold);
+}
+
+.gospel-activity-arrow svg {
+  width: 22px;
+}
+
+/* MESSAGE */
+
+.gospel-message {
+  padding: 90px 7%;
+  background: var(--gl-dark);
+}
+
+.gospel-message-heading {
+  max-width: 750px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.gospel-message-heading .gospel-small-label {
+  color: #e9c878;
+}
+
+.gospel-message-heading h2 {
+  margin: 13px 0;
+  color: #fff;
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.25;
+}
+
+.gospel-message-heading > p {
+  color: #e5d6e2;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.gospel-message-quote {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  margin-top: 17px;
+  padding: 12px 18px;
+  border: 1px solid rgba(212,166,74,.45);
+  color: #e9c878;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.gospel-message-quote svg {
+  width: 19px;
+}
+
+.gospel-message-grid {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.gospel-message-card {
+  min-height: 185px;
+  padding: 25px;
+  border: 1px solid rgba(255,255,255,.15);
+  background: rgba(255,255,255,.055);
+}
+
+.gospel-message-card > span {
+  color: var(--gl-gold);
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.gospel-message-card h3 {
+  margin: 17px 0 9px;
+  color: #fff;
+  font-size: 16px;
+}
+
+.gospel-message-card p {
+  margin: 0;
+  color: #e5d6e2;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* LIGHT CONTACT STRIP */
+
+.gospel-contact-strip-light {
+  background: #f0e6ef;
+  color: var(--gl-text);
+}
+
+.gospel-contact-strip-light .gospel-small-label {
+  color: var(--gl-primary);
+}
+
+.gospel-contact-strip-light .gospel-contact-intro h2 {
+  color: var(--gl-dark);
+}
+
+.gospel-contact-strip-light .gospel-contact-intro p {
+  color: var(--gl-muted);
+}
+
+.gospel-contact-strip-light .gospel-contact-links a {
+  border-color: var(--gl-border);
+  background: rgba(255,255,255,.7);
+  color: var(--gl-dark);
+}
+
+.gospel-contact-strip-light .gospel-contact-links a:hover {
+  border-color: var(--gl-primary);
+  background: #fff;
+}
+
+.gospel-contact-strip-light .gospel-contact-links a svg {
+  color: var(--gl-primary);
+}
+
+/* SCRIPTURES */
+
+.gospel-scriptures {
+  padding: 95px 7%;
+}
+
+.gospel-scripture-grid {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.gospel-scripture-card {
+  padding: 25px 27px;
+  border: 1px solid var(--gl-border);
+  background: #fff;
+}
+
+.gospel-scripture-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.gospel-scripture-top span {
+  color: #ddcddd;
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.gospel-scripture-top svg {
+  width: 23px;
+  color: var(--gl-gold);
+}
+
+.gospel-scripture-card h3 {
+  margin: 13px 0;
+  color: var(--gl-primary);
+  font-size: 14px;
+  letter-spacing: .5px;
+}
+
+.gospel-scripture-card p {
+  margin: 0 0 17px;
+  color: var(--gl-muted);
+  font-size: 13px;
+  font-style: italic;
+  line-height: 1.9;
+}
+
+.gospel-scripture-version {
+  color: #9b8197;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+/* SMALL TRACT MESSAGE */
+
+.gospel-tract-message {
+  padding: 85px 9%;
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  align-items: start;
+  gap: 45px;
+  background: var(--gl-bg);
+}
+
+.gospel-tract-symbol {
+  width: 130px;
+  height: 130px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--gl-primary);
+  color: #fff;
+}
+
+.gospel-tract-symbol svg {
+  width: 57px;
+  height: 57px;
+  stroke-width: 1.2;
+}
+
+.gospel-tract-content h2 {
+  margin: 12px 0 20px;
+  color: var(--gl-dark);
+  font-size: clamp(28px, 3.5vw, 39px);
+  line-height: 1.25;
+}
+
+.gospel-tract-content p {
+  margin: 0 0 15px;
+  color: var(--gl-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* JOIN HANDS */
+
+.gospel-join {
+  padding: 90px 7%;
+}
+
+.gospel-join .gospel-section-heading h3 {
+  margin-top: 25px;
+  color: var(--gl-primary);
+  font-size: 16px;
+}
+
+.gospel-participation-grid {
+  max-width: 1050px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.gospel-participation-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 19px;
+  border: 1px solid var(--gl-border);
+  background: #fff;
+}
+
+.gospel-participation-item > span {
+  flex: 0 0 43px;
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #f3e8f1;
+  color: var(--gl-primary);
+}
+
+.gospel-participation-item > span svg {
+  width: 20px;
+  height: 20px;
+}
+
+.gospel-participation-item p {
+  margin: 0;
+  color: var(--gl-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* SUPPORT */
+
+.gospel-support {
+  max-width: 1100px;
+  margin: 0 auto 90px;
+  display: grid;
+  grid-template-columns: .65fr 1.35fr;
+  border: 1px solid var(--gl-border);
+  background: #fff;
+}
+
+.gospel-support-visual {
+  min-height: 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: var(--gl-dark);
+  color: #e9c878;
+}
+
+.gospel-support-visual svg {
+  width: 75px;
+  height: 75px;
+  margin-bottom: 12px;
+  stroke-width: 1;
+}
+
+.gospel-support-visual span {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 4px;
+}
+
+.gospel-support-content {
+  padding: 45px;
+}
+
+.gospel-support-content h2 {
+  margin: 12px 0 20px;
+  color: var(--gl-dark);
+  font-size: clamp(27px, 3vw, 36px);
+  line-height: 1.25;
+}
+
+.gospel-support-content p {
+  color: var(--gl-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.gospel-support-button {
+  background: var(--gl-primary);
+  color: #fff;
+}
+
+.gospel-support-button:hover {
+  background: var(--gl-dark);
+}
+
+/* CLOSING */
+
+.gospel-closing {
+  padding: 85px 7%;
+  text-align: center;
+  color: #fff;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(212,166,74,.15), transparent 40%),
+    var(--gl-dark);
+}
+
+.gospel-closing-icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 25px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(212,166,74,.5);
+  border-radius: 50%;
+  color: var(--gl-gold);
+}
+
+.gospel-closing-icon svg {
+  width: 30px;
+  height: 30px;
+}
+
+.gospel-closing .gospel-small-label {
+  color: #e9c878;
+}
+
+.gospel-closing h2 {
+  margin: 20px 0;
+  color: #fff;
+  font-size: clamp(23px, 3.5vw, 37px);
+  line-height: 1.4;
+}
+
+.gospel-closing-motto {
+  color: #e9c878;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.8;
+  letter-spacing: 1.5px;
+}
+
+.gospel-closing-line {
+  width: 65px;
+  height: 2px;
+  margin: 30px auto;
+  background: var(--gl-gold);
+}
+
+.gospel-closing-blessing {
+  max-width: 800px;
+  margin: auto;
+  color: #e9dce7;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.gospel-closing h3 {
+  margin: 35px 0 10px;
+  color: #e9c878;
+  font-size: 16px;
+}
+
+.gospel-closing-tagline {
+  margin: 0;
+  color: #e9dce7;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+  .gospel-hero-inner {
+    grid-template-columns: 1fr .65fr;
+  }
+
+  .gospel-hero-art {
+    width: 240px;
+    height: 240px;
+  }
+
+  .gospel-book-circle {
+    width: 135px;
+    height: 135px;
+  }
+
+  .gospel-book-circle svg {
+    width: 70px;
+    height: 70px;
+  }
+
+  .gospel-vision {
+    gap: 35px;
+  }
+
+  .gospel-contact-strip-inner {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .gospel-message-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .gospel-support {
+    margin-left: 25px;
+    margin-right: 25px;
+  }
+}
+
+@media (max-width: 650px) {
+  .gospel-hero-inner {
+    min-height: auto;
+    padding: 70px 22px 55px;
+    grid-template-columns: 1fr;
+  }
+
+  .gospel-hero h1 {
+    font-size: 53px;
+  }
+
+  .gospel-hero-subtitle {
+    font-size: 16px;
+  }
+
+  .gospel-hero-art {
+    width: 190px;
+    height: 190px;
+    margin-top: 25px;
+  }
+
+  .gospel-book-circle {
+    width: 110px;
+    height: 110px;
+  }
+
+  .gospel-book-circle svg {
+    width: 55px;
+    height: 55px;
+  }
+
+  .gospel-art-cross {
+    top: 12px;
+    right: 15px;
+    width: 43px;
+    height: 43px;
+  }
+
+  .gospel-art-word-one {
+    top: 15px;
+    left: 8px;
+  }
+
+  .gospel-art-word-two {
+    right: -12px;
+    bottom: 42px;
+  }
+
+  .gospel-art-word-three {
+    bottom: 8px;
+    left: 40px;
+  }
+
+  .gospel-hero-footer {
+    gap: 10px 18px;
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .gospel-introduction,
+  .gospel-activities,
+  .gospel-scriptures,
+  .gospel-join {
+    padding: 65px 20px;
+  }
+
+  .gospel-intro-body {
+    columns: 1;
+  }
+
+  .gospel-vision {
+    padding: 65px 20px;
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .gospel-vision-main {
+    position: static;
+  }
+
+  .gospel-contact-strip {
+    padding: 38px 20px;
+  }
+
+  .gospel-contact-links {
+    grid-template-columns: 1fr;
+  }
+
+  .gospel-message {
+    padding: 65px 20px;
+  }
+
+  .gospel-message-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gospel-message-card {
+    min-height: auto;
+  }
+
+  .gospel-scripture-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gospel-tract-message {
+    padding: 65px 22px;
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .gospel-tract-symbol {
+    width: 85px;
+    height: 85px;
+  }
+
+  .gospel-tract-symbol svg {
+    width: 40px;
+    height: 40px;
+  }
+
+  .gospel-participation-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gospel-support {
+    margin: 0 20px 60px;
+    grid-template-columns: 1fr;
+  }
+
+  .gospel-support-visual {
+    min-height: 210px;
+  }
+
+  .gospel-support-content {
+    padding: 28px 23px;
+  }
+
+  .gospel-closing {
+    padding: 65px 22px;
+  }
+}
+
+@media (max-width: 380px) {
+  .gospel-hero h1 {
+    font-size: 45px;
+  }
+
+  .gospel-hero-kicker {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .gospel-activity {
+    grid-template-columns: 38px 48px 1fr;
+    gap: 12px;
+    padding: 17px;
+  }
+
+  .gospel-activity-number {
+    font-size: 19px;
+  }
+
+  .gospel-activity-icon {
+    width: 43px;
+    height: 43px;
+  }
+
+  .gospel-activity-arrow {
+    display: none;
+  }
+}

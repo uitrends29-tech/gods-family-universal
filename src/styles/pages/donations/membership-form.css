@@ -1,0 +1,352 @@
+
+.membership-form-section {
+  padding: 75px 20px;
+  background: #f7f3f7;
+}
+
+.membership-form-container {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 45px;
+  background: #fcf9fc;
+  border: 1px solid #e8dfe7;
+  border-radius: 22px;
+  box-shadow: 0 15px 45px rgba(61, 23, 56, 0.08);
+}
+
+.membership-form-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.membership-form-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 17px;
+  border-radius: 30px;
+  background: #efe5ee;
+  color: #6e1f61;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.membership-form-heading h2 {
+  color: #3d1738;
+  font-size: clamp(27px, 4vw, 38px);
+  margin: 0 0 12px;
+  line-height: 1.3;
+}
+
+.membership-form-heading h3 {
+  color: #6e1f61;
+  font-size: 18px;
+  margin: 0 0 20px;
+  font-weight: 600;
+}
+
+.membership-form-verse {
+  color: #665568;
+  font-style: italic;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 5px;
+}
+
+.membership-form-reference {
+  color: #b1842e;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.membership-form-intro {
+  max-width: 760px;
+  margin: 22px auto 0;
+  color: #665568;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.membership-form-language {
+  text-align: center;
+  padding: 20px;
+  margin-bottom: 25px;
+  background: #f4edf3;
+  border: 1px solid #e8dfe7;
+  border-radius: 14px;
+}
+
+.membership-form-language > label,
+.membership-residency > label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #3d1738;
+  font-weight: 700;
+  margin-bottom: 13px;
+}
+
+.membership-language-buttons,
+.membership-residency-options {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.membership-language-buttons button,
+.membership-residency-options button {
+  padding: 10px 24px;
+  border: 1px solid #d8c7d5;
+  border-radius: 9px;
+  background: #fff;
+  color: #3d1738;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.membership-language-buttons button.active,
+.membership-residency-options button.active {
+  background: #6e1f61;
+  border-color: #6e1f61;
+  color: #fff;
+}
+
+.membership-language-buttons button:hover,
+.membership-residency-options button:hover {
+  border-color: #6e1f61;
+}
+
+.membership-residency {
+  padding: 20px;
+  margin-bottom: 30px;
+  border: 1px solid #e8dfe7;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.membership-form-section-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #3d1738;
+  font-size: 20px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #e8dfe7;
+  margin-bottom: 24px;
+}
+
+.membership-form-section-title svg {
+  color: #b1842e;
+}
+
+.membership-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.membership-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.membership-form-field label {
+  color: #3d1738;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.membership-form-field input,
+.membership-form-field select,
+.membership-form-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 15px;
+  border: 1px solid #ded2dc;
+  border-radius: 9px;
+  outline: none;
+  background: #fff;
+  color: #281d29;
+  font: inherit;
+  font-size: 14px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.membership-form-field input:focus,
+.membership-form-field select:focus,
+.membership-form-field textarea:focus {
+  border-color: #6e1f61;
+  box-shadow: 0 0 0 3px rgba(110, 31, 97, 0.1);
+}
+
+.membership-form-field textarea {
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.membership-full-width {
+  grid-column: 1 / -1;
+}
+
+.membership-membership-type,
+.membership-prayer-field {
+  margin-top: 23px;
+}
+
+.membership-declaration {
+  margin-top: 30px;
+  padding: 25px;
+  border: 1px solid #e8dfe7;
+  border-radius: 13px;
+  background: #f8f3f8;
+}
+
+.membership-declaration h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #3d1738;
+  font-size: 19px;
+  margin: 0 0 15px;
+}
+
+.membership-declaration h3 svg {
+  color: #b1842e;
+  flex-shrink: 0;
+}
+
+.membership-declaration > p {
+  color: #665568;
+  font-size: 14px;
+  line-height: 1.85;
+  margin: 0 0 20px;
+}
+
+.membership-check-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin-top: 15px;
+  color: #3d1738;
+  font-size: 14px;
+  line-height: 1.7;
+  cursor: pointer;
+}
+
+.membership-check-label input {
+  width: 17px;
+  height: 17px;
+  margin-top: 3px;
+  flex-shrink: 0;
+  accent-color: #6e1f61;
+  cursor: pointer;
+}
+
+.membership-form-message {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 15px;
+  margin-top: 22px;
+  border-radius: 9px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.membership-form-message.success {
+  color: #27633b;
+  background: #eaf6ed;
+  border: 1px solid #c9e6d0;
+}
+
+.membership-form-message.error {
+  color: #a52b35;
+  background: #fff0f0;
+  border: 1px solid #f1cccc;
+}
+
+.membership-form-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  width: 100%;
+  margin-top: 25px;
+  padding: 16px 22px;
+  border: none;
+  border-radius: 10px;
+  background: #6e1f61;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.membership-form-submit:hover:not(:disabled) {
+  background: #3d1738;
+  transform: translateY(-2px);
+}
+
+.membership-form-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.membership-form-secure-note {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 8px;
+  margin: 18px 0 0;
+  color: #665568;
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.membership-form-secure-note svg {
+  flex-shrink: 0;
+  color: #6e1f61;
+}
+
+@media (max-width: 650px) {
+  .membership-form-section {
+    padding: 45px 13px;
+  }
+
+  .membership-form-container {
+    padding: 25px 17px;
+    border-radius: 15px;
+  }
+
+  .membership-form-heading h3 {
+    font-size: 16px;
+  }
+
+  .membership-form-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .membership-full-width {
+    grid-column: auto;
+  }
+
+  .membership-declaration {
+    padding: 18px;
+  }
+
+  .membership-language-buttons button,
+  .membership-residency-options button {
+    flex: 1;
+    padding: 10px 14px;
+  }
+}

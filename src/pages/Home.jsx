@@ -13,6 +13,7 @@ import OnlinePrayerTowerSection from "../components/home/OnlinePrayerTowerSectio
 import FamilyInvitationSection from "../components/home/FamilyInvitationSection";
 import BibleVersesListSection from "../components/home/BibleVersesListSection";
 import DonationInvitationSection from "../components/home/DonationInvitationSection";
+import HomeImageSlider from "../components/HomeImageSlider";
 
 function Home() {
   return (
@@ -31,6 +32,7 @@ function Home() {
       <FounderSection />
       <BibleVerseSection />
       <BibleVersesListSection />
+      <HomeImageSlider />
       <DonationInvitationSection />
       <DonationSection />
     </>

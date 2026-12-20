@@ -1,0 +1,1035 @@
+
+/* =========================================
+   CHILDREN BLESSING PAGE
+   GOD'S FAMILY – THE UNIVERSAL FAMILY
+========================================= */
+
+.children-page {
+  --children-primary: #6e1f61;
+  --children-dark: #3d1738;
+  --children-accent: #d4a64a;
+  --children-bg: #f7f3f7;
+  --children-light: #fcf9fc;
+  --children-text: #281d29;
+  --children-muted: #665568;
+  --children-border: #e8dfe7;
+  color: var(--children-text);
+  background: #fff;
+  overflow: hidden;
+}
+
+.children-page * {
+  box-sizing: border-box;
+}
+
+.children-container {
+  width: min(1160px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.children-page p {
+  line-height: 1.85;
+}
+
+.children-page a {
+  text-decoration: none;
+}
+
+.section-space {
+  padding: 100px 0;
+}
+
+.children-section-label {
+  display: inline-block;
+  color: var(--children-primary);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.2px;
+  line-height: 1.6;
+}
+
+/* HERO */
+
+.children-hero {
+  position: relative;
+  isolation: isolate;
+  min-height: 560px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 85px 24px 105px;
+  color: #fff;
+  text-align: center;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(212, 166, 74, 0.16), transparent 28%),
+    radial-gradient(circle at 85% 80%, rgba(255, 255, 255, 0.08), transparent 25%),
+    linear-gradient(125deg, #281025 0%, #4d1b48 48%, #6e1f61 100%);
+}
+
+.children-hero-pattern {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  opacity: 0.13;
+  background-image:
+    radial-gradient(circle, #fff 1px, transparent 1.5px);
+  background-size: 34px 34px;
+  mask-image: linear-gradient(90deg, #000, transparent 75%);
+}
+
+.children-hero-inner {
+  position: relative;
+  z-index: 1;
+  width: min(850px, 100%);
+}
+
+.children-hero-symbol {
+  width: 76px;
+  height: 76px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 24px;
+  color: var(--children-accent);
+  border: 1px solid rgba(212, 166, 74, 0.6);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.children-hero .children-eyebrow {
+  display: block;
+  margin-bottom: 15px;
+  color: #e9c77e;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.children-hero h1 {
+  margin: 0;
+  color: #fff;
+  font-family: inherit;
+  font-size: clamp(38px, 5.5vw, 66px);
+  font-weight: 800;
+  line-height: 1.13;
+  letter-spacing: 1px;
+}
+
+.children-hero-subtitle {
+  max-width: 720px;
+  margin: 22px auto 25px;
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.children-hero-verse {
+  max-width: 620px;
+  margin: 0 auto 28px;
+  padding: 19px 25px;
+  border-top: 1px solid rgba(212, 166, 74, 0.5);
+  border-bottom: 1px solid rgba(212, 166, 74, 0.5);
+}
+
+.children-hero-verse svg {
+  color: var(--children-accent);
+}
+
+.children-hero-verse p {
+  margin: 8px 0 5px;
+  color: #fff;
+  font-size: 17px;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+.children-hero-verse span {
+  color: #e9c77e;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.children-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  min-height: 48px;
+  padding: 0 24px;
+  color: var(--children-dark);
+  border-radius: 4px;
+  background: var(--children-accent);
+  font-size: 13px;
+  font-weight: 800;
+  transition: 0.25s ease;
+}
+
+.children-primary-btn:hover {
+  color: #fff;
+  background: var(--children-primary);
+  transform: translateY(-2px);
+}
+
+.children-hero-bottom {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  min-height: 52px;
+  color: #e9c77e;
+  background: rgba(28, 10, 26, 0.35);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.children-hero-bottom-line {
+  width: 45px;
+  height: 1px;
+  background: var(--children-accent);
+}
+
+/* INTRODUCTION */
+
+.children-intro {
+  display: grid;
+  grid-template-columns: 0.78fr 1.55fr;
+  align-items: start;
+  gap: 75px;
+  width: min(1160px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.children-intro-aside {
+  position: sticky;
+  top: 35px;
+  padding: 30px;
+  background: var(--children-bg);
+  border: 1px solid var(--children-border);
+  border-radius: 8px;
+}
+
+.children-intro-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 210px;
+  margin: 14px 0 20px;
+  overflow: hidden;
+  border-radius: 6px;
+  background:
+    radial-gradient(circle at 50% 45%, #fff 0%, #f0e4ef 70%);
+}
+
+.children-intro-art-circle {
+  display: grid;
+  place-items: center;
+  width: 140px;
+  height: 140px;
+  color: var(--children-primary);
+  border: 1px solid #d8bfd5;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.65);
+}
+
+.children-art-sparkle {
+  position: absolute;
+  color: var(--children-accent);
+}
+
+.sparkle-one {
+  top: 30px;
+  right: 36px;
+}
+
+.sparkle-two {
+  bottom: 31px;
+  left: 32px;
+}
+
+.children-intro-aside h3 {
+  margin: 0 0 9px;
+  color: var(--children-dark);
+  font-size: 20px;
+}
+
+.children-intro-aside > p {
+  margin: 0;
+  color: var(--children-muted);
+  font-size: 14px;
+}
+
+.children-intro-content h2 {
+  margin: 13px 0 22px;
+  color: var(--children-dark);
+  font-size: clamp(27px, 3vw, 36px);
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.children-intro-content > p {
+  margin: 0 0 17px;
+  color: var(--children-muted);
+  font-size: 15px;
+}
+
+.children-intro-highlight {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  margin-top: 27px;
+  padding: 20px 22px;
+  color: var(--children-primary);
+  border-left: 4px solid var(--children-accent);
+  background: var(--children-bg);
+  line-height: 1.7;
+}
+
+.children-intro-highlight svg {
+  flex: 0 0 auto;
+  color: var(--children-accent);
+}
+
+/* CONTACT SECTION */
+
+.children-contact-section {
+  padding: 78px 0;
+  background: var(--children-bg);
+}
+
+.children-contact-heading,
+.children-section-heading {
+  max-width: 760px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+.children-contact-heading h2,
+.children-section-heading h2 {
+  margin: 12px 0;
+  color: var(--children-dark);
+  font-size: clamp(27px, 3.5vw, 38px);
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.children-contact-heading > p,
+.children-section-heading > p {
+  margin: 0;
+  color: var(--children-muted);
+  font-size: 15px;
+}
+
+.children-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.children-contact-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 27px;
+  border: 1px solid var(--children-border);
+  border-radius: 7px;
+  background: #fff;
+}
+
+.children-contact-icon {
+  flex: 0 0 52px;
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  border-radius: 50%;
+  background: var(--children-primary);
+}
+
+.children-contact-copy {
+  min-width: 0;
+  flex: 1;
+}
+
+.children-contact-copy h3 {
+  margin: 0 0 8px;
+  color: var(--children-dark);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.children-contact-copy > p {
+  margin: 0 0 14px;
+  color: var(--children-muted);
+  font-size: 13px;
+}
+
+/* WHATSAPP LINKS */
+
+.children-whatsapp-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  width: min(490px, 100%);
+}
+
+.children-whatsapp-list a {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 43px;
+  padding: 9px 12px;
+  color: var(--children-dark);
+  border: 1px solid rgba(212, 166, 74, 0.48);
+  border-radius: 4px;
+  background: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  transition: 0.2s ease;
+}
+
+.children-whatsapp-list a svg:first-child {
+  flex: 0 0 auto;
+  color: #36845a;
+}
+
+.children-whatsapp-list a svg:last-child {
+  flex: 0 0 auto;
+  margin-left: auto;
+  color: var(--children-accent);
+}
+
+.children-whatsapp-list a:hover {
+  color: #fff;
+  border-color: var(--children-primary);
+  background: var(--children-primary);
+}
+
+.children-whatsapp-list a:hover svg {
+  color: #fff;
+}
+
+.children-whatsapp-list-compact {
+  grid-template-columns: 1fr;
+  gap: 7px;
+}
+
+.children-whatsapp-list-compact a {
+  min-height: 38px;
+  padding: 7px 10px;
+  font-size: 12px;
+}
+
+/* SPECIAL PRAYERS */
+
+.children-prayers {
+  background: #fff;
+}
+
+.children-heading-decoration {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  margin-top: 20px;
+  color: var(--children-accent);
+}
+
+.children-heading-decoration span {
+  width: 45px;
+  height: 1px;
+  background: var(--children-accent);
+}
+
+.children-pray-specially {
+  margin: 0 0 22px;
+  color: var(--children-dark);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.children-prayer-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 19px;
+}
+
+.children-prayer-card {
+  position: relative;
+  min-height: 220px;
+  padding: 25px 27px 29px;
+  overflow: hidden;
+  border: 1px solid var(--children-border);
+  border-radius: 6px;
+  background: var(--children-light);
+  transition: 0.25s ease;
+}
+
+.children-prayer-card:hover {
+  border-color: #caa8c4;
+  box-shadow: 0 12px 30px rgba(61, 23, 56, 0.08);
+  transform: translateY(-4px);
+}
+
+.children-prayer-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.children-prayer-number {
+  color: #c9b5c6;
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.children-prayer-icon {
+  width: 49px;
+  height: 49px;
+  display: grid;
+  place-items: center;
+  color: var(--children-primary);
+  border-radius: 50%;
+  background: #f0e5ef;
+}
+
+.children-prayer-card h3 {
+  margin: 0 0 11px;
+  color: var(--children-dark);
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.5;
+}
+
+.children-prayer-card p {
+  margin: 0;
+  color: var(--children-muted);
+  font-size: 14px;
+}
+
+.children-card-bottom-line {
+  position: absolute;
+  right: 27px;
+  bottom: 0;
+  left: 27px;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    var(--children-primary),
+    var(--children-accent)
+  );
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+
+.children-prayer-card:hover .children-card-bottom-line {
+  transform: scaleX(1);
+}
+
+/* CONTACT STRIPS */
+
+.children-contact-strip {
+  padding: 52px 0;
+  color: #fff;
+  background: var(--children-dark);
+}
+
+.children-contact-strip-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.children-contact-strip .children-section-label {
+  color: #e9c77e;
+}
+
+.children-contact-strip h2 {
+  margin: 10px 0;
+  color: #fff;
+  font-size: 24px;
+  line-height: 1.35;
+}
+
+.children-contact-strip p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 14px;
+}
+
+.children-contact-strip .children-whatsapp-list {
+  flex: 0 0 465px;
+}
+
+.children-contact-strip .children-whatsapp-list a {
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+.children-contact-strip-light {
+  color: var(--children-text);
+  background: var(--children-bg);
+}
+
+.children-contact-strip-light h2 {
+  color: var(--children-dark);
+}
+
+.children-contact-strip-light p {
+  color: var(--children-muted);
+}
+
+.children-contact-strip-light .children-section-label {
+  color: var(--children-primary);
+}
+
+/* SCRIPTURES */
+
+.children-scriptures {
+  background: #fff;
+}
+
+.children-scripture-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.children-scripture-card {
+  padding: 23px 25px;
+  border: 1px solid var(--children-border);
+  border-radius: 5px;
+  background: var(--children-light);
+  transition: 0.2s ease;
+}
+
+.children-scripture-card:hover {
+  border-color: #caa8c4;
+  background: #fff;
+}
+
+.children-scripture-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.children-scripture-top span {
+  color: #c5b1c2;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.children-scripture-top svg {
+  color: var(--children-accent);
+}
+
+.children-scripture-card h3 {
+  margin: 0 0 10px;
+  color: var(--children-primary);
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.children-scripture-card p {
+  margin: 0 0 15px;
+  color: var(--children-muted);
+  font-size: 14px;
+  font-style: italic;
+}
+
+.children-scripture-version {
+  color: #a18b9e;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+/* PARENTS INVITATION */
+
+.children-parent-invitation {
+  padding: 70px 0;
+  color: #fff;
+  background:
+    radial-gradient(circle at 90% 20%, rgba(212, 166, 74, 0.15), transparent 30%),
+    linear-gradient(115deg, #3d1738, #6e1f61);
+}
+
+.children-parent-inner {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  align-items: start;
+  gap: 35px;
+}
+
+.children-parent-symbol {
+  width: 100px;
+  height: 100px;
+  display: grid;
+  place-items: center;
+  color: var(--children-accent);
+  border: 1px solid rgba(212, 166, 74, 0.6);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.children-parent-content .children-section-label {
+  color: #e9c77e;
+}
+
+.children-parent-content h2 {
+  margin: 12px 0 18px;
+  color: #fff;
+  font-size: clamp(26px, 3vw, 36px);
+  line-height: 1.3;
+}
+
+.children-parent-content p {
+  margin: 0 0 15px;
+  color: rgba(255, 255, 255, 0.83);
+  font-size: 15px;
+}
+
+/* SUPPORT OPTIONS */
+
+.children-support {
+  background: var(--children-bg);
+}
+
+.children-support-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.children-support-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-height: 75px;
+  padding: 16px 19px;
+  border: 1px solid var(--children-border);
+  border-radius: 5px;
+  background: #fff;
+}
+
+.children-support-item > span {
+  color: #c5b1c2;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.children-support-item > svg {
+  flex: 0 0 auto;
+  color: var(--children-primary);
+}
+
+.children-support-item p {
+  margin: 0;
+  color: var(--children-dark);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* FINAL CONTACT */
+
+.children-final-contact {
+  padding: 78px 0;
+  color: #fff;
+  text-align: center;
+  background: var(--children-dark);
+}
+
+.children-final-contact-heading {
+  max-width: 680px;
+  margin: 0 auto 30px;
+}
+
+.children-final-contact .children-section-label {
+  color: #e9c77e;
+}
+
+.children-final-contact h2 {
+  margin: 12px 0;
+  color: #fff;
+  font-size: clamp(28px, 3.5vw, 38px);
+}
+
+.children-final-contact-heading p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 14px;
+}
+
+.children-final-contact > .children-container > .children-whatsapp-list {
+  margin: 0 auto;
+  width: min(650px, 100%);
+}
+
+.children-final-contact .children-whatsapp-list a {
+  text-align: left;
+}
+
+.children-ministry-signature {
+  margin-top: 48px;
+  padding-top: 32px;
+  border-top: 1px solid rgba(255, 255, 255, 0.17);
+}
+
+.children-ministry-signature svg {
+  color: var(--children-accent);
+}
+
+.children-ministry-signature h3 {
+  margin: 12px 0 4px;
+  color: #fff;
+  font-size: 19px;
+  letter-spacing: 1.5px;
+}
+
+.children-ministry-signature p {
+  margin: 0;
+  color: #e9c77e;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* CLOSING */
+
+.children-closing {
+  padding: 75px 24px;
+  text-align: center;
+  background: #f1e8f0;
+}
+
+.children-closing-inner {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.children-closing-inner > svg {
+  color: var(--children-accent);
+}
+
+.children-closing h2 {
+  margin: 17px 0;
+  color: var(--children-dark);
+  font-size: clamp(25px, 3.5vw, 36px);
+  line-height: 1.35;
+}
+
+.children-closing p {
+  margin: 0 auto 14px;
+  color: var(--children-muted);
+  font-size: 15px;
+}
+
+.children-closing-final {
+  font-weight: 600;
+}
+
+.children-closing-amen {
+  display: inline-block;
+  margin-top: 16px;
+  color: var(--children-primary);
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 4px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .children-intro {
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 35px;
+  }
+
+  .children-intro-aside {
+    padding: 22px;
+  }
+
+  .children-contact-strip-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .children-contact-strip .children-whatsapp-list {
+    flex-basis: auto;
+    width: min(600px, 100%);
+  }
+}
+
+@media (max-width: 650px) {
+  .section-space {
+    padding: 68px 0;
+  }
+
+  .children-container {
+    width: min(100% - 34px, 1160px);
+  }
+
+  .children-hero {
+    min-height: 530px;
+    padding: 65px 19px 90px;
+  }
+
+  .children-hero-symbol {
+    width: 65px;
+    height: 65px;
+    margin-bottom: 20px;
+  }
+
+  .children-hero h1 {
+    font-size: 38px;
+  }
+
+  .children-hero-subtitle {
+    font-size: 14px;
+  }
+
+  .children-hero-verse {
+    padding: 15px 12px;
+  }
+
+  .children-hero-verse p {
+    font-size: 14px;
+  }
+
+  .children-hero-bottom {
+    gap: 10px;
+    font-size: 9px;
+    letter-spacing: 1.3px;
+  }
+
+  .children-hero-bottom-line {
+    width: 25px;
+  }
+
+  .children-intro {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    width: min(100% - 34px, 1160px);
+  }
+
+  .children-intro-aside {
+    position: static;
+  }
+
+  .children-intro-art {
+    min-height: 165px;
+  }
+
+  .children-intro-art-circle {
+    width: 115px;
+    height: 115px;
+  }
+
+  .children-intro-content h2 {
+    font-size: 28px;
+  }
+
+  .children-contact-section {
+    padding: 60px 0;
+  }
+
+  .children-contact-grid,
+  .children-prayer-grid,
+  .children-scripture-grid,
+  .children-support-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .children-contact-card {
+    padding: 21px 17px;
+    gap: 14px;
+  }
+
+  .children-contact-icon {
+    flex-basis: 43px;
+    width: 43px;
+    height: 43px;
+  }
+
+  .children-contact-heading h2,
+  .children-section-heading h2 {
+    font-size: 27px;
+  }
+
+  .children-prayer-card {
+    min-height: auto;
+    padding: 22px;
+  }
+
+  .children-contact-strip {
+    padding: 43px 0;
+  }
+
+  .children-contact-strip h2 {
+    font-size: 21px;
+  }
+
+  .children-contact-strip .children-whatsapp-list {
+    width: 100%;
+  }
+
+  .children-whatsapp-list {
+    grid-template-columns: 1fr;
+  }
+
+  .children-scripture-card {
+    padding: 21px;
+  }
+
+  .children-parent-invitation {
+    padding: 58px 0;
+  }
+
+  .children-parent-inner {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .children-parent-symbol {
+    width: 75px;
+    height: 75px;
+  }
+
+  .children-parent-content h2 {
+    font-size: 27px;
+  }
+
+  .children-final-contact {
+    padding: 60px 0;
+  }
+
+  .children-closing {
+    padding: 60px 20px;
+  }
+}
+
+@media (max-width: 380px) {
+  .children-hero h1 {
+    font-size: 32px;
+  }
+
+  .children-contact-card {
+    flex-direction: column;
+  }
+
+  .children-support-item {
+    gap: 10px;
+    padding: 14px;
+  }
+}

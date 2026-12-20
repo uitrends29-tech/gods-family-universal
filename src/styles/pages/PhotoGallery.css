@@ -1,0 +1,389 @@
+/* =========================================
+   GOD'S FAMILY INDIA - PHOTO GALLERY
+========================================= */
+
+.photo-gallery-page {
+  --photo-primary: #6e1f61;
+  --photo-secondary: #3d1738;
+  --photo-accent: #d4a64a;
+  --photo-bg: #f7f3f7;
+  --photo-light: #fcf9fc;
+  --photo-text: #281d29;
+  --photo-muted: #665568;
+  --photo-border: #e8dfe7;
+
+  background: #ffffff;
+  color: var(--photo-text);
+  overflow: hidden;
+}
+
+/* HERO */
+
+.photo-gallery-hero {
+  position: relative;
+  min-height: 365px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+  background:
+    radial-gradient(
+      circle at 15% 20%,
+      rgba(212, 166, 74, 0.17),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 85% 80%,
+      rgba(212, 166, 74, 0.12),
+      transparent 30%
+    ),
+    linear-gradient(125deg, #3d1738, #6e1f61 60%, #51204b);
+}
+
+.photo-gallery-hero-pattern {
+  position: absolute;
+  inset: 0;
+  opacity: 0.12;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px),
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.1) 1px,
+      transparent 1px
+    );
+  background-size: 48px 48px;
+}
+
+.photo-gallery-hero-content {
+  position: relative;
+  z-index: 1;
+  padding: 65px 0;
+}
+
+.photo-gallery-hero-icon {
+  width: 53px;
+  height: 53px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+  color: var(--photo-accent);
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(212, 166, 74, 0.45);
+  border-radius: 14px;
+}
+
+.photo-gallery-hero-icon span {
+  font-size: 27px;
+}
+
+.photo-gallery-hero-eyebrow {
+  display: block;
+  color: #e5c783;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.photo-gallery-hero h1 {
+  color: #ffffff;
+  font-size: clamp(38px, 5vw, 56px);
+  font-weight: 800;
+  line-height: 1.15;
+  margin: 0;
+}
+
+.photo-gallery-hero-line {
+  width: 65px;
+  height: 3px;
+  margin: 19px auto;
+  background: var(--photo-accent);
+  border-radius: 5px;
+}
+
+.photo-gallery-hero-content > p {
+  max-width: 720px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.photo-gallery-breadcrumb {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 11px;
+  margin-top: 23px;
+  color: #e5c783;
+  font-size: 12px;
+}
+
+.photo-gallery-breadcrumb a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.photo-gallery-breadcrumb a:hover {
+  color: var(--photo-accent);
+}
+
+/* SECTION HEADING */
+
+.photo-section-heading {
+  max-width: 760px;
+  text-align: center;
+  margin: 0 auto 35px;
+}
+
+.photo-section-heading > span {
+  display: inline-block;
+  color: #a47b2d;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.photo-section-heading h2 {
+  color: var(--photo-secondary);
+  font-size: clamp(27px, 3.5vw, 35px);
+  font-weight: 800;
+  line-height: 1.3;
+  margin: 0;
+}
+
+.photo-section-heading::after {
+  content: "";
+  display: block;
+  width: 55px;
+  height: 3px;
+  margin: 16px auto 0;
+  background: var(--photo-accent);
+  border-radius: 5px;
+}
+
+/* INTRODUCTION */
+
+.photo-gallery-intro {
+  background: #ffffff;
+}
+
+.photo-gallery-intro-content {
+  max-width: 930px;
+  margin: 0 auto;
+}
+
+.photo-gallery-intro-content > p {
+  color: var(--photo-muted);
+  font-size: 14px;
+  line-height: 1.95;
+  margin: 0 0 15px;
+  text-align: justify;
+}
+
+.photo-gallery-intro-content > p:last-child {
+  margin-bottom: 0;
+}
+
+/* PHOTO ALBUMS */
+
+.photo-albums {
+  background: var(--photo-bg);
+}
+
+.photo-albums .container {
+  width: min(1160px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+/* PURPOSE */
+
+.photo-purpose {
+  background: #ffffff;
+}
+
+.photo-section-description {
+  color: var(--photo-muted);
+  text-align: center;
+  font-size: 14px;
+  margin: -15px 0 30px;
+}
+
+.photo-purpose-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.photo-purpose-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  min-height: 78px;
+  padding: 19px;
+  background: var(--photo-light);
+  border: 1px solid var(--photo-border);
+  border-radius: 11px;
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.photo-purpose-item:hover {
+  transform: translateY(-3px);
+  border-color: var(--photo-accent);
+  box-shadow: 0 8px 20px rgba(61, 23, 56, 0.06);
+}
+
+.photo-purpose-item > span {
+  width: 33px;
+  height: 33px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--photo-primary);
+  background: #f1e5ef;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.photo-purpose-item p {
+  color: var(--photo-muted);
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* BIBLICAL FOUNDATION */
+
+.photo-verses {
+  background: var(--photo-bg);
+}
+
+.photo-verse-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 19px;
+}
+
+.photo-verse-card {
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid var(--photo-border);
+  border-radius: 12px;
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.photo-verse-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--photo-accent);
+  box-shadow: 0 10px 25px rgba(61, 23, 56, 0.07);
+}
+
+.photo-verse-label {
+  display: inline-block;
+  padding: 5px 9px;
+  color: #96712d;
+  background: #f8f0df;
+  border-radius: 5px;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.photo-verse-card h3 {
+  color: var(--photo-primary);
+  font-size: 17px;
+  font-weight: 800;
+  margin: 16px 0 10px;
+}
+
+.photo-verse-card p {
+  color: var(--photo-muted);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.9;
+  margin: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .photo-gallery-hero {
+    min-height: 335px;
+  }
+
+  .photo-gallery-page .section-padding {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+}
+
+@media (max-width: 600px) {
+  .photo-gallery-hero {
+    min-height: 315px;
+  }
+
+  .photo-gallery-hero-content {
+    padding: 55px 0;
+  }
+
+  .photo-gallery-hero h1 {
+    font-size: 37px;
+  }
+
+  .photo-gallery-hero-content > p {
+    font-size: 13px;
+  }
+
+  .photo-gallery-page .section-padding {
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+
+  .photo-section-heading h2 {
+    font-size: 26px;
+  }
+
+  .photo-gallery-intro-content > p {
+    font-size: 13px;
+    text-align: left;
+  }
+
+  .photo-purpose-grid,
+  .photo-verse-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .photo-purpose-item {
+    min-height: auto;
+  }
+
+  .photo-verse-card {
+    padding: 21px;
+  }
+}
+
+@media (max-width: 380px) {
+  .photo-gallery-hero h1 {
+    font-size: 32px;
+  }
+
+  .photo-section-heading h2 {
+    font-size: 23px;
+  }
+
+  .photo-purpose-item {
+    padding: 15px;
+  }
+}

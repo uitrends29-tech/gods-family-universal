@@ -1,0 +1,1135 @@
+
+/* ==========================================
+   FAMILY BLESSING PAGE
+   GOD'S FAMILY – THE UNIVERSAL FAMILY
+========================================== */
+
+.family-blessing-page {
+  --family-primary: #6e1f61;
+  --family-dark: #3d1738;
+  --family-deep: #281025;
+  --family-gold: #d4a64a;
+  --family-bg: #f7f3f7;
+  --family-light: #fcf9fc;
+  --family-text: #281d29;
+  --family-muted: #665568;
+  --family-border: #e8dfe7;
+  color: var(--family-text);
+  background: #fff;
+  overflow: hidden;
+}
+
+.family-blessing-page * {
+  box-sizing: border-box;
+}
+
+.family-container {
+  width: min(1160px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.family-blessing-page p {
+  line-height: 1.85;
+}
+
+.family-blessing-page a {
+  text-decoration: none;
+}
+
+.family-kicker {
+  display: inline-block;
+  color: var(--family-primary);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  line-height: 1.6;
+}
+
+/* HERO */
+
+.family-hero {
+  position: relative;
+  isolation: isolate;
+  min-height: 560px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 24px 105px;
+  overflow: hidden;
+  color: #fff;
+  text-align: center;
+  background:
+    radial-gradient(circle at 15% 15%, rgba(212, 166, 74, 0.16), transparent 27%),
+    radial-gradient(circle at 90% 85%, rgba(255, 255, 255, 0.08), transparent 25%),
+    linear-gradient(130deg, #281025 0%, #45183e 48%, #6e1f61 100%);
+}
+
+.family-hero-orb {
+  position: absolute;
+  z-index: -1;
+  border: 1px solid rgba(212, 166, 74, 0.2);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.family-hero-orb-one {
+  top: -170px;
+  left: -130px;
+  width: 440px;
+  height: 440px;
+  box-shadow:
+    0 0 0 35px rgba(212, 166, 74, 0.025),
+    0 0 0 70px rgba(212, 166, 74, 0.025);
+}
+
+.family-hero-orb-two {
+  right: -120px;
+  bottom: -230px;
+  width: 500px;
+  height: 500px;
+  box-shadow:
+    0 0 0 35px rgba(255, 255, 255, 0.025),
+    0 0 0 70px rgba(255, 255, 255, 0.025);
+}
+
+.family-hero-content {
+  position: relative;
+  z-index: 1;
+  width: min(850px, 100%);
+}
+
+.family-hero-kicker {
+  display: block;
+  margin-bottom: 22px;
+  color: #e9c77e;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.family-hero-icon {
+  position: relative;
+  width: 78px;
+  height: 78px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 22px;
+  color: var(--family-gold);
+  border: 1px solid rgba(212, 166, 74, 0.65);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.family-hero-heart {
+  position: absolute;
+  right: -4px;
+  bottom: 0;
+  color: #e9c77e;
+}
+
+.family-hero h1 {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(40px, 6vw, 68px);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: 1px;
+}
+
+.family-hero-subtitle {
+  max-width: 700px;
+  margin: 22px auto 25px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.family-hero-verse {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  max-width: 620px;
+  margin: 0 auto 28px;
+  padding: 20px 25px;
+  border-top: 1px solid rgba(212, 166, 74, 0.5);
+  border-bottom: 1px solid rgba(212, 166, 74, 0.5);
+}
+
+.family-hero-verse span {
+  color: #fff;
+  font-size: 18px;
+  font-style: italic;
+  line-height: 1.65;
+}
+
+.family-hero-verse strong {
+  color: #e9c77e;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.family-hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 49px;
+  padding: 0 23px;
+  color: var(--family-dark);
+  border-radius: 3px;
+  background: var(--family-gold);
+  font-size: 13px;
+  font-weight: 800;
+  transition: 0.25s ease;
+}
+
+.family-hero-button:hover {
+  color: #fff;
+  background: var(--family-primary);
+  transform: translateY(-2px);
+}
+
+.family-hero-footer {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 19px;
+  min-height: 50px;
+  color: #e9c77e;
+  background: rgba(25, 8, 23, 0.35);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.family-hero-footer-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--family-gold);
+}
+
+/* INTRODUCTION */
+
+.family-introduction {
+  padding: 100px 0;
+  background: #fff;
+}
+
+.family-intro-container {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(270px, 0.75fr);
+  align-items: start;
+  gap: 65px;
+  width: min(1160px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.family-intro-main h2 {
+  margin: 13px 0 23px;
+  color: var(--family-dark);
+  font-size: clamp(28px, 3vw, 37px);
+  font-weight: 800;
+  line-height: 1.27;
+}
+
+.family-intro-main > p {
+  margin: 0 0 17px;
+  color: var(--family-muted);
+  font-size: 15px;
+}
+
+.family-intro-aside {
+  position: sticky;
+  top: 30px;
+  padding: 27px;
+  border: 1px solid var(--family-border);
+  border-radius: 6px;
+  background: var(--family-bg);
+}
+
+.family-home-illustration {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 225px;
+  margin-bottom: 23px;
+  overflow: hidden;
+  border-radius: 4px;
+  background:
+    radial-gradient(circle at 50% 60%, #fff 0%, #efe4ee 72%);
+}
+
+.family-house-roof {
+  width: 0;
+  height: 0;
+  border-right: 74px solid transparent;
+  border-bottom: 58px solid var(--family-primary);
+  border-left: 74px solid transparent;
+  transform: translateY(9px);
+}
+
+.family-house-body {
+  position: relative;
+  width: 118px;
+  height: 105px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--family-primary);
+  border: 2px solid var(--family-primary);
+  background: #fff;
+}
+
+.family-house-body > svg:last-child {
+  position: absolute;
+  top: 20px;
+  color: var(--family-gold);
+}
+
+.family-house-sparkle {
+  position: absolute;
+  color: var(--family-gold);
+}
+
+.family-house-sparkle-one {
+  top: 30px;
+  right: 37px;
+}
+
+.family-house-sparkle-two {
+  bottom: 30px;
+  left: 36px;
+}
+
+.family-aside-label {
+  color: var(--family-primary);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+}
+
+.family-intro-aside h3 {
+  margin: 11px 0;
+  color: var(--family-dark);
+  font-size: 22px;
+  line-height: 1.4;
+}
+
+.family-intro-aside > p {
+  margin: 0;
+  color: var(--family-muted);
+  font-size: 14px;
+}
+
+.family-aside-verse {
+  margin-top: 20px;
+  padding-top: 17px;
+  color: var(--family-primary);
+  border-top: 1px solid var(--family-border);
+  font-size: 13px;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+/* SECTION HEADINGS */
+
+.family-section-heading {
+  max-width: 760px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+.family-section-heading h2 {
+  margin: 12px 0;
+  color: var(--family-dark);
+  font-size: clamp(27px, 3.5vw, 38px);
+  font-weight: 800;
+  line-height: 1.27;
+}
+
+.family-section-heading > p {
+  margin: 0;
+  color: var(--family-muted);
+  font-size: 15px;
+}
+
+/* CONTACT SECTION */
+
+.family-contact-section {
+  padding: 78px 0;
+  background: var(--family-bg);
+}
+
+.family-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.family-contact-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 19px;
+  padding: 27px;
+  border: 1px solid var(--family-border);
+  border-radius: 5px;
+  background: #fff;
+}
+
+.family-contact-card-icon {
+  flex: 0 0 52px;
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  border-radius: 50%;
+  background: var(--family-primary);
+}
+
+.family-contact-card-content {
+  min-width: 0;
+  flex: 1;
+}
+
+.family-contact-card h3 {
+  margin: 0 0 8px;
+  color: var(--family-dark);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.family-contact-card p {
+  margin: 0 0 14px;
+  color: var(--family-muted);
+  font-size: 13px;
+}
+
+/* WHATSAPP LINKS */
+
+.family-whatsapp-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  width: min(490px, 100%);
+}
+
+.family-whatsapp-list a {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 43px;
+  padding: 9px 12px;
+  color: var(--family-dark);
+  border: 1px solid rgba(212, 166, 74, 0.48);
+  border-radius: 3px;
+  background: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  transition: 0.2s ease;
+}
+
+.family-whatsapp-list a svg:first-child {
+  flex: 0 0 auto;
+  color: #36845a;
+}
+
+.family-whatsapp-list a svg:last-child {
+  flex: 0 0 auto;
+  margin-left: auto;
+  color: var(--family-gold);
+}
+
+.family-whatsapp-list a:hover {
+  color: #fff;
+  border-color: var(--family-primary);
+  background: var(--family-primary);
+}
+
+.family-whatsapp-list a:hover svg {
+  color: #fff;
+}
+
+.family-whatsapp-compact {
+  grid-template-columns: 1fr;
+  gap: 7px;
+}
+
+.family-whatsapp-compact a {
+  min-height: 38px;
+  padding: 7px 10px;
+  font-size: 12px;
+}
+
+/* SPECIAL PRAYER AREAS */
+
+.family-prayer-areas {
+  padding: 100px 0;
+  background: #fff;
+}
+
+.family-prayer-heading {
+  margin-bottom: 52px;
+}
+
+.family-prayer-layout {
+  display: grid;
+  grid-template-columns: 0.72fr 1.55fr;
+  align-items: start;
+  gap: 35px;
+}
+
+.family-prayer-side {
+  position: sticky;
+  top: 30px;
+  padding: 32px 27px;
+  color: #fff;
+  border-radius: 5px;
+  background:
+    radial-gradient(circle at 90% 5%, rgba(212, 166, 74, 0.17), transparent 35%),
+    linear-gradient(150deg, var(--family-dark), var(--family-primary));
+}
+
+.family-prayer-side-icon {
+  width: 65px;
+  height: 65px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 25px;
+  color: var(--family-gold);
+  border: 1px solid rgba(212, 166, 74, 0.5);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.family-prayer-side > span {
+  color: #e9c77e;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+}
+
+.family-prayer-side h3 {
+  margin: 13px 0;
+  color: #fff;
+  font-size: 25px;
+  line-height: 1.3;
+}
+
+.family-prayer-side p {
+  margin: 0 0 24px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+}
+
+.family-prayer-side a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #e9c77e;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.family-prayer-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.family-prayer-item {
+  display: grid;
+  grid-template-columns: 43px 54px minmax(0, 1fr);
+  align-items: start;
+  gap: 16px;
+  padding: 21px;
+  border: 1px solid var(--family-border);
+  border-radius: 4px;
+  background: var(--family-light);
+  transition: 0.2s ease;
+}
+
+.family-prayer-item:hover {
+  border-color: #c8a5c1;
+  background: #fff;
+  box-shadow: 0 8px 22px rgba(61, 23, 56, 0.06);
+}
+
+.family-prayer-item-number {
+  padding-top: 7px;
+  color: #c7b1c4;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.family-prayer-item-icon {
+  width: 49px;
+  height: 49px;
+  display: grid;
+  place-items: center;
+  color: var(--family-primary);
+  border-radius: 50%;
+  background: #f0e5ef;
+}
+
+.family-prayer-item-content h3 {
+  margin: 2px 0 7px;
+  color: var(--family-dark);
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.5;
+}
+
+.family-prayer-item-content p {
+  margin: 0;
+  color: var(--family-muted);
+  font-size: 13px;
+}
+
+/* CONTACT BANDS */
+
+.family-whatsapp-band {
+  padding: 48px 0;
+  color: #fff;
+  background: var(--family-dark);
+}
+
+.family-whatsapp-band-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+}
+
+.family-whatsapp-band .family-kicker {
+  color: #e9c77e;
+}
+
+.family-whatsapp-band h2 {
+  margin: 9px 0;
+  color: #fff;
+  font-size: 23px;
+  line-height: 1.4;
+}
+
+.family-whatsapp-band p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 14px;
+}
+
+.family-whatsapp-band .family-whatsapp-list {
+  flex: 0 0 465px;
+}
+
+.family-whatsapp-band-light {
+  color: var(--family-text);
+  background: var(--family-bg);
+}
+
+.family-whatsapp-band-light h2 {
+  color: var(--family-dark);
+}
+
+.family-whatsapp-band-light p {
+  color: var(--family-muted);
+}
+
+.family-whatsapp-band-light .family-kicker {
+  color: var(--family-primary);
+}
+
+/* SCRIPTURES */
+
+.family-scriptures {
+  padding: 100px 0;
+  background: #fff;
+}
+
+.family-scripture-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.family-scripture-card {
+  padding: 24px 25px;
+  border: 1px solid var(--family-border);
+  border-radius: 4px;
+  background: var(--family-light);
+  transition: 0.2s ease;
+}
+
+.family-scripture-card:hover {
+  border-color: #c8a5c1;
+  box-shadow: 0 8px 22px rgba(61, 23, 56, 0.05);
+}
+
+.family-scripture-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 13px;
+}
+
+.family-scripture-card-top span {
+  color: #c7b1c4;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.family-scripture-card-top svg {
+  color: var(--family-gold);
+}
+
+.family-scripture-card h3 {
+  margin: 0 0 10px;
+  color: var(--family-primary);
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.family-scripture-card p {
+  margin: 0 0 15px;
+  color: var(--family-muted);
+  font-size: 14px;
+  font-style: italic;
+}
+
+.family-scripture-kjv {
+  color: #a18b9e;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+/* FAMILY HOPE SECTION */
+
+.family-hope-section {
+  padding: 78px 0;
+  color: #fff;
+  background:
+    radial-gradient(circle at 90% 20%, rgba(212, 166, 74, 0.13), transparent 28%),
+    linear-gradient(115deg, #3d1738, #6e1f61);
+}
+
+.family-hope-inner {
+  display: grid;
+  grid-template-columns: 100px minmax(0, 1fr);
+  align-items: start;
+  gap: 35px;
+}
+
+.family-hope-icon {
+  width: 90px;
+  height: 90px;
+  display: grid;
+  place-items: center;
+  color: var(--family-gold);
+  border: 1px solid rgba(212, 166, 74, 0.55);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.family-hope-content .family-kicker {
+  color: #e9c77e;
+}
+
+.family-hope-content h2 {
+  margin: 12px 0 19px;
+  color: #fff;
+  font-size: clamp(27px, 3.3vw, 37px);
+  line-height: 1.3;
+}
+
+.family-hope-content p {
+  margin: 0 0 16px;
+  color: rgba(255, 255, 255, 0.83);
+  font-size: 15px;
+}
+
+/* FINAL CONTACT */
+
+.family-final-contact {
+  padding: 85px 0;
+  color: #fff;
+  text-align: center;
+  background: var(--family-dark);
+}
+
+.family-final-heading {
+  max-width: 760px;
+  margin: 0 auto 28px;
+}
+
+.family-final-heading .family-kicker {
+  color: #e9c77e;
+}
+
+.family-final-heading h2 {
+  margin: 12px 0;
+  color: #fff;
+  font-size: clamp(27px, 3.5vw, 37px);
+  line-height: 1.3;
+}
+
+.family-final-heading p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 14px;
+}
+
+.family-final-contact > .family-container > .family-whatsapp-list {
+  width: min(650px, 100%);
+  margin: 0 auto;
+}
+
+.family-final-contact .family-whatsapp-list a {
+  text-align: left;
+}
+
+.family-support-options {
+  margin-top: 55px;
+  padding-top: 38px;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.family-support-options h3 {
+  margin: 0 0 22px;
+  color: #e9c77e;
+  font-size: 18px;
+}
+
+.family-support-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  text-align: left;
+}
+
+.family-support-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 65px;
+  padding: 13px 17px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.045);
+}
+
+.family-support-item > span {
+  color: #d7bd83;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.family-support-item > svg {
+  flex: 0 0 auto;
+  color: var(--family-gold);
+}
+
+.family-support-item p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.family-ministry-signature {
+  margin-top: 48px;
+  padding-top: 30px;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.family-ministry-signature svg {
+  color: var(--family-gold);
+}
+
+.family-ministry-signature h3 {
+  margin: 12px 0 5px;
+  color: #fff;
+  font-size: 19px;
+  letter-spacing: 1.5px;
+}
+
+.family-ministry-signature p {
+  margin: 0;
+  color: #e9c77e;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* CLOSING */
+
+.family-closing {
+  padding: 78px 24px;
+  text-align: center;
+  background: #f1e8f0;
+}
+
+.family-closing-inner {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.family-closing-icon {
+  width: 68px;
+  height: 68px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 20px;
+  color: var(--family-primary);
+  border: 1px solid #d9c3d6;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.family-closing h2 {
+  margin: 0;
+  color: var(--family-dark);
+  font-size: clamp(25px, 3.5vw, 35px);
+  line-height: 1.4;
+}
+
+.family-closing-divider {
+  width: 65px;
+  height: 2px;
+  margin: 23px auto;
+  background: var(--family-gold);
+}
+
+.family-closing p {
+  margin: 0 auto 14px;
+  color: var(--family-muted);
+  font-size: 15px;
+}
+
+.family-closing-last {
+  font-weight: 700;
+}
+
+.family-closing-amen {
+  display: inline-block;
+  margin-top: 17px;
+  color: var(--family-primary);
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 4px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+  .family-intro-container {
+    grid-template-columns: minmax(0, 1.3fr) minmax(240px, 0.7fr);
+    gap: 35px;
+  }
+
+  .family-prayer-layout {
+    grid-template-columns: 0.65fr 1.35fr;
+    gap: 22px;
+  }
+
+  .family-whatsapp-band-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 23px;
+  }
+
+  .family-whatsapp-band .family-whatsapp-list {
+    flex-basis: auto;
+    width: min(600px, 100%);
+  }
+}
+
+@media (max-width: 700px) {
+  .family-container {
+    width: min(100% - 34px, 1160px);
+  }
+
+  .family-hero {
+    min-height: 535px;
+    padding: 65px 18px 90px;
+  }
+
+  .family-hero h1 {
+    font-size: 39px;
+  }
+
+  .family-hero-subtitle {
+    font-size: 14px;
+  }
+
+  .family-hero-verse {
+    padding: 16px 12px;
+  }
+
+  .family-hero-verse span {
+    font-size: 15px;
+  }
+
+  .family-hero-footer {
+    gap: 10px;
+    font-size: 9px;
+    letter-spacing: 1.3px;
+  }
+
+  .family-introduction,
+  .family-prayer-areas,
+  .family-scriptures {
+    padding: 68px 0;
+  }
+
+  .family-intro-container {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    width: min(100% - 34px, 1160px);
+  }
+
+  .family-intro-main h2 {
+    font-size: 28px;
+  }
+
+  .family-intro-aside {
+    position: static;
+  }
+
+  .family-home-illustration {
+    min-height: 190px;
+  }
+
+  .family-contact-section {
+    padding: 62px 0;
+  }
+
+  .family-section-heading h2 {
+    font-size: 27px;
+  }
+
+  .family-contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .family-contact-card {
+    padding: 21px 17px;
+    gap: 14px;
+  }
+
+  .family-contact-card-icon {
+    flex-basis: 44px;
+    width: 44px;
+    height: 44px;
+  }
+
+  .family-prayer-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .family-prayer-side {
+    position: static;
+    padding: 26px;
+  }
+
+  .family-prayer-item {
+    grid-template-columns: 32px 45px minmax(0, 1fr);
+    gap: 11px;
+    padding: 16px 13px;
+  }
+
+  .family-prayer-item-icon {
+    width: 43px;
+    height: 43px;
+  }
+
+  .family-prayer-item-content h3 {
+    font-size: 13px;
+  }
+
+  .family-prayer-item-content p {
+    font-size: 12px;
+  }
+
+  .family-whatsapp-band {
+    padding: 42px 0;
+  }
+
+  .family-whatsapp-band h2 {
+    font-size: 21px;
+  }
+
+  .family-whatsapp-band .family-whatsapp-list {
+    width: 100%;
+  }
+
+  .family-whatsapp-list {
+    grid-template-columns: 1fr;
+  }
+
+  .family-scripture-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .family-hope-section {
+    padding: 60px 0;
+  }
+
+  .family-hope-inner {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .family-hope-icon {
+    width: 75px;
+    height: 75px;
+  }
+
+  .family-hope-content h2 {
+    font-size: 28px;
+  }
+
+  .family-final-contact {
+    padding: 65px 0;
+  }
+
+  .family-support-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .family-closing {
+    padding: 60px 20px;
+  }
+}
+
+@media (max-width: 380px) {
+  .family-hero h1 {
+    font-size: 33px;
+  }
+
+  .family-contact-card {
+    flex-direction: column;
+  }
+
+  .family-prayer-item {
+    grid-template-columns: 27px 40px minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .family-prayer-item-icon {
+    width: 39px;
+    height: 39px;
+  }
+
+  .family-support-item {
+    gap: 9px;
+    padding: 12px;
+  }
+}
