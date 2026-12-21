@@ -26,6 +26,7 @@ import pastorImage from "../../assets/images/founder/pastor-pr-pani.png";
 import aboutUsHero from '../../assets/images/banners/about-us-hero.png'
 
 import "../../styles/pages/our-activities.css";
+import CombinedMinistryImages from "../Gallery/CombinedMinistryImages";
 
 const peopleWeServe = [
   { icon: Stethoscope, title: "Sick and Suffering", description: "People suffering from chronic diseases, physical infirmities and health challenges." },
@@ -419,6 +420,8 @@ function OurActivities() {
           </div>
         </div>
       </section>
+
+          <CombinedMinistryImages />
 
       {/* PRAYER SUPPORT */}
       <section className="oa-prayer-section section-padding">

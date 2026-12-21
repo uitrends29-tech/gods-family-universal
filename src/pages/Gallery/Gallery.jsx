@@ -1,89 +1,53 @@
+
 import { Link } from "react-router-dom";
 import {
   Images,
   Video,
-  Eye,
-  ShieldCheck,
-  ArrowRight,
-  Heart,
   Camera,
+  Heart,
+  ArrowRight,
+  Phone,
+  MessageCircle,
+  Image,
   BookOpen,
   Sparkles,
-  ImagePlus,
+  Church,
+  HandHeart,
+  Users,
+  Cross,
 } from "lucide-react";
 
 import "../../styles/pages/Gallery.css";
 // import SEO from "../../components/common/SEO";
 
 const galleryCategories = [
-  "Evangelism and Village Outreach",
-  "Gospel Literature Distribution",
   "Prayer Tower Ministry",
+  "Daily Prayer Meetings",
   "Online Prayer Meetings",
   "Fasting Prayer Meetings",
-  "Healing and Deliverance Prayer Programs",
-  "Baby Blessing and Gift of Child Prayer Meetings",
+  "Family Prayer Programmes",
+  "Evangelism and Village Outreach",
+  "Gospel Literature Distribution",
   "Follow-Up Ministry",
-  "House Visits and Cottage Prayer Meetings",
-  "Bible Study Groups",
-  "Soul-Winning Programs",
-  "Baptism Programs",
-  "Discipleship Programs",
+  "Soul Winning and Baptism Programmes",
+  "Discipleship and Bible Study Programmes",
   "Church Planting Activities",
-  "Sunday School Programs",
+  "Church Building Initiatives",
+  "Sunday School Programmes",
   "Love and Compassion Ministry",
-  "Children Ministry",
-  "Seminars and Spiritual Camps",
-  "Christian Fellowship Meetings",
-  "Special Worship and Thanksgiving Programs",
+  "Assistance to Poor and Needy Families",
+  "Children's and Youth Programmes",
+  "Women's Fellowship Programmes",
+  "Special Meetings and Conferences",
+  "Christmas and New Year Celebrations",
+  "Testimonies and Special Ministry Events",
 ];
 
-const missionPoints = [
-  "Share photographs and videos of ministry activities and programs.",
-  "Present memorable moments from prayer meetings and worship gatherings.",
-  "Share experiences from Gospel outreach and evangelistic programs.",
-  "Highlight activities related to love and compassion ministry.",
-  "Present photographs of seminars, camps, conventions, and Christian gatherings.",
-  "Share suitable photographs and videos of children's ministry activities.",
-  "Encourage prayer partners and supporters through ministry updates.",
-  "Preserve important memories of ministry events.",
-  "Share testimonies and spiritual experiences with appropriate permission.",
-  "Encourage more people to participate in Gospel proclamation and Christian service.",
-];
-
-const verses = [
-  {
-    reference: "Matthew 5:16",
-    text: "Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven.",
-  },
-  {
-    reference: "Psalm 105:1",
-    text: "O give thanks unto the LORD; call upon his name: make known his deeds among the people.",
-  },
-  {
-    reference: "Psalm 107:2",
-    text: "Let the redeemed of the LORD say so, whom he hath redeemed from the hand of the enemy;",
-  },
-  {
-    reference: "Mark 16:15",
-    text: "And he said unto them, Go ye into all the world, and preach the gospel to every creature.",
-  },
-  {
-    reference: "1 Chronicles 16:24",
-    text: "Declare his glory among the heathen; his marvellous works among all nations.",
-  },
-  {
-    reference: "Psalm 145:4",
-    text: "One generation shall praise thy works to another, and shall declare thy mighty acts.",
-  },
-  {
-    reference: "Psalm 66:16",
-    text: "Come and hear, all ye that fear God, and I will declare what he hath done for my soul.",
-  },
-  {
-    reference: "1 Peter 2:9",
-    text: "But ye are a chosen generation, a royal priesthood, an holy nation, a peculiar people; that ye should shew forth the praises of him who hath called you out of darkness into his marvellous light:",
-  },
+const prayerNumbers = [
+  "+918754054789",
+  "+919677486631",
+  "+918124013328",
+  "+918754685724",
 ];
 
 function SectionHeading({ eyebrow, title, description }) {
@@ -101,8 +65,8 @@ function Gallery() {
   return (
     <>
       {/* <SEO
-        title="Ministry Photo and Video Gallery | GOD'S FAMILY INDIA"
-        description="Explore photographs and videos from GOD'S FAMILY INDIA, including Gospel outreach, ministry activities, prayer gatherings and compassion work."
+        title="Gallery | GOD'S FAMILY INDIA"
+        description="Explore photographs and videos of prayer meetings, ministry activities, outreach programmes and fellowship at GOD'S FAMILY INDIA."
         path="/gallery"
       /> */}
 
@@ -113,20 +77,21 @@ function Gallery() {
 
           <div className="gfi-gallery-container gfi-gallery-hero-content">
             <div className="gfi-gallery-hero-icon">
-              <Images size={25} />
+              <Images size={27} />
             </div>
 
             <span className="gfi-gallery-hero-eyebrow">
               GOD'S FAMILY INDIA
             </span>
 
-            <h1>Our Ministry Gallery</h1>
+            <h1>GALLERY</h1>
+            <h2>Glimpses of God's Goodness, Love and Faithfulness</h2>
 
             <div className="gfi-gallery-hero-line" />
 
             <p>
-              Photo Gallery and Video Gallery – A Collection of Ministry
-              Activities, Events, Programs, and Testimonies
+              “O magnify the LORD with me, and let us exalt his name together.”
+              <span> – Psalm 34:3 (KJV)</span>
             </p>
 
             <div className="gfi-gallery-breadcrumb">
@@ -137,67 +102,81 @@ function Gallery() {
           </div>
         </section>
 
-        {/* INTRODUCTION */}
+        {/* WELCOME */}
         <section className="gfi-gallery-intro gfi-gallery-section">
           <div className="gfi-gallery-container">
             <div className="gfi-gallery-intro-layout">
               <div className="gfi-gallery-intro-mark">
-                <Camera size={42} />
-                <span>Memories of Ministry</span>
+                <Camera size={43} />
+                <span>Moments of Faith</span>
                 <div />
-                <Heart size={22} />
+                <Heart size={24} />
+                <small>Memories of God's Goodness</small>
               </div>
 
               <div className="gfi-gallery-intro-content">
                 <SectionHeading
-                  eyebrow="OUR GALLERY"
-                  title="Welcome to the Gallery"
+                  eyebrow="WELCOME TO THE GOD'S FAMILY GALLERY"
+                  title="Glimpses of Our Ministry Journey"
                 />
 
                 <p>
-                  Welcome to the Gallery of GOD'S FAMILY INDIA – ONLINE PRAYER
-                  TOWER INDIA.
+                  Welcome to the Gallery of GOD’S FAMILY – THE UNIVERSAL
+                  FAMILY!
                 </p>
 
                 <p>
-                  The Gallery is a special section of our website dedicated to
-                  presenting photographs and videos related to ministry
-                  activities, prayer meetings, Gospel outreach, Christian
-                  fellowship, seminars, camps, children's programs, and various
-                  other ministry events.
+                  We warmly welcome you to explore the photographs and videos
+                  of our ministry activities, prayer meetings, worship
+                  gatherings, evangelistic programmes, outreach activities,
+                  fellowship meetings, charitable services and other special
+                  events.
                 </p>
 
                 <p>
-                  Through photographs and videos, we desire to share meaningful
-                  moments, ministry experiences, spiritual gatherings, and
-                  activities that reflect our commitment to serving Almighty
-                  God and His people.
+                  This Gallery is a collection of beautiful memories,
+                  meaningful experiences and moments of fellowship that
+                  reflect God's goodness and faithfulness in our ministry
+                  journey.
                 </p>
 
                 <p>
-                  Our Gallery will help visitors, prayer partners, members,
-                  supporters, and well-wishers learn more about the ministry's
-                  activities and understand its vision, mission, and commitment
-                  to Gospel proclamation and Christian service.
+                  Through these photographs and videos, we desire to share how
+                  GOD’S FAMILY is committed to serving the Lord by serving His
+                  people, spreading the Gospel of Jesus Christ, praying for
+                  families, encouraging believers and extending love and
+                  compassion to those in need.
+                </p>
+
+                <p>
+                  Every photograph tells a story. Every video captures a
+                  moment. Every testimony reminds us of God's grace and
+                  unfailing love.
+                </p>
+
+                <p>
+                  We give all glory, honour and praise to our Almighty God for
+                  every opportunity He has given us to serve Him and His
+                  people.
                 </p>
               </div>
             </div>
           </div>
         </section>
 
-        {/* GALLERY OPTIONS */}
+        {/* PHOTO AND VIDEO GALLERY */}
         <section className="gfi-gallery-options gfi-gallery-section">
           <div className="gfi-gallery-container">
             <SectionHeading
-              eyebrow="EXPLORE OUR GALLERY"
+              eyebrow="EXPLORE OUR COLLECTIONS"
               title="Photo Gallery & Video Gallery"
-              description="Discover photographs and videos that capture our ministry activities, programs and fellowship."
+              description="Explore photographs and videos capturing our ministry activities, programmes, special events and testimonies."
             />
 
             <div className="gfi-gallery-option-grid">
               <Link
                 to="/gallery/photo-gallery"
-                className="gfi-gallery-option-card gfi-gallery-photo-card"
+                className="gfi-gallery-option-card"
               >
                 <div className="gfi-gallery-option-top">
                   <div className="gfi-gallery-option-icon">
@@ -207,10 +186,10 @@ function Gallery() {
                 </div>
 
                 <h3>Photo Gallery</h3>
-
                 <p>
-                  Photographs of Ministry Activities, Prayer Meetings, Gospel
-                  Outreach, Christian Programs, and Special Events
+                  Explore photographs of prayer meetings, worship gatherings,
+                  evangelism, outreach activities, charitable services and
+                  special ministry events.
                 </p>
 
                 <span className="gfi-gallery-option-link">
@@ -220,7 +199,7 @@ function Gallery() {
 
               <Link
                 to="/gallery/video-gallery"
-                className="gfi-gallery-option-card gfi-gallery-video-card"
+                className="gfi-gallery-option-card"
               >
                 <div className="gfi-gallery-option-top">
                   <div className="gfi-gallery-option-icon">
@@ -230,10 +209,9 @@ function Gallery() {
                 </div>
 
                 <h3>Video Gallery</h3>
-
                 <p>
-                  Videos of Gospel Outreach, Prayer Meetings, Bible Teaching,
-                  Christian Programs, and Ministry Activities
+                  Watch videos of ministry programmes, Gospel outreach,
+                  prayer gatherings, worship, fellowship and special events.
                 </p>
 
                 <span className="gfi-gallery-option-link">
@@ -244,67 +222,13 @@ function Gallery() {
           </div>
         </section>
 
-        {/* VISION */}
-        <section className="gfi-gallery-vision gfi-gallery-section">
-          <div className="gfi-gallery-container">
-            <SectionHeading
-              eyebrow="OUR PURPOSE"
-              title="Our Vision"
-            />
-
-            <div className="gfi-gallery-feature-card">
-              <div className="gfi-gallery-feature-icon">
-                <Eye size={34} />
-              </div>
-
-              <div>
-                <p>
-                  Our vision is to create a meaningful visual record of
-                  ministry activities and special occasions so that people can
-                  witness, remember, and appreciate the work being carried out
-                  for the glory of Almighty God.
-                </p>
-
-                <p>
-                  We desire that every photograph and video displayed in this
-                  Gallery should encourage faith, inspire Christian service,
-                  strengthen fellowship, and glorify the name of our Lord Jesus
-                  Christ.
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* MISSION */}
-        <section className="gfi-gallery-mission gfi-gallery-section">
-          <div className="gfi-gallery-container">
-            <SectionHeading
-              eyebrow="WHAT WE SEEK TO DO"
-              title="Our Mission"
-              description="Through our Photo Gallery and Video Gallery, we seek to:"
-            />
-
-            <div className="gfi-gallery-mission-grid">
-              {missionPoints.map((point, index) => (
-                <div className="gfi-gallery-mission-item" key={point}>
-                  <span className="gfi-gallery-item-number">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <p>{point}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* CATEGORIES */}
+        {/* GALLERY ACTIVITIES */}
         <section className="gfi-gallery-categories gfi-gallery-section">
           <div className="gfi-gallery-container">
             <SectionHeading
-              eyebrow="MINISTRY ACTIVITIES"
-              title="Categories of Our Gallery"
-              description="Our Gallery may include photographs and videos from the following ministry activities:"
+              eyebrow="OUR MINISTRY ACTIVITIES"
+              title="Our Gallery – A Reflection of God's Love and Faithfulness"
+              description="Our Gallery includes photographs and videos from various ministry activities and programmes, such as:"
             />
 
             <div className="gfi-gallery-category-grid">
@@ -316,79 +240,72 @@ function Gallery() {
               ))}
             </div>
 
-            <div className="gfi-gallery-genuine-note">
-              <ShieldCheck size={21} />
+            <div className="gfi-gallery-category-note">
+              <Sparkles size={22} />
               <p>
-                Only genuine photographs and videos of activities actually
-                conducted should be published.
+                We invite you to explore these collections and become
+                acquainted with the activities and vision of GOD’S FAMILY
+                MINISTRY.
               </p>
             </div>
           </div>
         </section>
 
-        {/* COMMITMENT */}
-        <section className="gfi-gallery-commitment gfi-gallery-section">
+        {/* ONLINE PRAYER TOWER CONTACT */}
+        <section className="gfi-gallery-prayer-contact gfi-gallery-section">
           <div className="gfi-gallery-container">
             <SectionHeading
-              eyebrow="OUR RESPONSIBILITY"
-              title="Our Commitment"
+              eyebrow="WE ARE HERE TO PRAY WITH YOU"
+              title="Online Prayer Tower – Contact Numbers"
+              description="For prayer support, prayer requests and ministry enquiries, connect with GOD’S FAMILY INDIA through the following WhatsApp numbers."
             />
 
-            <div className="gfi-gallery-commitment-card">
-              <div className="gfi-gallery-commitment-icon">
-                <ShieldCheck size={35} />
+            <div className="gfi-gallery-contact-intro">
+              <div className="gfi-gallery-contact-icon">
+                <MessageCircle size={30} />
               </div>
-
-              <div className="gfi-gallery-commitment-content">
+              <div>
+                <h3>Connect With Our Prayer Ministry</h3>
                 <p>
-                  We desire to maintain our Gallery with honesty, dignity,
-                  respect, and responsibility.
-                </p>
-
-                <p>
-                  Every photograph and video should represent the ministry
-                  accurately and respectfully. We will seek appropriate
-                  permission before publishing identifiable photographs,
-                  videos, personal testimonies, or other materials involving
-                  individuals, particularly children and vulnerable people.
-                </p>
-
-                <p>
-                  We do not intend to use photographs or videos in a way that
-                  humiliates, exploits, misrepresents, or violates the privacy
-                  and dignity of any person.
+                  You are welcome to contact us and share your prayer
+                  requests. We will be glad to receive your request and pray
+                  with you.
                 </p>
               </div>
             </div>
-          </div>
-        </section>
 
-        {/* BIBLICAL FOUNDATION */}
-        <section className="gfi-gallery-verses gfi-gallery-section">
-          <div className="gfi-gallery-container">
-            <SectionHeading
-              eyebrow="GOD'S WORD"
-              title="Biblical Foundation – KJV"
-              description="Scriptures that inspire us to share God's goodness and proclaim His mighty works."
-            />
-
-            <div className="gfi-gallery-verses-grid">
-              {verses.map((verse, index) => (
-                <article className="gfi-gallery-verse-card" key={verse.reference}>
-                  <div className="gfi-gallery-verse-top">
-                    <BookOpen size={20} />
-                    <span>
-                      {String(index + 1).padStart(2, "0")}
-                    </span>
-                  </div>
-
-                  <h3>{verse.reference}</h3>
-                  <p>“{verse.text}”</p>
-                  <span className="gfi-gallery-verse-version">
-                    KING JAMES VERSION
+            <div className="gfi-gallery-phone-grid">
+              {prayerNumbers.map((number, index) => (
+                <a
+                  href={`https://wa.me/${number.replace("+", "")}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="gfi-gallery-phone-card"
+                  key={number}
+                  aria-label={`Contact Online Prayer Tower on WhatsApp at ${number}`}
+                >
+                  <span className="gfi-gallery-phone-index">
+                    0{index + 1}
                   </span>
-                </article>
+                  <MessageCircle size={22} />
+                  <strong>{number}</strong>
+                  <span className="gfi-gallery-whatsapp-label">
+                    <Phone size={14} />
+                    WhatsApp Contact
+                  </span>
+                </a>
               ))}
+            </div>
+
+            <div className="gfi-gallery-mobile-contact">
+              <Phone size={21} />
+              <div>
+                <h3>Online Prayer Tower Mobile Numbers</h3>
+                <p>
+                  The above four numbers are also available as mobile contact
+                  numbers for reaching our prayer ministry.
+                </p>
+              </div>
             </div>
           </div>
         </section>
@@ -396,12 +313,14 @@ function Gallery() {
         {/* CLOSING */}
         <section className="gfi-gallery-closing">
           <div className="gfi-gallery-container">
-            <Sparkles size={27} />
-            <h2>Sharing Ministry Moments, Glorifying God</h2>
+            <Sparkles size={28} />
+            <h2>Every Photograph Tells a Story. Every Video Captures a Moment.</h2>
             <p>
-              May every ministry activity and every testimony shared through
-              this Gallery bring glory to Almighty God.
+              May these glimpses of our ministry journey remind us of God's
+              goodness, inspire faith and bring glory, honour and praise to
+              Almighty God.
             </p>
+
             <Link to="/gallery/photo-gallery">
               Explore Our Gallery <ArrowRight size={17} />
             </Link>

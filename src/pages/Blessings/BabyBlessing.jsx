@@ -1,4 +1,3 @@
-
 import {
   ArrowRight,
   Baby,
@@ -17,6 +16,7 @@ import {
 } from "lucide-react";
 
 import "../../styles/pages/blessings/baby-blessing-page.css";
+import BabyBlessingImages from "../Gallery/BabyBlessingImages";
 
 const babyPrayerNumbers = [
   { label: "+91 8754 054789", number: "918754054789" },
@@ -94,7 +94,7 @@ function BabyWhatsAppLinks() {
         <a
           key={item.number}
           href={`https://wa.me/${item.number}?text=${encodeURIComponent(
-            "Greetings GOD’S FAMILY MINISTRY, we would like to request a special Baby Blessing prayer. Please pray for us."
+            "Greetings GOD’S FAMILY MINISTRY, we would like to request a special Baby Blessing prayer. Please pray for us.",
           )}`}
           target="_blank"
           rel="noopener noreferrer"
@@ -111,17 +111,15 @@ function BabyWhatsAppLinks() {
 function BabyPrayerContact({ light = false }) {
   return (
     <section
-      className={`baby-prayer-band ${
-        light ? "baby-prayer-band-light" : ""
-      }`}
+      className={`baby-prayer-band ${light ? "baby-prayer-band-light" : ""}`}
     >
       <div className="baby-prayer-band-inner">
         <div className="baby-prayer-band-heading">
           <span className="baby-kicker">WE ARE READY TO PRAY WITH YOU</span>
           <h2>Baby Blessings Prayer Contact</h2>
           <p>
-            Couples longing for the precious gift of a child are warmly
-            welcome to share their prayer requests with us.
+            Couples longing for the precious gift of a child are warmly welcome
+            to share their prayer requests with us.
           </p>
         </div>
 
@@ -154,7 +152,6 @@ function BabyPrayerContact({ light = false }) {
 export default function BabyBlessing() {
   return (
     <main className="baby-blessing-page">
-
       {/* HERO */}
       <section className="baby-hero">
         <div className="baby-hero-orbit baby-hero-orbit-one" />
@@ -215,23 +212,23 @@ export default function BabyBlessing() {
           <h2>ARE YOU LONGING FOR THE PRECIOUS GIFT OF A CHILD?</h2>
 
           <p>
-            A child is one of the most precious gifts that a family can
-            receive. The joy of holding a baby, hearing a child's first cry,
-            watching little footsteps and experiencing the love of parenthood
-            are among life's most beautiful experiences.
+            A child is one of the most precious gifts that a family can receive.
+            The joy of holding a baby, hearing a child's first cry, watching
+            little footsteps and experiencing the love of parenthood are among
+            life's most beautiful experiences.
           </p>
 
           <p>
             However, for many married couples, the journey towards parenthood
             can be filled with tears, waiting, disappointment, medical
             challenges, emotional struggles and unanswered questions. Every
-            month may bring new expectations, and every disappointment may
-            leave a deeper wound in their hearts.
+            month may bring new expectations, and every disappointment may leave
+            a deeper wound in their hearts.
           </p>
 
           <p>
-            Some couples have been married for many years but are still
-            waiting for a child. Some have undergone medical examinations and
+            Some couples have been married for many years but are still waiting
+            for a child. Some have undergone medical examinations and
             treatments. Some have experienced repeated disappointments or
             pregnancy loss. Others are facing pressure from relatives and
             society. Many silently carry their pain without sharing it with
@@ -326,31 +323,31 @@ export default function BabyBlessing() {
           </p>
 
           <p>
-            These testimonies encourage us to continue praying for families
-            who are waiting and trusting in the Lord.
+            These testimonies encourage us to continue praying for families who
+            are waiting and trusting in the Lord.
           </p>
 
           <p>
             We do not claim that every couple will receive the same answer or
             that prayer guarantees pregnancy. Every person's circumstances are
-            different. Nevertheless, we believe that God hears sincere
-            prayers, understands every tear and gives grace, comfort and
-            strength through every season of life.
+            different. Nevertheless, we believe that God hears sincere prayers,
+            understands every tear and gives grace, comfort and strength through
+            every season of life.
           </p>
+      <BabyBlessingImages />
         </div>
       </section>
 
       {/* FIRST PRAYER CONTACT */}
       <BabyPrayerContact />
-
       {/* SCRIPTURES */}
       <section className="baby-scriptures">
         <div className="baby-section-heading">
           <span className="baby-kicker">THE PROMISES OF GOD</span>
           <h2>BIBLE VERSES ABOUT CHILDREN AND THE BLESSING OF PARENTHOOD</h2>
           <p>
-            Be encouraged through the promises and comforting words of the
-            Holy Bible.
+            Be encouraged through the promises and comforting words of the Holy
+            Bible.
           </p>
           <div className="baby-heading-line" />
         </div>
@@ -395,7 +392,9 @@ export default function BabyBlessing() {
           <div className="baby-support-list">
             {prayerSupport.map((item, index) => (
               <div className="baby-support-item" key={index}>
-                <span><Heart size={15} /></span>
+                <span>
+                  <Heart size={15} />
+                </span>
                 <p>{item}</p>
               </div>
             ))}
@@ -404,9 +403,8 @@ export default function BabyBlessing() {
           <div className="baby-privacy-note">
             <ShieldCheck size={24} />
             <p>
-              Share only the personal information you are comfortable
-              providing. Your prayer request will be treated with care and
-              respect.
+              Share only the personal information you are comfortable providing.
+              Your prayer request will be treated with care and respect.
             </p>
           </div>
 

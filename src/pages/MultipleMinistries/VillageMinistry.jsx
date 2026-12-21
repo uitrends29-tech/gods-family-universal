@@ -21,6 +21,7 @@ import {
 } from "lucide-react";
 import { Link } from "react-router-dom";
 import "../../styles/pages/multiple-ministries/village-ministry-page.css";
+import PoorChildrenImages from "../Gallery/PoorChildrenImages";
 
 const prayerNumbers = [
   "918754054789",
@@ -455,6 +456,8 @@ export default function VillageMinistry() {
           </Link>
         </div>
       </section>
+
+      <PoorChildrenImages/>
 
       {/* CLOSING */}
       <section className="village-closing">

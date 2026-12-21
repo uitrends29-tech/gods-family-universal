@@ -1,3 +1,4 @@
+
 /* =========================================
    GOD'S FAMILY INDIA - GALLERY PAGE
    Purple / Plum / Gold Theme
@@ -14,7 +15,7 @@
   --gallery-border: #e8dfe7;
 
   color: var(--gallery-text);
-  background: #ffffff;
+  background: #fff;
   overflow: hidden;
 }
 
@@ -24,31 +25,23 @@
 }
 
 .gfi-gallery-section {
-  padding: 85px 0;
+  padding: 80px 0;
 }
 
 /* =========================================
-   HERO SECTION
+   HERO
 ========================================= */
 
 .gfi-gallery-hero {
-  min-height: 390px;
+  min-height: 410px;
   position: relative;
   display: flex;
   align-items: center;
   text-align: center;
-  color: #ffffff;
+  color: #fff;
   background:
-    radial-gradient(
-      circle at 15% 20%,
-      rgba(212, 166, 74, 0.16),
-      transparent 30%
-    ),
-    radial-gradient(
-      circle at 85% 80%,
-      rgba(212, 166, 74, 0.13),
-      transparent 30%
-    ),
+    radial-gradient(circle at 15% 20%, rgba(212, 166, 74, 0.16), transparent 30%),
+    radial-gradient(circle at 85% 80%, rgba(212, 166, 74, 0.13), transparent 30%),
     linear-gradient(125deg, #3d1738 0%, #6e1f61 58%, #51204b 100%);
 }
 
@@ -58,11 +51,7 @@
   opacity: 0.12;
   background-image:
     linear-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px),
-    linear-gradient(
-      90deg,
-      rgba(255, 255, 255, 0.1) 1px,
-      transparent 1px
-    );
+    linear-gradient(90deg, rgba(255, 255, 255, 0.1) 1px, transparent 1px);
   background-size: 48px 48px;
   pointer-events: none;
 }
@@ -70,12 +59,12 @@
 .gfi-gallery-hero-content {
   position: relative;
   z-index: 1;
-  padding: 70px 0;
+  padding: 65px 0;
 }
 
 .gfi-gallery-hero-icon {
-  width: 55px;
-  height: 55px;
+  width: 57px;
+  height: 57px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -83,7 +72,7 @@
   color: var(--gallery-accent);
   background: rgba(255, 255, 255, 0.09);
   border: 1px solid rgba(212, 166, 74, 0.45);
-  border-radius: 15px;
+  border-radius: 16px;
 }
 
 .gfi-gallery-hero-eyebrow {
@@ -96,27 +85,42 @@
 }
 
 .gfi-gallery-hero h1 {
-  color: #ffffff;
-  font-size: clamp(38px, 5vw, 58px);
-  line-height: 1.15;
-  font-weight: 800;
+  color: #fff;
+  font-size: clamp(40px, 5vw, 58px);
+  line-height: 1.12;
+  font-weight: 850;
   margin: 0;
+}
+
+.gfi-gallery-hero h2 {
+  color: #f3dfb1;
+  font-size: clamp(19px, 2.5vw, 27px);
+  font-weight: 600;
+  line-height: 1.5;
+  margin: 13px 0 0;
 }
 
 .gfi-gallery-hero-line {
   width: 75px;
   height: 3px;
-  margin: 20px auto;
+  margin: 21px auto;
   background: var(--gallery-accent);
   border-radius: 5px;
 }
 
 .gfi-gallery-hero-content > p {
-  max-width: 730px;
+  max-width: 760px;
   margin: 0 auto;
-  color: rgba(255, 255, 255, 0.86);
-  font-size: 15px;
+  color: rgba(255, 255, 255, 0.9);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  font-style: italic;
   line-height: 1.8;
+}
+
+.gfi-gallery-hero-content > p span {
+  color: #e5c783;
+  font-weight: 700;
 }
 
 .gfi-gallery-breadcrumb {
@@ -130,7 +134,7 @@
 }
 
 .gfi-gallery-breadcrumb a {
-  color: #ffffff;
+  color: #fff;
   text-decoration: none;
   transition: color 0.2s ease;
 }
@@ -140,12 +144,12 @@
 }
 
 /* =========================================
-   COMMON SECTION HEADING
+   COMMON HEADING
 ========================================= */
 
 .gfi-gallery-heading {
   text-align: center;
-  max-width: 760px;
+  max-width: 850px;
   margin: 0 auto 42px;
 }
 
@@ -155,21 +159,22 @@
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 2px;
+  line-height: 1.6;
   margin-bottom: 11px;
 }
 
 .gfi-gallery-heading h2 {
   color: var(--gallery-secondary);
-  font-size: clamp(27px, 3.4vw, 36px);
+  font-size: clamp(26px, 3.4vw, 36px);
   font-weight: 800;
-  line-height: 1.25;
+  line-height: 1.3;
   margin: 0;
 }
 
 .gfi-gallery-heading > p {
   color: var(--gallery-muted);
   font-size: 14px;
-  line-height: 1.8;
+  line-height: 1.85;
   margin: 13px auto 0;
 }
 
@@ -187,29 +192,25 @@
 ========================================= */
 
 .gfi-gallery-intro {
-  background: #ffffff;
+  background: #fff;
 }
 
 .gfi-gallery-intro-layout {
   display: grid;
   grid-template-columns: 0.75fr 1.7fr;
   align-items: center;
-  gap: 65px;
+  gap: 55px;
 }
 
 .gfi-gallery-intro-mark {
-  min-height: 310px;
+  min-height: 330px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   color: var(--gallery-primary);
   background:
-    radial-gradient(
-      circle at center,
-      rgba(212, 166, 74, 0.13),
-      transparent 60%
-    ),
+    radial-gradient(circle at center, rgba(212, 166, 74, 0.13), transparent 60%),
     #f8f0f7;
   border: 1px solid var(--gallery-border);
   border-radius: 22px;
@@ -217,14 +218,14 @@
   padding: 25px;
 }
 
-.gfi-gallery-intro-mark svg:first-child {
+.gfi-gallery-intro-mark > svg:first-child {
   color: var(--gallery-primary);
-  margin-bottom: 18px;
+  margin-bottom: 19px;
 }
 
 .gfi-gallery-intro-mark span {
   color: var(--gallery-secondary);
-  font-size: 19px;
+  font-size: 20px;
   font-weight: 800;
 }
 
@@ -236,8 +237,14 @@
   margin: 17px 0;
 }
 
-.gfi-gallery-intro-mark svg:last-child {
+.gfi-gallery-intro-mark > svg:last-of-type {
   color: var(--gallery-accent);
+}
+
+.gfi-gallery-intro-mark small {
+  color: var(--gallery-muted);
+  font-size: 12px;
+  margin-top: 12px;
 }
 
 .gfi-gallery-intro-content .gfi-gallery-heading {
@@ -253,12 +260,17 @@
   color: var(--gallery-muted);
   font-size: 14px;
   line-height: 1.95;
-  margin: 0 0 15px;
+  margin: 0 0 13px;
   text-align: justify;
 }
 
+.gfi-gallery-intro-content > p:first-of-type {
+  color: var(--gallery-primary);
+  font-weight: 750;
+}
+
 /* =========================================
-   PHOTO / VIDEO OPTIONS
+   PHOTO AND VIDEO OPTIONS
 ========================================= */
 
 .gfi-gallery-options {
@@ -269,7 +281,7 @@
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 25px;
-  max-width: 920px;
+  max-width: 950px;
   margin: 0 auto;
 }
 
@@ -277,10 +289,10 @@
   position: relative;
   display: block;
   padding: 30px;
-  min-height: 270px;
+  min-height: 275px;
   overflow: hidden;
   text-decoration: none;
-  background: #ffffff;
+  background: #fff;
   border: 1px solid var(--gallery-border);
   border-radius: 16px;
   box-shadow: 0 8px 24px rgba(61, 23, 56, 0.045);
@@ -304,7 +316,7 @@
 
 .gfi-gallery-option-card:hover {
   transform: translateY(-6px);
-  border-color: #d4a64a;
+  border-color: var(--gallery-accent);
   box-shadow: 0 15px 35px rgba(61, 23, 56, 0.1);
 }
 
@@ -367,120 +379,28 @@
 }
 
 /* =========================================
-   VISION
-========================================= */
-
-.gfi-gallery-vision {
-  background: #ffffff;
-}
-
-.gfi-gallery-feature-card {
-  display: grid;
-  grid-template-columns: 75px 1fr;
-  align-items: start;
-  gap: 24px;
-  padding: 35px;
-  background: var(--gallery-light);
-  border: 1px solid var(--gallery-border);
-  border-left: 4px solid var(--gallery-accent);
-  border-radius: 14px;
-}
-
-.gfi-gallery-feature-icon {
-  width: 65px;
-  height: 65px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--gallery-primary);
-  background: #f1e5ef;
-  border-radius: 15px;
-}
-
-.gfi-gallery-feature-card p {
-  color: var(--gallery-muted);
-  font-size: 14px;
-  line-height: 1.95;
-  margin: 0 0 13px;
-  text-align: justify;
-}
-
-.gfi-gallery-feature-card p:last-child {
-  margin-bottom: 0;
-}
-
-/* =========================================
-   MISSION
-========================================= */
-
-.gfi-gallery-mission {
-  background: var(--gallery-bg);
-}
-
-.gfi-gallery-mission-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 15px;
-}
-
-.gfi-gallery-mission-item {
-  display: flex;
-  align-items: flex-start;
-  gap: 16px;
-  min-height: 85px;
-  padding: 20px;
-  background: #ffffff;
-  border: 1px solid var(--gallery-border);
-  border-radius: 11px;
-  transition:
-    transform 0.25s ease,
-    border-color 0.25s ease,
-    box-shadow 0.25s ease;
-}
-
-.gfi-gallery-mission-item:hover {
-  transform: translateY(-3px);
-  border-color: #d4a64a;
-  box-shadow: 0 8px 20px rgba(61, 23, 56, 0.06);
-}
-
-.gfi-gallery-item-number {
-  flex-shrink: 0;
-  color: #a47b2d;
-  font-size: 14px;
-  font-weight: 800;
-}
-
-.gfi-gallery-mission-item p {
-  color: var(--gallery-muted);
-  font-size: 13px;
-  line-height: 1.7;
-  margin: 0;
-}
-
-/* =========================================
-   CATEGORIES
+   GALLERY CATEGORIES
 ========================================= */
 
 .gfi-gallery-categories {
-  background: #ffffff;
+  background: #fff;
 }
 
 .gfi-gallery-category-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
+  gap: 13px;
 }
 
 .gfi-gallery-category-item {
   display: flex;
   align-items: center;
   gap: 14px;
-  min-height: 63px;
+  min-height: 67px;
   padding: 14px 17px;
   background: var(--gallery-light);
   border: 1px solid var(--gallery-border);
-  border-radius: 9px;
+  border-radius: 10px;
   transition:
     border-color 0.25s ease,
     background 0.25s ease,
@@ -489,20 +409,20 @@
 
 .gfi-gallery-category-item:hover {
   transform: translateX(4px);
-  border-color: #d4a64a;
-  background: #ffffff;
+  border-color: var(--gallery-accent);
+  background: #fff;
 }
 
 .gfi-gallery-category-item > span {
-  width: 31px;
-  height: 31px;
+  width: 34px;
+  height: 34px;
   flex-shrink: 0;
   display: flex;
   align-items: center;
   justify-content: center;
   color: var(--gallery-primary);
   background: #f1e5ef;
-  border-radius: 8px;
+  border-radius: 9px;
   font-size: 10px;
   font-weight: 800;
 }
@@ -515,157 +435,179 @@
   margin: 0;
 }
 
-.gfi-gallery-genuine-note {
+.gfi-gallery-category-note {
   display: flex;
   align-items: center;
-  gap: 13px;
+  gap: 15px;
   margin-top: 28px;
-  padding: 17px 20px;
+  padding: 20px 22px;
   color: #4e603d;
   background: #f4f7ef;
   border: 1px solid #e1e9d7;
-  border-radius: 10px;
+  border-radius: 11px;
 }
 
-.gfi-gallery-genuine-note svg {
+.gfi-gallery-category-note svg {
   flex-shrink: 0;
   color: #66834a;
 }
 
-.gfi-gallery-genuine-note p {
+.gfi-gallery-category-note p {
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* =========================================
+   ONLINE PRAYER TOWER CONTACT
+========================================= */
+
+.gfi-gallery-prayer-contact {
+  background: var(--gallery-bg);
+}
+
+.gfi-gallery-contact-intro {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  max-width: 850px;
+  margin: 0 auto 30px;
+  padding: 25px 28px;
+  background: #fff;
+  border: 1px solid var(--gallery-border);
+  border-left: 4px solid var(--gallery-accent);
+  border-radius: 13px;
+}
+
+.gfi-gallery-contact-icon {
+  width: 58px;
+  height: 58px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gallery-primary);
+  background: #f1e5ef;
+  border-radius: 14px;
+}
+
+.gfi-gallery-contact-intro h3 {
+  color: var(--gallery-secondary);
+  font-size: 19px;
+  margin: 0 0 7px;
+}
+
+.gfi-gallery-contact-intro p {
+  color: var(--gallery-muted);
+  font-size: 13px;
+  line-height: 1.75;
+  margin: 0;
+}
+
+.gfi-gallery-phone-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.gfi-gallery-phone-card {
+  position: relative;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 25px 12px;
+  color: var(--gallery-primary);
+  text-align: center;
+  text-decoration: none;
+  background: #fff;
+  border: 1px solid var(--gallery-border);
+  border-radius: 13px;
+  box-shadow: 0 7px 20px rgba(61, 23, 56, 0.035);
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.gfi-gallery-phone-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--gallery-accent);
+  box-shadow: 0 12px 25px rgba(61, 23, 56, 0.09);
+}
+
+.gfi-gallery-phone-index {
+  position: absolute;
+  top: 10px;
+  right: 13px;
+  color: #d9c9d7;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.gfi-gallery-phone-card > svg {
+  color: #258b56;
+}
+
+.gfi-gallery-phone-card strong {
+  color: var(--gallery-secondary);
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.gfi-gallery-whatsapp-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  color: #258b56;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.gfi-gallery-mobile-contact {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-top: 22px;
+  padding: 20px 22px;
+  color: var(--gallery-primary);
+  background: #fff;
+  border: 1px solid var(--gallery-border);
+  border-radius: 11px;
+}
+
+.gfi-gallery-mobile-contact > svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--gallery-accent);
+}
+
+.gfi-gallery-mobile-contact h3 {
+  color: var(--gallery-secondary);
+  font-size: 15px;
+  margin: 0 0 6px;
+}
+
+.gfi-gallery-mobile-contact p {
+  color: var(--gallery-muted);
   font-size: 13px;
   line-height: 1.7;
   margin: 0;
 }
 
 /* =========================================
-   COMMITMENT
-========================================= */
-
-.gfi-gallery-commitment {
-  background: var(--gallery-bg);
-}
-
-.gfi-gallery-commitment-card {
-  display: grid;
-  grid-template-columns: 75px 1fr;
-  gap: 24px;
-  align-items: start;
-  padding: 35px;
-  background: #ffffff;
-  border: 1px solid var(--gallery-border);
-  border-radius: 14px;
-  box-shadow: 0 8px 25px rgba(61, 23, 56, 0.035);
-}
-
-.gfi-gallery-commitment-icon {
-  width: 65px;
-  height: 65px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--gallery-primary);
-  background: #f1e5ef;
-  border-radius: 15px;
-}
-
-.gfi-gallery-commitment-content p {
-  color: var(--gallery-muted);
-  font-size: 14px;
-  line-height: 1.95;
-  text-align: justify;
-  margin: 0 0 13px;
-}
-
-.gfi-gallery-commitment-content p:last-child {
-  margin-bottom: 0;
-}
-
-/* =========================================
-   BIBLICAL VERSES
-========================================= */
-
-.gfi-gallery-verses {
-  background: #ffffff;
-}
-
-.gfi-gallery-verses-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
-}
-
-.gfi-gallery-verse-card {
-  padding: 24px;
-  background: var(--gallery-light);
-  border: 1px solid var(--gallery-border);
-  border-radius: 12px;
-  transition:
-    transform 0.25s ease,
-    box-shadow 0.25s ease,
-    border-color 0.25s ease;
-}
-
-.gfi-gallery-verse-card:hover {
-  transform: translateY(-4px);
-  border-color: #d4a64a;
-  box-shadow: 0 10px 25px rgba(61, 23, 56, 0.07);
-}
-
-.gfi-gallery-verse-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 18px;
-}
-
-.gfi-gallery-verse-top svg {
-  color: var(--gallery-accent);
-}
-
-.gfi-gallery-verse-top span {
-  color: #d9c9d7;
-  font-size: 22px;
-  font-weight: 800;
-}
-
-.gfi-gallery-verse-card h3 {
-  color: var(--gallery-primary);
-  font-size: 17px;
-  font-weight: 800;
-  margin: 0 0 12px;
-}
-
-.gfi-gallery-verse-card p {
-  color: var(--gallery-muted);
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 14px;
-  font-style: italic;
-  line-height: 1.9;
-  margin: 0 0 17px;
-}
-
-.gfi-gallery-verse-version {
-  display: inline-block;
-  padding: 5px 9px;
-  color: #96712d;
-  background: #f8f0df;
-  border-radius: 5px;
-  font-size: 9px;
-  font-weight: 800;
-  letter-spacing: 1px;
-}
-
-/* =========================================
-   CLOSING SECTION
+   CLOSING
 ========================================= */
 
 .gfi-gallery-closing {
   position: relative;
-  padding: 65px 0;
+  padding: 70px 0;
   overflow: hidden;
   text-align: center;
-  color: #ffffff;
+  color: #fff;
   background: linear-gradient(120deg, #3d1738, #6e1f61);
 }
 
@@ -677,6 +619,7 @@
   height: 220px;
   border: 1px solid rgba(212, 166, 74, 0.18);
   border-radius: 50%;
+  pointer-events: none;
 }
 
 .gfi-gallery-closing::before {
@@ -700,18 +643,20 @@
 }
 
 .gfi-gallery-closing h2 {
-  color: #ffffff;
+  max-width: 760px;
+  color: #fff;
   font-size: clamp(23px, 3vw, 32px);
+  line-height: 1.4;
   font-weight: 800;
-  margin: 0 0 12px;
+  margin: 0 auto 13px;
 }
 
 .gfi-gallery-closing p {
-  max-width: 650px;
-  margin: 0 auto 24px;
-  color: rgba(255, 255, 255, 0.82);
+  max-width: 680px;
+  margin: 0 auto 25px;
+  color: rgba(255, 255, 255, 0.84);
   font-size: 14px;
-  line-height: 1.8;
+  line-height: 1.9;
 }
 
 .gfi-gallery-closing a {
@@ -741,28 +686,28 @@
    RESPONSIVE
 ========================================= */
 
-@media (max-width: 900px) {
+@media (max-width: 950px) {
   .gfi-gallery-section {
     padding: 65px 0;
   }
 
   .gfi-gallery-intro-layout {
-    grid-template-columns: 0.65fr 1.5fr;
+    grid-template-columns: 0.7fr 1.5fr;
     gap: 35px;
   }
 
   .gfi-gallery-intro-mark {
-    min-height: 280px;
+    min-height: 290px;
   }
 
-  .gfi-gallery-option-card {
-    padding: 25px;
+  .gfi-gallery-phone-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 700px) {
   .gfi-gallery-hero {
-    min-height: 340px;
+    min-height: 370px;
   }
 
   .gfi-gallery-intro-layout {
@@ -782,19 +727,16 @@
     margin-left: auto;
   }
 
+  .gfi-gallery-intro-content > p {
+    text-align: left;
+  }
+
   .gfi-gallery-option-grid {
     gap: 16px;
   }
 
   .gfi-gallery-option-card {
-    padding: 21px;
-  }
-
-  .gfi-gallery-feature-card,
-  .gfi-gallery-commitment-card {
-    grid-template-columns: 1fr;
-    gap: 17px;
-    padding: 25px;
+    padding: 23px;
   }
 }
 
@@ -808,15 +750,19 @@
   }
 
   .gfi-gallery-hero {
-    min-height: 315px;
+    min-height: 350px;
   }
 
   .gfi-gallery-hero-content {
-    padding: 55px 0;
+    padding: 50px 0;
   }
 
   .gfi-gallery-hero h1 {
     font-size: 37px;
+  }
+
+  .gfi-gallery-hero h2 {
+    font-size: 19px;
   }
 
   .gfi-gallery-hero-content > p {
@@ -828,13 +774,11 @@
   }
 
   .gfi-gallery-heading h2 {
-    font-size: 27px;
+    font-size: 26px;
   }
 
   .gfi-gallery-option-grid,
-  .gfi-gallery-mission-grid,
-  .gfi-gallery-category-grid,
-  .gfi-gallery-verses-grid {
+  .gfi-gallery-category-grid {
     grid-template-columns: 1fr;
   }
 
@@ -842,45 +786,54 @@
     min-height: auto;
   }
 
-  .gfi-gallery-mission-item {
-    min-height: auto;
+  .gfi-gallery-category-item {
+    min-height: 60px;
   }
 
-  .gfi-gallery-feature-card,
-  .gfi-gallery-commitment-card {
-    padding: 21px;
+  .gfi-gallery-contact-intro {
+    align-items: flex-start;
+    padding: 20px;
   }
 
-  .gfi-gallery-feature-card p,
-  .gfi-gallery-commitment-content p,
-  .gfi-gallery-intro-content > p {
-    font-size: 13px;
-    text-align: left;
+  .gfi-gallery-phone-grid {
+    gap: 11px;
   }
 
-  .gfi-gallery-verse-card {
-    padding: 21px;
+  .gfi-gallery-phone-card {
+    padding: 25px 8px 19px;
+  }
+
+  .gfi-gallery-phone-card strong {
+    font-size: 12px;
+  }
+
+  .gfi-gallery-whatsapp-label {
+    font-size: 10px;
   }
 
   .gfi-gallery-closing {
-    padding: 50px 0;
+    padding: 52px 0;
   }
 }
 
-@media (max-width: 360px) {
+@media (max-width: 380px) {
   .gfi-gallery-hero h1 {
-    font-size: 32px;
+    font-size: 33px;
+  }
+
+  .gfi-gallery-hero h2 {
+    font-size: 17px;
   }
 
   .gfi-gallery-heading h2 {
-    font-size: 24px;
+    font-size: 23px;
   }
 
-  .gfi-gallery-option-card {
-    padding: 19px;
+  .gfi-gallery-phone-grid {
+    grid-template-columns: 1fr;
   }
 
-  .gfi-gallery-category-item {
-    padding: 12px;
+  .gfi-gallery-phone-card {
+    padding: 22px 12px;
   }
 }

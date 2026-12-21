@@ -22,6 +22,8 @@ import {
 } from "lucide-react";
 import { Link } from "react-router-dom";
 import "../../styles/pages/multiple-ministries/social-media-ministry-page.css";
+import YouTubeMedia from "../../components/common/YouTubeMedia";
+import youtubeVideoCategories from "../../data/youtubeVideos";
 
 const whatsappNumbers = [
   "918754054789",
@@ -567,7 +569,15 @@ export default function SocialMediaMinistry() {
           Using Digital Media to Share God’s Word, Spread His Love and
           Proclaim the Salvation of Jesus Christ.
         </p>
+       <YouTubeMedia
+          categories={youtubeVideoCategories}
+          title="Watch Our Shorts"
+          type="shorts"
+          limit={3}
+          columns={3}
+        />
       </section>
+
     </main>
   );
 }

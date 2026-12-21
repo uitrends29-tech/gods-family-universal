@@ -14,6 +14,7 @@ import FamilyInvitationSection from "../components/home/FamilyInvitationSection"
 import BibleVersesListSection from "../components/home/BibleVersesListSection";
 import DonationInvitationSection from "../components/home/DonationInvitationSection";
 import HomeImageSlider from "../components/HomeImageSlider";
+import FounderTestimonials from "../components/home/FounderTestimonials";
 
 function Home() {
   return (
@@ -34,6 +35,7 @@ function Home() {
       <BibleVersesListSection />
       <HomeImageSlider />
       <DonationInvitationSection />
+      <FounderTestimonials />
       <DonationSection />
     </>
   );

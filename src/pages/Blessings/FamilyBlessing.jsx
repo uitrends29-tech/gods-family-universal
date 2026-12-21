@@ -19,6 +19,8 @@ import {
   Mail,
 } from "lucide-react";
 import "../../styles/pages/blessings/family-blessing-page.css";
+import YouTubeMedia from "../../components/common/YouTubeMedia";
+import youtubeVideoCategories from "../../data/youtubeVideos";
 
 const familyNumbers = [
   { display: "+91 8754 054789", number: "918754054789" },
@@ -498,9 +500,11 @@ export default function FamilyBlessing() {
               God and continue to pray for everyone who seeks His help.
             </p>
           </div>
-        </div>
+          
+           </div>
       </section>
 
+      
       {/* Final prayer support */}
       <section className="family-final-contact" id="family-final-contact">
         <div className="family-container">
@@ -511,6 +515,7 @@ export default function FamilyBlessing() {
           </div>
 
           <FamilyWhatsAppLinks />
+          
 
           <div className="family-support-options">
             <h3>You may contact us for:</h3>
@@ -556,6 +561,15 @@ export default function FamilyBlessing() {
           </p>
           <span className="family-closing-amen">AMEN</span>
         </div>
+        <YouTubeMedia
+          categories={youtubeVideoCategories.filter((category) =>
+            ["googleMeetRecordings"].includes(category.id),
+          )}
+          title="Our Ministry Videos"
+          type="videos"
+          limit={3}
+        />
+
       </section>
     </main>
   );

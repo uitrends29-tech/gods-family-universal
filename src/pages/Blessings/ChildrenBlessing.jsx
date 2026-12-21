@@ -17,6 +17,7 @@ import {
   Mail,
 } from "lucide-react";
 import "../../styles/pages/blessings/children-blessing-page.css";
+import BabyBlessingImages from "../Gallery/BabyBlessingImages";
 
 const prayerNumbers = [
   { display: "+91 8754 054789", number: "918754054789" },
@@ -475,11 +476,13 @@ export default function ChildrenBlessing() {
 
           <ChildrenWhatsAppLinks />
 
+
           <div className="children-ministry-signature">
             <HeartHandshake size={30} />
             <h3>GOD’S FAMILY MINISTRY</h3>
             <p>Serving God by Serving His People</p>
           </div>
+      <BabyBlessingImages />
         </div>
       </section>
 

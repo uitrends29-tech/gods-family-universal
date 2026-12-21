@@ -1,6 +1,46 @@
 ﻿
 /* TOP INFORMATION BAR */
 
+/* =========================================
+   STICKY HEADER & NAVBAR
+========================================= */
+
+.sticky-header-wrapper {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 9999;
+  background: var(--white);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Header */
+.sticky-header-wrapper header {
+  position: relative;
+  z-index: 2;
+}
+
+/* Navigation */
+.sticky-header-wrapper nav {
+  position: relative;
+  z-index: 1;
+}
+
+/* Remove individual sticky positioning */
+.sticky-header-wrapper .navbar {
+  position: relative;
+  top: auto;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .sticky-header-wrapper {
+    position: sticky;
+    top: 0;
+  }
+}
+
+
 .header-topbar {
   background: var(--primary-color);
   color: var(--white);

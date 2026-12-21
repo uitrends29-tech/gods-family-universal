@@ -1413,3 +1413,226 @@
     transition-duration: .01ms !important;
   }
 }
+
+/* CMC REAL MINISTRY PHOTOGRAPHS */
+
+.cmc-photo {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #E9DDE8;
+}
+
+.cmc-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform .5s ease;
+}
+
+.cmc-photo:hover img {
+  transform: scale(1.045);
+}
+
+/* HERO PHOTO */
+
+.cmc-hero-photo {
+  width: 100%;
+  height: 420px;
+  border: 5px solid rgba(233, 199, 125, .45);
+  border-radius: 12px;
+  box-shadow: 0 25px 65px rgba(0, 0, 0, .25);
+}
+
+.cmc-hero-photo img {
+  object-position: center;
+}
+
+/* PATIENT CARE PHOTO */
+
+.cmc-heart-visual {
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.cmc-heart-visual > .cmc-photo {
+  position: absolute;
+  inset: 0;
+  border-radius: 0;
+}
+
+.cmc-heart-visual > .cmc-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(40, 17, 38, .12),
+    rgba(40, 17, 38, .75)
+  );
+}
+
+.cmc-heart-visual-inner {
+  color: #fff;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, .3);
+}
+
+.cmc-heart-visual-inner > span,
+.cmc-heart-visual-inner h3,
+.cmc-heart-visual-inner p {
+  color: #fff;
+}
+
+.cmc-heart-icon {
+  color: #F2DDAF;
+  background: rgba(61, 23, 56, .7);
+  border-color: rgba(255, 255, 255, .4);
+}
+
+/* WIDE PHOTOGRAPHIC BANNERS */
+
+.cmc-wide-photo {
+  height: 320px;
+  margin: 35px 0;
+  border: 1px solid var(--cmc-border);
+  box-shadow: 0 15px 35px rgba(61, 23, 56, .08);
+}
+
+.cmc-wide-photo img {
+  object-position: center 40%;
+}
+
+/* INVITATION PHOTO */
+
+.cmc-invitation-photo {
+  height: 190px;
+  margin-bottom: 23px;
+  border: 2px solid rgba(233, 199, 125, .5);
+}
+
+.cmc-invitation-photo img {
+  object-position: center 35%;
+}
+
+/* RESPONSIVE PHOTOS */
+
+@media (max-width: 760px) {
+  .cmc-hero-photo {
+    height: 320px;
+    width: min(100%, 420px);
+    margin: 0 auto;
+  }
+
+  .cmc-wide-photo {
+    height: 240px;
+    margin: 25px 0;
+  }
+
+  .cmc-invitation-photo {
+    height: 180px;
+  }
+}
+
+@media (max-width: 520px) {
+  .cmc-hero-photo {
+    height: 260px;
+  }
+
+  .cmc-wide-photo {
+    height: 200px;
+  }
+}
+/* COMPACT IMAGE AND CONTENT SECTIONS */
+
+.cmc-image-content-row {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: center;
+  gap: 35px;
+  margin: 35px 0;
+  padding: 24px;
+  background: var(--cmc-light);
+  border: 1px solid var(--cmc-border);
+  border-radius: 12px;
+  box-shadow: 0 10px 28px rgba(61, 23, 56, 0.06);
+}
+
+.cmc-image-content-photo {
+  height: 230px;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 9px;
+}
+
+.cmc-image-content-photo .cmc-photo {
+  height: 100%;
+}
+
+.cmc-image-content-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.cmc-image-content-text {
+  min-width: 0;
+}
+
+.cmc-image-eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: var(--cmc-primary);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.cmc-image-content-text h3 {
+  margin: 0 0 12px;
+  color: var(--cmc-dark);
+  font-size: clamp(1.25rem, 2vw, 1.65rem);
+  line-height: 1.35;
+}
+
+.cmc-image-content-text p {
+  margin: 0;
+  color: var(--cmc-muted);
+  line-height: 1.8;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 760px) {
+  .cmc-image-content-row {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 16px;
+    margin: 25px 0;
+  }
+
+  .cmc-image-content-photo {
+    height: 220px;
+  }
+
+  .cmc-hospital-row .cmc-image-content-text {
+    order: 2;
+  }
+
+  .cmc-hospital-row .cmc-image-content-photo {
+    order: 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .cmc-image-content-photo {
+    height: 190px;
+  }
+}

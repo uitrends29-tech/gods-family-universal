@@ -23,6 +23,7 @@ import {
 } from "lucide-react";
 
 import "../../styles/pages/mission-vision.css";
+import PoorChildrenImages from "../Gallery/PoorChildrenImages";
 
 const missionPillars = [
   {
@@ -414,6 +415,8 @@ function MissionVision() {
           </div>
         </div>
       </section>
+
+      <PoorChildrenImages />
 
       {/* PARTNERSHIP */}
       <section className="mv-partner-section">

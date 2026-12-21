@@ -19,6 +19,7 @@ import {
 } from "lucide-react";
 
 import "../../styles/pages/compassion-ministries/orphans-and-widows-page.css";
+import WidowImages from "../Gallery/WidowImages";
 
 const whatsappNumbers = [
   "918754054789",
@@ -501,6 +502,7 @@ const OrphansAndWidows = () => {
             </p>
             <strong>MATTHEW 10:42 (KJV)</strong>
           </div>
+          <WidowImages />
         </div>
       </section>
 

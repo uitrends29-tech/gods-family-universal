@@ -28,6 +28,7 @@ import {
 } from "lucide-react";
 
 import "../../styles/pages/events-and-programs/christmas-programs-page.css";
+import ChristmasImages from "../Gallery/ChristmasImages";
 
 const prayerNumbers = [
   { number: "+91 8754054789", link: "918754054789" },
@@ -493,11 +494,14 @@ function ChristmasPrograms() {
               </article>
             ))}
           </div>
+        <ChristmasImages />
         </div>
+
       </section>
 
       {/* SECOND PRAYER CONTACTS */}
       <section className="cp-prayer-reminder">
+
         <div className="cp-container cp-prayer-reminder-inner">
           <div>
             <span className="cp-eyebrow">YOU ARE NOT ALONE</span>
@@ -521,6 +525,7 @@ function ChristmasPrograms() {
             ))}
           </div>
         </div>
+
       </section>
 
       {/* INVITATION */}
@@ -576,6 +581,7 @@ function ChristmasPrograms() {
                 );
               })}
             </div>
+
 
             <div className="cp-invitation-highlight">
               <Sparkles size={21} />

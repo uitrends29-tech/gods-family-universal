@@ -20,6 +20,7 @@ import {
 } from "lucide-react";
 
 import "../../styles/pages/compassion-ministries/blind-and-disabled-page.css";
+import BlindPeopleImages from "../Gallery/BlindPeopleImages";
 
 const whatsappNumbers = [
   { display: "+91 8754054789", number: "918754054789" },
@@ -505,6 +506,7 @@ export default function BlindAndDisabled() {
           </div>
         </div>
       </section>
+      <BlindPeopleImages />
 
       {/* CONTACT */}
       <section className="blind-contact section-padding">

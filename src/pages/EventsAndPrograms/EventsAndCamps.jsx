@@ -26,6 +26,7 @@ import {
 } from "lucide-react";
 
 import "../../styles/pages/events-and-programs/events-and-camps-page.css";
+import CombinedMinistryImages from "../Gallery/CombinedMinistryImages";
 
 const contacts = [
   { number: "918754054789", display: "+91 8754054789" },
@@ -756,6 +757,7 @@ function EventsAndCamps() {
             <p>Serving God by serving His people.</p>
           </div>
         </div>
+        <CombinedMinistryImages />
       </section>
 
       {/* CONTACT */}

@@ -22,6 +22,7 @@ import {
 } from "lucide-react";
 
 import "../../styles/pages/compassion-ministries/visiting-the-sick-page.css";
+import PoorChildrenImages from "../Gallery/PoorChildrenImages";
 
 const phoneNumbers = [
   "918754054789",
@@ -754,6 +755,7 @@ export default function VisitingTheSick() {
             </p>
           </div>
         </div>
+        <PoorChildrenImages />
       </section>
 
       {/* FINAL INVITATION */}

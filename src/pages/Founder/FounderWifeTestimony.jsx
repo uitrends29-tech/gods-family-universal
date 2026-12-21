@@ -1,4 +1,3 @@
-
 import {
   BookOpen,
   Heart,
@@ -11,6 +10,7 @@ import {
   ArrowRight,
 } from "lucide-react";
 import "../../styles/pages/founder-wife-testimony.css";
+import christadasiPhoto from "../../assets/images/christadasi.jpg";
 
 const phoneNumbers = [
   "+918754054789",
@@ -128,9 +128,7 @@ function TestimonyScripture({ reference, text }) {
         <BookOpen size={22} />
       </div>
       <div>
-        <span className="wife-testimony-scripture-label">
-          HOLY BIBLE
-        </span>
+        <span className="wife-testimony-scripture-label">HOLY BIBLE</span>
         <h4>{reference}</h4>
         <p>“{text}”</p>
       </div>
@@ -200,14 +198,14 @@ export default function FounderWifeTestimony() {
           <p>
             My name is Christadasi Pani. I was born and brought up in a very
             poor family in the village of Gumma, in Gajapati District, Odisha,
-            India. With a heart full of gratitude to Almighty God, I would
-            like to share my life testimony—a journey marked by poverty,
-            family struggles, rejection, suffering, prayer, and, above all,
-            the sustaining grace of God. My life has taught me that even in
-            seasons of deep darkness, the Lord can strengthen us, shape our
-            character, and lead us according to His purpose. I pray that my
-            testimony will encourage everyone who is passing through trials
-            and remind them never to lose hope in God.
+            India. With a heart full of gratitude to Almighty God, I would like
+            to share my life testimony—a journey marked by poverty, family
+            struggles, rejection, suffering, prayer, and, above all, the
+            sustaining grace of God. My life has taught me that even in seasons
+            of deep darkness, the Lord can strengthen us, shape our character,
+            and lead us according to His purpose. I pray that my testimony will
+            encourage everyone who is passing through trials and remind them
+            never to lose hope in God.
           </p>
           <div className="wife-testimony-author">
             <span className="wife-testimony-author-rule" />
@@ -269,9 +267,8 @@ export default function FounderWifeTestimony() {
           <span>MY TESTIMONY · MY PRAYER</span>
           <h2>God’s Grace Has Sustained Me</h2>
           <p>
-            The trials we face do not have to destroy our hope. We can
-            continue to seek God, pray for His help, and trust Him one day
-            at a time.
+            The trials we face do not have to destroy our hope. We can continue
+            to seek God, pray for His help, and trust Him one day at a time.
           </p>
           <strong>TO GOD ALONE BE ALL THE GLORY, PRAISE, AND HONOUR!</strong>
         </div>
@@ -279,7 +276,9 @@ export default function FounderWifeTestimony() {
 
       <section className="wife-testimony-prayer-contact">
         <div className="wife-testimony-section-heading">
-          <span className="wife-testimony-kicker">WE ARE HERE TO PRAY WITH YOU</span>
+          <span className="wife-testimony-kicker">
+            WE ARE HERE TO PRAY WITH YOU
+          </span>
           <h2>Online Prayer Support</h2>
           <p>
             If you or your family need prayer, encouragement or spiritual
@@ -300,17 +299,21 @@ export default function FounderWifeTestimony() {
       </section>
 
       <section className="wife-testimony-closing">
-        <div className="wife-testimony-closing-icon">
-          <HeartHandshake size={34} />
+        <div className="wife-testimony-closing-profile">
+          <div className="wife-testimony-closing-photo">
+            <img src={christadasiPhoto} alt="Evangelist Christadasi Pani" />
+          </div>
+
+          <div className="wife-testimony-closing-details">
+            <span>WITH KIND REGARDS</span>
+            <h2 className="text-white">Evangelist Christadasi Pani</h2>
+            <p>GOD’S FAMILY</p>
+            <div className="wife-testimony-closing-divider" />
+            <span className="wife-testimony-closing-message">
+              Serving with prayer, faith and compassion
+            </span>
+          </div>
         </div>
-        <span>WITH KIND REGARDS</span>
-        <h2>Evangelist Christadasi Pani</h2>
-        <p>GOD’S FAMILY</p>
-        <div className="wife-testimony-closing-divider" />
-        <span className="wife-testimony-closing-message">
-          Serving with prayer, faith and compassion
-        </span>
-        <Sparkles className="wife-testimony-closing-sparkle" size={22} />
       </section>
     </main>
   );

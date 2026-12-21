@@ -29,6 +29,8 @@ import {
 } from "lucide-react";
 
 import "../../styles/pages/online-prayer-tower.css";
+import YouTubeMedia from "../../components/common/YouTubeMedia";
+import youtubeVideoCategories from "../../data/youtubeVideos";
 
 const phoneNumbers = [
   "+918754054789",
@@ -548,6 +550,7 @@ export default function OnlinePrayerTower() {
         </div>
       </section>
 
+
       {/* BIBLICAL FOUNDATION */}
       <section className="online-prayer-bible section-padding">
         <div className="online-prayer-section-heading">
@@ -572,6 +575,14 @@ export default function OnlinePrayerTower() {
             </article>
           ))}
         </div>
+
+        <YouTubeMedia
+          categories={youtubeVideoCategories}
+          title="Watch Our Shorts"
+          type="shorts"
+          limit={3}
+          columns={3}
+        />
       </section>
 
       {/* SHARE PRAYER REQUEST */}

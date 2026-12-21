@@ -1,178 +1,320 @@
+
+import { Link } from "react-router-dom";
+import {
+  Images,
+  Camera,
+  Heart,
+  ArrowRight,
+  MessageCircle,
+  Phone,
+  Sparkles,
+  BookOpen,
+} from "lucide-react";
+
 import "../../styles/pages/PhotoGallery.css";
 import PhotoAlbums from "./PhotoAlbums";
 // import SEO from "../../components/common/SEO";
 
-const purposes = [
-  "Preserve meaningful memories of ministry activities.",
-  "Share information about ministry events and programs.",
-  "Encourage prayer partners and supporters.",
-  "Inspire people to participate in Gospel outreach.",
-  "Highlight Christian love, compassion, and fellowship.",
-  "Encourage believers to serve God faithfully.",
-  "Provide a visual record of ministry activities.",
-  "Share the message of God's love through suitable photographs.",
+const photoCategories = [
+  {
+    title: "Prayer Tower Ministry",
+    description:
+      "Photographs of prayer gatherings, individual and family prayer programmes, prayer support activities and special intercessory meetings.",
+  },
+  {
+    title: "Online and Fasting Prayer Meetings",
+    description:
+      "Memorable moments from online prayer meetings, fasting prayer programmes and special family prayer gatherings.",
+  },
+  {
+    title: "Evangelism and Village Outreach",
+    description:
+      "Photographs of Gospel-sharing activities, village visits, public evangelism, Gospel literature distribution and outreach programmes.",
+  },
+  {
+    title: "Follow-Up and Fellowship Ministry",
+    description:
+      "Photographs of house visits, cottage prayer meetings, believers' fellowship, Bible study and personal encouragement programmes.",
+  },
+  {
+    title: "Soul Winning and Baptism Programmes",
+    description:
+      "Photographs of baptism services, new believers' fellowship and special occasions celebrating the faith journey of believers.",
+  },
+  {
+    title: "Discipleship and Bible Study",
+    description:
+      "Photographs of Bible teaching, spiritual training, discipleship gatherings and Christian learning programmes.",
+  },
+  {
+    title: "Church Planting and Building Churches",
+    description:
+      "Photographs of prayer fellowships, church activities, church-building initiatives and local congregation gatherings.",
+  },
+  {
+    title: "Sunday School and Children's Programmes",
+    description:
+      "Photographs of children's Bible classes, Sunday School activities, special celebrations, competitions and other educational programmes.",
+  },
+  {
+    title: "Love and Compassion Ministry",
+    description:
+      "Photographs of charitable outreach, distribution of essential items, visits to needy families and activities supporting vulnerable individuals.",
+  },
+  {
+    title: "Meetings, Celebrations and Special Programmes",
+    description:
+      "Photographs of worship meetings, conferences, Christmas celebrations, New Year programmes, anniversaries and other special occasions.",
+  },
+  {
+  title: "Christmas Program",
+  description:
+    "Photographs of Christmas celebrations, worship services, special gatherings, cultural programmes and joyful moments shared with the GOD’S FAMILY community.",
+},
 ];
 
-const verses = [
-  {
-    reference: "Psalm 96:3",
-    text: "Declare his glory among the heathen, his wonders among all people.",
-  },
-  {
-    reference: "Psalm 9:1",
-    text: "I will praise thee, O LORD, with my whole heart; I will shew forth all thy marvellous works.",
-  },
-  {
-    reference: "Psalm 66:5",
-    text: "Come and see the works of God: he is terrible in his doing toward the children of men.",
-  },
-  {
-    reference: "Psalm 40:5",
-    text: "Many, O LORD my God, are thy wonderful works which thou hast done, and thy thoughts which are to us-ward: they cannot be reckoned up in order unto thee: if I would declare and speak of them, they are more than can be numbered.",
-  },
-  {
-    reference: "Psalm 71:18",
-    text: "Now also when I am old and greyheaded, O God, forsake me not; until I have shewed thy strength unto this generation, and thy power to every one that is to come.",
-  },
-  {
-    reference: "Psalm 105:2",
-    text: "Sing unto him, sing psalms unto him: talk ye of all his wondrous works.",
-  },
-  {
-    reference: "Matthew 28:19–20",
-    text: "Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost: Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen.",
-  },
-  {
-    reference: "1 Peter 4:10",
-    text: "As every man hath received the gift, even so minister the same one to another, as good stewards of the manifold grace of God.",
-  },
+const prayerNumbers = [
+  "+918754054789",
+  "+919677486631",
+  "+918124013328",
+  "+918754685724",
 ];
+
+function SectionHeading({ eyebrow, title, description }) {
+  return (
+    <div className="photo-section-heading">
+      <span>{eyebrow}</span>
+      <h2>{title}</h2>
+      {description && <p>{description}</p>}
+      <div className="photo-heading-line" />
+    </div>
+  );
+}
 
 function PhotoGallery() {
   return (
     <>
       {/* <SEO
         title="Photo Gallery | GOD'S FAMILY INDIA"
-        description="View photographs of GOD'S FAMILY INDIA ministry activities, prayer meetings, Gospel outreach, Christian programs and special events."
+        description="Explore photographs of prayer meetings, Gospel outreach, ministry activities, fellowship and special programmes of GOD'S FAMILY INDIA."
         path="/gallery/photo-gallery"
       /> */}
 
       <main className="photo-gallery-page">
+        {/* HERO */}
         <section className="photo-gallery-hero">
           <div className="photo-gallery-hero-pattern" />
 
-          <div className="container photo-gallery-hero-content">
+          <div className="photo-gallery-container photo-gallery-hero-content">
             <div className="photo-gallery-hero-icon">
-              <span>✦</span>
+              <Images size={27} />
             </div>
 
             <span className="photo-gallery-hero-eyebrow">
               GOD'S FAMILY INDIA
             </span>
 
-            <h1>Photo Gallery</h1>
+            <h1>PHOTO GALLERY</h1>
+
+            <h2>
+              Beautiful Memories of God's Grace and Ministry Activities
+            </h2>
 
             <div className="photo-gallery-hero-line" />
 
             <p>
-              Photographs of Ministry Activities, Prayer Meetings, Gospel
-              Outreach, Christian Programs, and Special Events
+              “This is the day which the LORD hath made; we will rejoice and
+              be glad in it.” – Psalm 118:24 (KJV)
             </p>
 
             <div className="photo-gallery-breadcrumb">
-              <a href="/">Home</a>
+              <Link to="/">Home</Link>
               <span>/</span>
-              <a href="/gallery">Gallery</a>
+              <Link to="/gallery">Gallery</Link>
               <span>/</span>
               <span>Photo Gallery</span>
             </div>
           </div>
         </section>
 
-        <section className="photo-gallery-intro section-padding">
-          <div className="container">
-            <div className="photo-gallery-intro-content">
-              <div className="photo-section-heading">
-                <span>OUR PHOTOGRAPHS</span>
-                <h2>Welcome to the Photo Gallery</h2>
+        {/* INTRODUCTION */}
+        <section className="photo-gallery-intro photo-gallery-section">
+          <div className="photo-gallery-container">
+            <div className="photo-gallery-intro-layout">
+              <div className="photo-gallery-intro-mark">
+                <Camera size={44} />
+                <span>Moments of Faith</span>
+                <div />
+                <Heart size={25} />
+                <small>Love, Fellowship and Service</small>
               </div>
 
-              <p>
-                Welcome to the Photo Gallery of GOD'S FAMILY INDIA – ONLINE
-                PRAYER TOWER INDIA.
-              </p>
+              <div className="photo-gallery-intro-content">
+                <SectionHeading
+                  eyebrow="CAPTURING MOMENTS OF FAITH, LOVE AND SERVICE"
+                  title="Welcome to the Photo Gallery"
+                />
 
-              <p>
-                This section is dedicated to sharing photographs that capture
-                meaningful moments from our ministry activities, spiritual
-                gatherings, outreach programs, and Christian fellowship events.
-              </p>
+                <p>
+                  Welcome to the Photo Gallery of GOD’S FAMILY!
+                </p>
 
-              <p>
-                Photographs can preserve precious memories and help communicate
-                the love, compassion, dedication, and commitment involved in
-                serving Almighty God and His people.
-              </p>
+                <p>
+                  Photographs preserve special moments and remind us of the
+                  wonderful opportunities God gives us to worship, pray, serve,
+                  share His Word and demonstrate His love to others.
+                </p>
 
-              <p>
-                Through this Photo Gallery, we desire to share suitable
-                photographs that encourage believers, inform visitors, and
-                inspire others to participate in Christian service.
-              </p>
+                <p>
+                  Our Photo Gallery presents memorable occasions from our
+                  ministry activities, including prayer meetings, worship
+                  services, village evangelism, Gospel distribution, family
+                  gatherings, charitable activities, children's programmes,
+                  baptisms, fellowship meetings and special celebrations.
+                </p>
+
+                <p>
+                  Each photograph represents a moment of service, fellowship,
+                  dedication and gratitude to God.
+                </p>
+              </div>
             </div>
           </div>
         </section>
 
-        {/* Existing photo albums component */}
-        <section className="photo-albums section-padding">
-          <div className="container">
+        {/* EXISTING PHOTO ALBUMS */}
+        <section className="photo-albums photo-gallery-section">
+          <div className="photo-gallery-container">
+            <SectionHeading
+              eyebrow="EXPLORE OUR PHOTOGRAPHS"
+              title="Memories from Our Ministry"
+              description="Explore photographs capturing different moments and activities from the journey of GOD’S FAMILY MINISTRY."
+            />
+
             <PhotoAlbums />
           </div>
         </section>
 
-        <section className="photo-purpose section-padding">
-          <div className="container">
-            <div className="photo-section-heading">
-              <span>WHY THIS GALLERY</span>
-              <h2>Purpose of the Photo Gallery</h2>
-            </div>
+        {/* PHOTO GALLERY CATEGORIES */}
+        <section className="photo-categories photo-gallery-section">
+          <div className="photo-gallery-container">
+            <SectionHeading
+              eyebrow="OUR MINISTRY COLLECTIONS"
+              title="Photo Gallery Categories"
+              description="Explore photographs from the following ministry activities and programmes."
+            />
 
-            <p className="photo-section-description">
-              Through this Photo Gallery, we desire to:
-            </p>
+            <div className="photo-category-grid">
+              {photoCategories.map((category, index) => (
+                <article
+                  className="photo-category-card"
+                  key={category.title}
+                >
+                  <div className="photo-category-top">
+                    <div className="photo-category-icon">
+                      <Images size={23} />
+                    </div>
 
-            <div className="photo-purpose-grid">
-              {purposes.map((purpose, index) => (
-                <div className="photo-purpose-item" key={purpose}>
-                  <span>{String(index + 1).padStart(2, "0")}</span>
-                  <p>{purpose}</p>
-                </div>
+                    <span className="photo-category-number">
+                      {String(index + 1).padStart(2, "0")}
+                    </span>
+                  </div>
+
+                  <h3>{category.title}</h3>
+
+                  <p>{category.description}</p>
+
+                  <div className="photo-category-bottom">
+                    <span>GOD'S FAMILY INDIA</span>
+                    <Heart size={16} />
+                  </div>
+                </article>
               ))}
             </div>
           </div>
         </section>
 
-        <section className="photo-verses section-padding">
-          <div className="container">
-            <div className="photo-section-heading">
-              <span>GOD'S WORD</span>
-              <h2>Biblical Foundation – KJV</h2>
+        {/* ONLINE PRAYER TOWER CONTACT */}
+        <section className="photo-prayer-contact photo-gallery-section">
+          <div className="photo-gallery-container">
+            <SectionHeading
+              eyebrow="ONLINE PRAYER TOWER INDIA"
+              title="Connect With Our Prayer Ministry"
+              description="For prayer support and prayer requests, contact GOD’S FAMILY through the following WhatsApp and mobile numbers."
+            />
+
+            <div className="photo-prayer-contact-intro">
+              <div className="photo-prayer-contact-icon">
+                <MessageCircle size={29} />
+              </div>
+
+              <div>
+                <h3>We Are Here to Pray With You</h3>
+                <p>
+                  You are welcome to share your prayer requests and connect
+                  with our ministry. Click any number below to contact us
+                  through WhatsApp.
+                </p>
+              </div>
             </div>
 
-            <div className="photo-verse-grid">
-              {verses.map((verse) => (
-                <article
-                  className="photo-verse-card"
-                  key={verse.reference}
+            <div className="photo-prayer-number-grid">
+              {prayerNumbers.map((number, index) => (
+                <a
+                  key={number}
+                  href={`https://wa.me/${number.replace("+", "")}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="photo-prayer-number-card"
+                  aria-label={`WhatsApp Online Prayer Tower at ${number}`}
                 >
-                  <span className="photo-verse-label">
-                    BIBLICAL FOUNDATION
+                  <span className="photo-prayer-number-index">
+                    0{index + 1}
                   </span>
-                  <h3>{verse.reference}</h3>
-                  <p>“{verse.text}”</p>
-                </article>
+
+                  <MessageCircle size={24} />
+
+                  <strong>{number}</strong>
+
+                  <span className="photo-prayer-whatsapp">
+                    <Phone size={14} />
+                    WhatsApp Number
+                  </span>
+                </a>
               ))}
             </div>
+
+            <div className="photo-prayer-phone-note">
+              <Phone size={22} />
+              <div>
+                <h3>Online Prayer Tower Phone Numbers</h3>
+                <p>
+                  The four numbers listed above are also available as mobile
+                  contact numbers for reaching our Online Prayer Tower.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* CLOSING */}
+        <section className="photo-gallery-closing">
+          <div className="photo-gallery-container">
+            <Sparkles size={28} />
+
+            <h2>
+              Beautiful Memories of God's Grace and Ministry Activities
+            </h2>
+
+            <p>
+              May every photograph remind us of God's goodness, encourage us
+              to serve Him faithfully and inspire us to share His love with
+              others.
+            </p>
+
+            <Link to="/gallery">
+              Back to Main Gallery <ArrowRight size={17} />
+            </Link>
           </div>
         </section>
       </main>

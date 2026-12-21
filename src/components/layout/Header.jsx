@@ -14,7 +14,7 @@ const prayerNumbers = [
 
 function Header() {
   return (
-    <header className="site-header">
+    <header className="site-header sticky-header-wrapper">
       {/* Top Information Bar */}
       <div className="header-topbar">
         <div className="container header-topbar-inner">

@@ -703,3 +703,51 @@
     padding: 55px 20px;
   }
 }
+.wife-testimony-closing-profile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 35px;
+  max-width: 750px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.wife-testimony-closing-photo {
+  width: 270px;
+  height: 290px;
+  flex-shrink: 0;
+  border: 4px solid var(--wt-gold);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(61, 23, 56, 0.15);
+}
+
+.wife-testimony-closing-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.wife-testimony-closing-details h2 {
+  /* color: var(--wt-primary); */
+  margin: 10px 0;
+}
+
+.wife-testimony-closing-details p {
+  font-weight: 700;
+  color: var(--wt-gold);
+}
+
+.wife-testimony-closing-details .wife-testimony-closing-divider {
+  margin: 15px 0;
+}
+
+@media (max-width: 600px) {
+  .wife-testimony-closing-profile {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+}
