@@ -212,6 +212,12 @@ try {
         if ($residency === 'international' && $cleanData['email'] === '') {
             throw new Exception('Email is required for international members.');
         }
+        if (
+    empty($input['declarationAccepted']) ||
+    empty($input['privacyAccepted'])
+) {
+    throw new Exception('Please accept both declarations.');
+}
     }
 
     // ==========================================
@@ -220,7 +226,7 @@ try {
 
     if ($formType === 'donation') {
 
-        $countryType = $input['countryType'] ?? '';
+        $countryType = $input['residency'] ?? '';
 
         if (!in_array($countryType, ['india', 'international'], true)) {
             throw new Exception('Invalid donation country selection.');
