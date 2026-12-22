@@ -1,4 +1,3 @@
-
 import {
   BookOpen,
   Heart,
@@ -26,6 +25,7 @@ import {
 
 import founderImage from "../../assets/images/founder/pastor-pr-pani.png";
 import "../../styles/pages/founder.css";
+import SEO from "../../components/common/SEO";
 
 const phoneNumbers = [
   "+918754054789",
@@ -43,7 +43,8 @@ const coreSections = [
       "GOD’S FAMILY – The Universal Family is a spiritual vision founded upon the Biblical truth that Almighty God is the Creator, Sustainer and Sovereign Lord of the entire Universe and that all human beings are created by Him.",
       "The world is God's creation, and humanity belongs to Him. Every individual, irrespective of nationality, caste, creed, colour, language, culture or social background, has been created in the image of God and possesses God-given dignity and worth.",
     ],
-    intro: "Our vision of GOD’S FAMILY is based on the following Biblical principles:",
+    intro:
+      "Our vision of GOD’S FAMILY is based on the following Biblical principles:",
     bullets: [
       "The entire world belongs to Almighty God because He is the Creator of Heaven and Earth and everything in them.",
       "Every human being is created by God and is precious in His sight.",
@@ -208,24 +209,66 @@ const coreSections = [
       "The entire ministry of GOD’S FAMILY is founded upon the following Biblical and spiritual values:",
     ],
     valueList: [
-      ["FAITH IN ALMIGHTY GOD", "Trusting God and depending upon His grace and guidance."],
-      ["LOVE", "Demonstrating the unconditional love of God through our thoughts, words and actions."],
+      [
+        "FAITH IN ALMIGHTY GOD",
+        "Trusting God and depending upon His grace and guidance.",
+      ],
+      [
+        "LOVE",
+        "Demonstrating the unconditional love of God through our thoughts, words and actions.",
+      ],
       ["HOLINESS", "Living a life separated from sin and dedicated to God."],
-      ["RIGHTEOUSNESS", "Following God's Word and practising what is right in His sight."],
+      [
+        "RIGHTEOUSNESS",
+        "Following God's Word and practising what is right in His sight.",
+      ],
       ["TRUTH", "Speaking and living according to Biblical truth."],
-      ["PRAYER", "Maintaining a life of sincere, persistent and faithful prayer."],
-      ["COMPASSION", "Feeling the pain of others and reaching out to those who are suffering."],
-      ["MERCY", "Showing kindness, forgiveness and understanding towards others."],
+      [
+        "PRAYER",
+        "Maintaining a life of sincere, persistent and faithful prayer.",
+      ],
+      [
+        "COMPASSION",
+        "Feeling the pain of others and reaching out to those who are suffering.",
+      ],
+      [
+        "MERCY",
+        "Showing kindness, forgiveness and understanding towards others.",
+      ],
       ["HUMILITY", "Serving others with a humble and sincere heart."],
       ["UNITY", "Living together in love, peace and mutual respect."],
-      ["SERVICE", "Using our time, gifts, talents and resources to help others."],
-      ["FAITHFULNESS", "Remaining faithful to God and the responsibilities entrusted to us."],
-      ["INTEGRITY", "Maintaining honesty, transparency and accountability in all our activities."],
-      ["FORGIVENESS", "Forgiving others as God has forgiven us through Christ."],
-      ["EVANGELISM", "Sharing the Gospel and the message of salvation through Jesus Christ."],
-      ["DISCIPLESHIP", "Encouraging believers to grow spiritually and follow the teachings of Jesus Christ."],
-      ["HOPE", "Encouraging those who are discouraged and reminding them of God's unfailing love."],
-      ["LOVE FOR HUMANITY", "Respecting every human being as someone created in the image of God."],
+      [
+        "SERVICE",
+        "Using our time, gifts, talents and resources to help others.",
+      ],
+      [
+        "FAITHFULNESS",
+        "Remaining faithful to God and the responsibilities entrusted to us.",
+      ],
+      [
+        "INTEGRITY",
+        "Maintaining honesty, transparency and accountability in all our activities.",
+      ],
+      [
+        "FORGIVENESS",
+        "Forgiving others as God has forgiven us through Christ.",
+      ],
+      [
+        "EVANGELISM",
+        "Sharing the Gospel and the message of salvation through Jesus Christ.",
+      ],
+      [
+        "DISCIPLESHIP",
+        "Encouraging believers to grow spiritually and follow the teachings of Jesus Christ.",
+      ],
+      [
+        "HOPE",
+        "Encouraging those who are discouraged and reminding them of God's unfailing love.",
+      ],
+      [
+        "LOVE FOR HUMANITY",
+        "Respecting every human being as someone created in the image of God.",
+      ],
     ],
   },
 ];
@@ -366,439 +409,441 @@ function PrayerContactPanel({ title, type = "phone" }) {
 
 function Founder() {
   return (
-    <main className="founder-page">
+    <>
+      <SEO
+        title="Founder - Pastor P. R. Pani"
+        description="Learn about Pastor P. R. Pani, Founder and President of GOD'S FAMILY INDIA, his testimony, calling and dedication to Christian ministry."
+        path="/founder"
+      />
+      <main className="founder-page">
+        {/* PAGE HERO */}
+        <section className="founder-hero">
+          <div className="founder-hero-overlay" />
+          <div className="founder-hero-content">
+            <span className="founder-eyebrow">
+              GOD’S FAMILY – THE UNIVERSAL FAMILY
+            </span>
 
-      {/* PAGE HERO */}
-      <section className="founder-hero">
-        <div className="founder-hero-overlay" />
-        <div className="founder-hero-content">
-          <span className="founder-eyebrow">
-            GOD’S FAMILY – THE UNIVERSAL FAMILY
-          </span>
+            <h1>Core Values of God’s Family</h1>
 
-          <h1>Core Values of God’s Family</h1>
+            <div className="founder-hero-line" />
 
-          <div className="founder-hero-line" />
-
-          <p>
-            A worldwide expression of God's love, care and compassion
-            to each and every individual person and family of the world.
-          </p>
-
-          <span className="founder-hero-subtitle">
-            FROM THE DESK OF THE FOUNDER
-          </span>
-        </div>
-      </section>
-
-      {/* FOUNDER INTRODUCTION */}
-      <section className="founder-introduction section-padding">
-        <div className="founder-intro-image">
-          <img src={founderImage} alt="Pastor Pranaya Ranjan Pani" />
-          <div className="founder-image-caption">
-            <span>FOUNDER CUM PRESIDENT</span>
-            <h3>Pastor Pranaya Ranjan Pani</h3>
-            <p>GOD’S FAMILY – THE UNIVERSAL FAMILY</p>
-          </div>
-        </div>
-
-        <div className="founder-intro-content">
-          <span className="founder-section-label">
-            A MESSAGE FROM OUR FOUNDER
-          </span>
-
-          <h2>
-            From the Desk
-            <span> of the Founder</span>
-          </h2>
-
-          <div className="founder-gold-line" />
-
-          <h3>
-            Respected and Beloved Children of God, Brothers and Sisters
-            in Christ, and People of the World,
-          </h3>
-
-          <p>
-            Greetings to you all in the Wonderful and Glorious Name of
-            Almighty God, the Creator of Heaven and Earth and everything
-            that exists in the entire Universe.
-          </p>
-
-          <p>
-            With great love, humility and a deep burden in my heart,
-            I wish to share with you the divine vision, Biblical
-            foundation, spiritual principles and core values of
-            GOD’S FAMILY – The Universal Family.
-          </p>
-
-          <p>
-            This is not merely a message about an organization or a
-            ministry. It is a message about God's love, His divine
-            purpose for humanity, the importance of living together
-            in peace and unity, and our responsibility to love, care
-            for and serve one another.
-          </p>
-
-          <p>
-            My earnest desire is that every individual and every family
-            throughout the world may understand the greatness of
-            Almighty God, experience His love and grace through our
-            Lord Jesus Christ, and live a life of Holiness,
-            Righteousness, Love, Peace, Care and Compassion.
-          </p>
-
-          <div className="founder-intro-signature">
-            <Quote size={28} />
-            <span>Serving God by Serving His People.</span>
-          </div>
-        </div>
-      </section>
-
-      {/* CORE VALUES INTRO */}
-      <section className="founder-core-heading">
-        <div className="founder-core-heading-inner">
-          <span>OUR SPIRITUAL FOUNDATION</span>
-          <h2>THE CORE VALUES OF GOD’S FAMILY</h2>
-          <div className="founder-gold-line" />
-          <p>
-            Discover the Biblical vision, principles and spiritual
-            responsibilities that form the foundation of our ministry.
-          </p>
-        </div>
-      </section>
-
-      {/* FIRST THREE CORE SECTIONS */}
-      <section className="founder-core-sections">
-        {coreSections.slice(0, 3).map((section) => {
-          const Icon = section.icon;
-
-          return (
-            <article
-              className="founder-core-section"
-              key={section.number}
-            >
-              <div className="founder-core-number">
-                <span>{section.number}</span>
-                <div />
-              </div>
-
-              <div className="founder-core-main">
-                <div className="founder-core-title">
-                  <div className="founder-core-icon">
-                    <Icon size={27} />
-                  </div>
-                  <h2>{section.title}</h2>
-                </div>
-
-                {section.paragraphs?.map((paragraph, index) => (
-                  <p key={index}>{paragraph}</p>
-                ))}
-
-                {section.intro && (
-                  <h4 className="founder-list-intro">
-                    {section.intro}
-                  </h4>
-                )}
-
-                {section.bullets && (
-                  <ul className="founder-bullet-list">
-                    {section.bullets.map((bullet, index) => (
-                      <li key={index}>
-                        <span><ArrowRight size={15} /></span>
-                        {bullet}
-                      </li>
-                    ))}
-                  </ul>
-                )}
-
-                {section.ending && (
-                  <p className="founder-section-ending">
-                    {section.ending}
-                  </p>
-                )}
-
-                {section.final && <p>{section.final}</p>}
-
-                {section.highlight && (
-                  <div className="founder-highlight">
-                    <Star size={21} />
-                    <p>{section.highlight}</p>
-                  </div>
-                )}
-              </div>
-            </article>
-          );
-        })}
-      </section>
-
-      {/* LOVE AND COMPASSION CONTACT */}
-      <section className="founder-contact-section">
-        <div className="founder-contact-heading">
-          <span>WE ARE HERE TO HELP</span>
-          <h2>Love, Care & Compassion</h2>
-          <p>
-            Reach out to us for prayer support, humanitarian assistance
-            and charitable activities.
-          </p>
-        </div>
-
-        <div className="founder-contact-grid">
-          <PrayerContactPanel title="LOVE AND COMPASSION CONTACT NUMBER" type="whatsapp" />
-          <PrayerContactPanel title="MOBILE NUMBER FOR CHARITY" type="phone" />
-        </div>
-      </section>
-
-      {/* SECTIONS 4–6 */}
-      <section className="founder-core-sections founder-core-sections-alt">
-        {coreSections.slice(3, 6).map((section) => {
-          const Icon = section.icon;
-
-          return (
-            <article
-              className="founder-core-section"
-              key={section.number}
-            >
-              <div className="founder-core-number">
-                <span>{section.number}</span>
-                <div />
-              </div>
-
-              <div className="founder-core-main">
-                <div className="founder-core-title">
-                  <div className="founder-core-icon">
-                    <Icon size={27} />
-                  </div>
-                  <h2>{section.title}</h2>
-                </div>
-
-                {section.paragraphs?.map((paragraph, index) => (
-                  <p key={index}>{paragraph}</p>
-                ))}
-
-                {section.subSections && (
-                  <div className="founder-expectation-list">
-                    {section.subSections.map((item, index) => (
-                      <div className="founder-expectation-item" key={index}>
-                        <span className="founder-expectation-number">
-                          {String(index + 1).padStart(2, "0")}
-                        </span>
-
-                        <div>
-                          <h4>{item.title}</h4>
-                          <p>{item.text}</p>
-
-                          {item.bullets && (
-                            <ul className="founder-value-bullets">
-                              {item.bullets.map((bullet, bulletIndex) => (
-                                <li key={bulletIndex}>{bullet}</li>
-                              ))}
-                            </ul>
-                          )}
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                )}
-
-                {section.bullets && (
-                  <ul className="founder-bullet-list">
-                    {section.bullets.map((bullet, index) => (
-                      <li key={index}>
-                        <span><ArrowRight size={15} /></span>
-                        {bullet}
-                      </li>
-                    ))}
-                  </ul>
-                )}
-
-                {section.valueList && (
-                  <div className="founder-values-grid">
-                    {section.valueList.map(([title, description], index) => (
-                      <div className="founder-value-item" key={title}>
-                        <span>{String(index + 1).padStart(2, "0")}</span>
-                        <div>
-                          <h4>{title}</h4>
-                          <p>{description}</p>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                )}
-
-                {section.ending && (
-                  <p className="founder-section-ending">
-                    {section.ending}
-                  </p>
-                )}
-
-                {section.highlight && (
-                  <div className="founder-highlight">
-                    <Star size={21} />
-                    <p>{section.highlight}</p>
-                  </div>
-                )}
-              </div>
-            </article>
-          );
-        })}
-      </section>
-
-      {/* SECOND CONTACT SECTION */}
-      <section className="founder-contact-section founder-contact-section-light">
-        <div className="founder-contact-heading">
-          <span>PRAYER AND CHARITABLE SUPPORT</span>
-          <h2>Connect With Our Ministry</h2>
-        </div>
-
-        <div className="founder-contact-grid">
-          <PrayerContactPanel title="LOVE AND COMPASSION MOBILE NUMBER" type="whatsapp" />
-          <PrayerContactPanel title="PHONE NUMBER FOR CHARITY" type="phone" />
-        </div>
-      </section>
-
-      {/* MESSAGE TO THE WORLD */}
-      <section className="founder-world-message">
-        <div className="founder-world-message-inner">
-          <span>OUR MESSAGE TO THE WHOLE WORLD</span>
-          <h2>One World. One Humanity. One Family.</h2>
-
-          <h3>
-            Respected and Beloved People of the World,
-          </h3>
-
-          {messageParagraphs.map((paragraph, index) => (
-            <p key={index}>{paragraph}</p>
-          ))}
-
-          <div className="founder-world-quote">
-            <Heart size={28} />
             <p>
-              Let every home become a place of love, prayer, peace,
-              forgiveness and righteousness.
+              A worldwide expression of God's love, care and compassion to each
+              and every individual person and family of the world.
+            </p>
+
+            <span className="founder-hero-subtitle">
+              FROM THE DESK OF THE FOUNDER
+            </span>
+          </div>
+        </section>
+
+        {/* FOUNDER INTRODUCTION */}
+        <section className="founder-introduction section-padding">
+          <div className="founder-intro-image">
+            <img src={founderImage} alt="Pastor Pranaya Ranjan Pani" />
+            <div className="founder-image-caption">
+              <span>FOUNDER CUM PRESIDENT</span>
+              <h3>Pastor Pranaya Ranjan Pani</h3>
+              <p>GOD’S FAMILY – THE UNIVERSAL FAMILY</p>
+            </div>
+          </div>
+
+          <div className="founder-intro-content">
+            <span className="founder-section-label">
+              A MESSAGE FROM OUR FOUNDER
+            </span>
+
+            <h2>
+              From the Desk
+              <span> of the Founder</span>
+            </h2>
+
+            <div className="founder-gold-line" />
+
+            <h3>
+              Respected and Beloved Children of God, Brothers and Sisters in
+              Christ, and People of the World,
+            </h3>
+
+            <p>
+              Greetings to you all in the Wonderful and Glorious Name of
+              Almighty God, the Creator of Heaven and Earth and everything that
+              exists in the entire Universe.
+            </p>
+
+            <p>
+              With great love, humility and a deep burden in my heart, I wish to
+              share with you the divine vision, Biblical foundation, spiritual
+              principles and core values of GOD’S FAMILY – The Universal Family.
+            </p>
+
+            <p>
+              This is not merely a message about an organization or a ministry.
+              It is a message about God's love, His divine purpose for humanity,
+              the importance of living together in peace and unity, and our
+              responsibility to love, care for and serve one another.
+            </p>
+
+            <p>
+              My earnest desire is that every individual and every family
+              throughout the world may understand the greatness of Almighty God,
+              experience His love and grace through our Lord Jesus Christ, and
+              live a life of Holiness, Righteousness, Love, Peace, Care and
+              Compassion.
+            </p>
+
+            <div className="founder-intro-signature">
+              <Quote size={28} />
+              <span>Serving God by Serving His People.</span>
+            </div>
+          </div>
+        </section>
+
+        {/* CORE VALUES INTRO */}
+        <section className="founder-core-heading">
+          <div className="founder-core-heading-inner">
+            <span>OUR SPIRITUAL FOUNDATION</span>
+            <h2>THE CORE VALUES OF GOD’S FAMILY</h2>
+            <div className="founder-gold-line" />
+            <p>
+              Discover the Biblical vision, principles and spiritual
+              responsibilities that form the foundation of our ministry.
             </p>
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* INVITATION */}
-      <section className="founder-invitation section-padding">
-        <div className="founder-invitation-heading">
-          <span>BE A PART OF THE VISION</span>
-          <h2>A Special Invitation to Join God’s Family Ministry</h2>
-          <div className="founder-gold-line" />
-        </div>
+        {/* FIRST THREE CORE SECTIONS */}
+        <section className="founder-core-sections">
+          {coreSections.slice(0, 3).map((section) => {
+            const Icon = section.icon;
 
-        <div className="founder-invitation-content">
-          <h3>
-            Dear Brothers and Sisters, and Beloved Friends throughout
-            the World,
-          </h3>
+            return (
+              <article className="founder-core-section" key={section.number}>
+                <div className="founder-core-number">
+                  <span>{section.number}</span>
+                  <div />
+                </div>
 
-          {invitationParagraphs.map((paragraph, index) => (
-            <p key={index}>{paragraph}</p>
-          ))}
+                <div className="founder-core-main">
+                  <div className="founder-core-title">
+                    <div className="founder-core-icon">
+                      <Icon size={27} />
+                    </div>
+                    <h2>{section.title}</h2>
+                  </div>
 
-          <div className="founder-invitation-highlight">
-            <Handshake size={32} />
+                  {section.paragraphs?.map((paragraph, index) => (
+                    <p key={index}>{paragraph}</p>
+                  ))}
+
+                  {section.intro && (
+                    <h4 className="founder-list-intro">{section.intro}</h4>
+                  )}
+
+                  {section.bullets && (
+                    <ul className="founder-bullet-list">
+                      {section.bullets.map((bullet, index) => (
+                        <li key={index}>
+                          <span>
+                            <ArrowRight size={15} />
+                          </span>
+                          {bullet}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+
+                  {section.ending && (
+                    <p className="founder-section-ending">{section.ending}</p>
+                  )}
+
+                  {section.final && <p>{section.final}</p>}
+
+                  {section.highlight && (
+                    <div className="founder-highlight">
+                      <Star size={21} />
+                      <p>{section.highlight}</p>
+                    </div>
+                  )}
+                </div>
+              </article>
+            );
+          })}
+        </section>
+
+        {/* LOVE AND COMPASSION CONTACT */}
+        <section className="founder-contact-section">
+          <div className="founder-contact-heading">
+            <span>WE ARE HERE TO HELP</span>
+            <h2>Love, Care & Compassion</h2>
+            <p>
+              Reach out to us for prayer support, humanitarian assistance and
+              charitable activities.
+            </p>
+          </div>
+
+          <div className="founder-contact-grid">
+            <PrayerContactPanel
+              title="LOVE AND COMPASSION CONTACT NUMBER"
+              type="whatsapp"
+            />
+            <PrayerContactPanel
+              title="MOBILE NUMBER FOR CHARITY"
+              type="phone"
+            />
+          </div>
+        </section>
+
+        {/* SECTIONS 4–6 */}
+        <section className="founder-core-sections founder-core-sections-alt">
+          {coreSections.slice(3, 6).map((section) => {
+            const Icon = section.icon;
+
+            return (
+              <article className="founder-core-section" key={section.number}>
+                <div className="founder-core-number">
+                  <span>{section.number}</span>
+                  <div />
+                </div>
+
+                <div className="founder-core-main">
+                  <div className="founder-core-title">
+                    <div className="founder-core-icon">
+                      <Icon size={27} />
+                    </div>
+                    <h2>{section.title}</h2>
+                  </div>
+
+                  {section.paragraphs?.map((paragraph, index) => (
+                    <p key={index}>{paragraph}</p>
+                  ))}
+
+                  {section.subSections && (
+                    <div className="founder-expectation-list">
+                      {section.subSections.map((item, index) => (
+                        <div className="founder-expectation-item" key={index}>
+                          <span className="founder-expectation-number">
+                            {String(index + 1).padStart(2, "0")}
+                          </span>
+
+                          <div>
+                            <h4>{item.title}</h4>
+                            <p>{item.text}</p>
+
+                            {item.bullets && (
+                              <ul className="founder-value-bullets">
+                                {item.bullets.map((bullet, bulletIndex) => (
+                                  <li key={bulletIndex}>{bullet}</li>
+                                ))}
+                              </ul>
+                            )}
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  )}
+
+                  {section.bullets && (
+                    <ul className="founder-bullet-list">
+                      {section.bullets.map((bullet, index) => (
+                        <li key={index}>
+                          <span>
+                            <ArrowRight size={15} />
+                          </span>
+                          {bullet}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+
+                  {section.valueList && (
+                    <div className="founder-values-grid">
+                      {section.valueList.map(([title, description], index) => (
+                        <div className="founder-value-item" key={title}>
+                          <span>{String(index + 1).padStart(2, "0")}</span>
+                          <div>
+                            <h4>{title}</h4>
+                            <p>{description}</p>
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  )}
+
+                  {section.ending && (
+                    <p className="founder-section-ending">{section.ending}</p>
+                  )}
+
+                  {section.highlight && (
+                    <div className="founder-highlight">
+                      <Star size={21} />
+                      <p>{section.highlight}</p>
+                    </div>
+                  )}
+                </div>
+              </article>
+            );
+          })}
+        </section>
+
+        {/* SECOND CONTACT SECTION */}
+        <section className="founder-contact-section founder-contact-section-light">
+          <div className="founder-contact-heading">
+            <span>PRAYER AND CHARITABLE SUPPORT</span>
+            <h2>Connect With Our Ministry</h2>
+          </div>
+
+          <div className="founder-contact-grid">
+            <PrayerContactPanel
+              title="LOVE AND COMPASSION MOBILE NUMBER"
+              type="whatsapp"
+            />
+            <PrayerContactPanel title="PHONE NUMBER FOR CHARITY" type="phone" />
+          </div>
+        </section>
+
+        {/* MESSAGE TO THE WORLD */}
+        <section className="founder-world-message">
+          <div className="founder-world-message-inner">
+            <span>OUR MESSAGE TO THE WHOLE WORLD</span>
+            <h2>One World. One Humanity. One Family.</h2>
+
+            <h3>Respected and Beloved People of the World,</h3>
+
+            {messageParagraphs.map((paragraph, index) => (
+              <p key={index}>{paragraph}</p>
+            ))}
+
+            <div className="founder-world-quote">
+              <Heart size={28} />
+              <p>
+                Let every home become a place of love, prayer, peace,
+                forgiveness and righteousness.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* INVITATION */}
+        <section className="founder-invitation section-padding">
+          <div className="founder-invitation-heading">
+            <span>BE A PART OF THE VISION</span>
+            <h2>A Special Invitation to Join God’s Family Ministry</h2>
+            <div className="founder-gold-line" />
+          </div>
+
+          <div className="founder-invitation-content">
             <h3>
-              TOGETHER, LET US MAKE A DIFFERENCE IN THE LIVES OF
-              PEOPLE THROUGHOUT THE WORLD!
+              Dear Brothers and Sisters, and Beloved Friends throughout the
+              World,
             </h3>
+
+            {invitationParagraphs.map((paragraph, index) => (
+              <p key={index}>{paragraph}</p>
+            ))}
+
+            <div className="founder-invitation-highlight">
+              <Handshake size={32} />
+              <h3>
+                TOGETHER, LET US MAKE A DIFFERENCE IN THE LIVES OF PEOPLE
+                THROUGHOUT THE WORLD!
+              </h3>
+            </div>
+
+            <p>
+              Remember, you do not need to be wealthy or famous to become a
+              blessing to someone. Even a small act of kindness, a sincere
+              prayer, a comforting word or a helping hand can bring hope and
+              happiness into another person's life.
+            </p>
+
+            <p>
+              Let us join hands and hearts to fulfil this wonderful mission of
+              serving God by serving His people.
+            </p>
+
+            <p>
+              May Almighty God bless you, your family and everything you do for
+              His glory.
+            </p>
+
+            <div className="founder-formal-signature">
+              <span>With love, prayers and heartfelt Christian greetings,</span>
+              <h3>Pastor Pranaya Ranjan Pani</h3>
+              <p>Founder Cum President</p>
+              <strong>GOD’S FAMILY – THE UNIVERSAL FAMILY</strong>
+              <span>Serving God by Serving His People.</span>
+            </div>
+          </div>
+        </section>
+
+        {/* BIBLICAL FOUNDATION */}
+        <section className="founder-biblical-section">
+          <div className="founder-biblical-heading">
+            <div className="founder-biblical-icon">
+              <BookOpen size={34} />
+            </div>
+
+            <span>ROOTED IN THE WORD OF GOD</span>
+            <h2>
+              Biblical Foundation of
+              <span> God’s Family</span>
+            </h2>
+
+            <div className="founder-gold-line" />
+
+            <p>
+              The following Scriptures form the Biblical foundation for our
+              spiritual vision, identity, faith and ministry.
+            </p>
           </div>
 
-          <p>
-            Remember, you do not need to be wealthy or famous to become
-            a blessing to someone. Even a small act of kindness, a
-            sincere prayer, a comforting word or a helping hand can
-            bring hope and happiness into another person's life.
-          </p>
+          <div className="founder-scripture-grid">
+            {biblicalFoundation.map((item, index) => (
+              <article className="founder-scripture-card" key={item.reference}>
+                <div className="founder-scripture-top">
+                  <span>{String(index + 1).padStart(2, "0")}</span>
+                  <BookOpen size={20} />
+                </div>
 
-          <p>
-            Let us join hands and hearts to fulfil this wonderful
-            mission of serving God by serving His people.
-          </p>
+                <span className="founder-scripture-reference">
+                  {item.reference}
+                </span>
 
-          <p>
-            May Almighty God bless you, your family and everything
-            you do for His glory.
-          </p>
+                <h3>{item.title}</h3>
+                <p>{item.text}</p>
 
-          <div className="founder-formal-signature">
-            <span>With love, prayers and heartfelt Christian greetings,</span>
-            <h3>Pastor Pranaya Ranjan Pani</h3>
-            <p>Founder Cum President</p>
-            <strong>GOD’S FAMILY – THE UNIVERSAL FAMILY</strong>
-            <span>Serving God by Serving His People.</span>
+                <div className="founder-scripture-bottom">
+                  <span />
+                </div>
+              </article>
+            ))}
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* BIBLICAL FOUNDATION */}
-      <section className="founder-biblical-section">
-        <div className="founder-biblical-heading">
-          <div className="founder-biblical-icon">
-            <BookOpen size={34} />
+        {/* FINAL FOUNDER BANNER */}
+        <section className="founder-final-banner">
+          <div className="founder-final-banner-content">
+            <HeartHandshake size={39} />
+
+            <h2>Serving God by Serving His People.</h2>
+
+            <p>
+              Love one another. Care for one another. Pray for one another. Let
+              us serve humanity with the love and compassion of Jesus Christ.
+            </p>
+
+            <div className="founder-final-founder">
+              <span>Pastor Pranaya Ranjan Pani</span>
+              <small>Founder Cum President</small>
+              <strong>GOD’S FAMILY – THE UNIVERSAL FAMILY</strong>
+            </div>
           </div>
-
-          <span>ROOTED IN THE WORD OF GOD</span>
-          <h2>
-            Biblical Foundation of
-            <span> God’s Family</span>
-          </h2>
-
-          <div className="founder-gold-line" />
-
-          <p>
-            The following Scriptures form the Biblical foundation for
-            our spiritual vision, identity, faith and ministry.
-          </p>
-        </div>
-
-        <div className="founder-scripture-grid">
-          {biblicalFoundation.map((item, index) => (
-            <article className="founder-scripture-card" key={item.reference}>
-              <div className="founder-scripture-top">
-                <span>{String(index + 1).padStart(2, "0")}</span>
-                <BookOpen size={20} />
-              </div>
-
-              <span className="founder-scripture-reference">
-                {item.reference}
-              </span>
-
-              <h3>{item.title}</h3>
-              <p>{item.text}</p>
-
-              <div className="founder-scripture-bottom">
-                <span />
-              </div>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      {/* FINAL FOUNDER BANNER */}
-      <section className="founder-final-banner">
-        <div className="founder-final-banner-content">
-          <HeartHandshake size={39} />
-
-          <h2>Serving God by Serving His People.</h2>
-
-          <p>
-            Love one another. Care for one another. Pray for one another.
-            Let us serve humanity with the love and compassion of Jesus Christ.
-          </p>
-
-          <div className="founder-final-founder">
-            <span>Pastor Pranaya Ranjan Pani</span>
-            <small>Founder Cum President</small>
-            <strong>GOD’S FAMILY – THE UNIVERSAL FAMILY</strong>
-          </div>
-        </div>
-      </section>
-
-    </main>
+        </section>
+      </main>
+    </>
   );
 }
 

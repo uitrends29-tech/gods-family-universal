@@ -17,6 +17,7 @@ import {
 
 import "../../styles/pages/Contact.css";
 import ContactForm from "../../components/forms/ContactForm";
+import SEO from "../../components/common/SEO";
 // import SEO from "../../components/common/SEO";
 
 function BankAccountCard({ name, account, mobile, number }) {
@@ -136,11 +137,11 @@ function ContactUs() {
   return (
     <main className="contact-page">
 
-      {/* <SEO
+      <SEO
         title="Contact Us | GOD'S FAMILY INDIA"
         description="Contact GOD'S FAMILY INDIA for prayer support, spiritual guidance, counselling, fellowship and ministry enquiries."
         path="/about-us/contact-us"
-      /> */}
+      />
 
       {/* HERO SECTION */}
 

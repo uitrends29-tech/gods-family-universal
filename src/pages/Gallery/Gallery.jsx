@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 
 import "../../styles/pages/Gallery.css";
+import SEO from "../../components/common/SEO";
 // import SEO from "../../components/common/SEO";
 
 const galleryCategories = [
@@ -64,11 +65,11 @@ function SectionHeading({ eyebrow, title, description }) {
 function Gallery() {
   return (
     <>
-      {/* <SEO
+      <SEO
         title="Gallery | GOD'S FAMILY INDIA"
         description="Explore photographs and videos of prayer meetings, ministry activities, outreach programmes and fellowship at GOD'S FAMILY INDIA."
         path="/gallery"
-      /> */}
+      />
 
       <main className="gfi-gallery-page">
         {/* HERO */}

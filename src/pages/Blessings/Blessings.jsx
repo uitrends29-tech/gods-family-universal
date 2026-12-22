@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 
 import "../../styles/pages/blessings/blessings-page.css";
+import SEO from "../../components/common/SEO";
 
 const whatsappNumbers = [
   { label: "+91 8754 054789", number: "918754054789" },
@@ -158,6 +159,12 @@ function BlessingsPrayerContact({ light = false }) {
 
 export default function Blessings() {
   return (
+    <>
+    <SEO
+  title="Blessings Ministry"
+  description="Explore the blessings ministry of GOD'S FAMILY INDIA, offering prayer support and spiritual encouragement for individuals and families."
+  path="/blessings"
+/>
     <main className="blessings-page">
       {/* HERO SECTION */}
       <section className="blessings-hero">
@@ -449,5 +456,6 @@ export default function Blessings() {
         </p>
       </section>
     </main>
+    </>
   );
 }

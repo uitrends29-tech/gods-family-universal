@@ -15,10 +15,16 @@ import BibleVersesListSection from "../components/home/BibleVersesListSection";
 import DonationInvitationSection from "../components/home/DonationInvitationSection";
 import HomeImageSlider from "../components/HomeImageSlider";
 import FounderTestimonials from "../components/home/FounderTestimonials";
+import SEO from "../components/common/SEO";
 
 function Home() {
   return (
     <>
+      <SEO
+        title="GOD'S FAMILY INDIA - Online Prayer Tower"
+        description="Welcome to GOD'S FAMILY INDIA. Join our online prayer tower for prayer support, healing, blessings, spiritual guidance and Christian ministry."
+        path="/"
+      />
       <Hero />
       <WelcomeSection />
       <HeartfeltMessageSection />

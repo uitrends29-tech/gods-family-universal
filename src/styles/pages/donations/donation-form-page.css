@@ -489,7 +489,7 @@
 }
 
 .df-field-note {
-  margin: -10px 0 17px;
+  margin: 10px 0 17px;
   color: var(--df-muted);
   font-size: 13px;
   line-height: 1.7;
@@ -1122,5 +1122,112 @@
 
   .df-final-message {
     padding: 38px 17px;
+  }
+}
+
+/* ==========================================
+   SUBSCRIPTION / DONATION OPTIONS
+========================================== */
+
+.df-options-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.df-options-heading h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.df-options-heading p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.df-selected-count {
+  flex-shrink: 0;
+  padding: 8px 14px;
+  border-radius: 30px;
+  background: var(--primary-light);
+  color: var(--primary-color);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.df-options-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.df-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  background: var(--white);
+  cursor: pointer;
+  transition: var(--transition);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.df-option:hover {
+  border-color: var(--primary-color);
+  background: var(--light-background);
+}
+
+.df-option input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.df-option-check {
+  width: 22px;
+  height: 22px;
+  min-width: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid var(--border-color);
+  border-radius: 6px;
+  color: transparent;
+  transition: var(--transition);
+}
+
+.df-option input:checked + .df-option-check {
+  background: var(--primary-color);
+  border-color: var(--primary-color);
+  color: var(--white);
+}
+
+.df-option:has(input:checked) {
+  border-color: var(--primary-color);
+  background: var(--primary-light);
+}
+
+.df-option input:focus-visible + .df-option-check {
+  outline: 3px solid var(--accent-color);
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .df-options-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .df-options-grid {
+    grid-template-columns: 1fr;
   }
 }

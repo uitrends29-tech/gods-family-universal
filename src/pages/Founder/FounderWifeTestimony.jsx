@@ -11,6 +11,7 @@ import {
 } from "lucide-react";
 import "../../styles/pages/founder-wife-testimony.css";
 import christadasiPhoto from "../../assets/images/christadasi.jpg";
+import SEO from "../../components/common/SEO";
 
 const phoneNumbers = [
   "+918754054789",
@@ -169,152 +170,163 @@ function PrayerContact({ title, description, whatsapp = false }) {
 
 export default function FounderWifeTestimony() {
   return (
-    <main className="wife-testimony-page">
-      <section className="wife-testimony-hero">
-        <div className="wife-testimony-hero-overlay" />
-        <div className="wife-testimony-hero-content">
-          <span className="wife-testimony-eyebrow">
-            THE TESTIMONY OF EVANGELIST CHRISTADASI PANI
-          </span>
-          <h1>TRIBULATION AND GLORY</h1>
-          <div className="wife-testimony-hero-line" />
-          <p>A Living Testimony of God’s Grace and Faithfulness</p>
-          <span className="wife-testimony-hero-name">
-            Evangelist Christadasi Pani · GOD’S FAMILY
-          </span>
-        </div>
-      </section>
+    <>
+      <SEO
+        title="Founder's Wife Testimony"
+        description="Read the testimony of Evangelist Christidasi Pani and learn about her faith and dedication to God's ministry."
+        path="/founder/wife-testimony"
+      />
 
-      <section className="wife-testimony-intro section-padding">
-        <div className="wife-testimony-intro-mark">
-          <Quote size={38} />
-        </div>
-        <div className="wife-testimony-intro-content">
-          <span className="wife-testimony-kicker">MY LIFE TESTIMONY</span>
-          <h2>A Journey Through Tribulation, Prayer and God’s Faithfulness</h2>
-          <p className="wife-testimony-greeting">
-            Dear brothers and sisters in Christ,
-          </p>
-          <p>
-            My name is Christadasi Pani. I was born and brought up in a very
-            poor family in the village of Gumma, in Gajapati District, Odisha,
-            India. With a heart full of gratitude to Almighty God, I would like
-            to share my life testimony—a journey marked by poverty, family
-            struggles, rejection, suffering, prayer, and, above all, the
-            sustaining grace of God. My life has taught me that even in seasons
-            of deep darkness, the Lord can strengthen us, shape our character,
-            and lead us according to His purpose. I pray that my testimony will
-            encourage everyone who is passing through trials and remind them
-            never to lose hope in God.
-          </p>
-          <div className="wife-testimony-author">
-            <span className="wife-testimony-author-rule" />
-            <div>
-              <strong>Evangelist Christadasi Pani</strong>
-              <span>GOD’S FAMILY</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="wife-testimony-chapters">
-        <div className="wife-testimony-section-heading">
-          <span className="wife-testimony-kicker">HER JOURNEY OF FAITH</span>
-          <h2>Through Every Season, God Remained Faithful</h2>
-          <p>
-            A personal testimony of hardship, prayer, perseverance and a life
-            dedicated to serving others.
-          </p>
-        </div>
-
-        {chapters.map((chapter, index) => (
-          <article
-            className={`wife-testimony-chapter ${
-              index % 2 === 1 ? "wife-testimony-chapter-alt" : ""
-            }`}
-            key={chapter.number}
-          >
-            <div className="wife-testimony-chapter-number">
-              <span>{chapter.number}</span>
-              <i />
-            </div>
-            <div className="wife-testimony-chapter-body">
-              <div className="wife-testimony-chapter-heading">
-                <span>CHAPTER {chapter.number}</span>
-                <h2>{chapter.title}</h2>
-              </div>
-              <div className="wife-testimony-paragraphs">
-                {chapter.paragraphs.map((paragraph, paragraphIndex) => (
-                  <p key={paragraphIndex}>{paragraph}</p>
-                ))}
-              </div>
-              {chapter.scripture && (
-                <TestimonyScripture
-                  reference={chapter.scripture.reference}
-                  text={chapter.scripture.text}
-                />
-              )}
-            </div>
-          </article>
-        ))}
-      </section>
-
-      <section className="wife-testimony-glory">
-        <div className="wife-testimony-glory-inner">
-          <div className="wife-testimony-glory-icon">
-            <Cross size={32} />
-          </div>
-          <span>MY TESTIMONY · MY PRAYER</span>
-          <h2>God’s Grace Has Sustained Me</h2>
-          <p>
-            The trials we face do not have to destroy our hope. We can continue
-            to seek God, pray for His help, and trust Him one day at a time.
-          </p>
-          <strong>TO GOD ALONE BE ALL THE GLORY, PRAISE, AND HONOUR!</strong>
-        </div>
-      </section>
-
-      <section className="wife-testimony-prayer-contact">
-        <div className="wife-testimony-section-heading">
-          <span className="wife-testimony-kicker">
-            WE ARE HERE TO PRAY WITH YOU
-          </span>
-          <h2>Online Prayer Support</h2>
-          <p>
-            If you or your family need prayer, encouragement or spiritual
-            support, please contact GOD’S FAMILY.
-          </p>
-        </div>
-        <div className="wife-testimony-contact-grid">
-          <PrayerContact
-            title="Online Prayer Phone Number"
-            description="Call us for prayer and encouragement."
-          />
-          <PrayerContact
-            title="Emergency Prayer Call Number"
-            description="Reach us through WhatsApp for prayer support."
-            whatsapp
-          />
-        </div>
-      </section>
-
-      <section className="wife-testimony-closing">
-        <div className="wife-testimony-closing-profile">
-          <div className="wife-testimony-closing-photo">
-            <img src={christadasiPhoto} alt="Evangelist Christadasi Pani" />
-          </div>
-
-          <div className="wife-testimony-closing-details">
-            <span>WITH KIND REGARDS</span>
-            <h2 className="text-white">Evangelist Christadasi Pani</h2>
-            <p>GOD’S FAMILY</p>
-            <div className="wife-testimony-closing-divider" />
-            <span className="wife-testimony-closing-message">
-              Serving with prayer, faith and compassion
+      <main className="wife-testimony-page">
+        <section className="wife-testimony-hero">
+          <div className="wife-testimony-hero-overlay" />
+          <div className="wife-testimony-hero-content">
+            <span className="wife-testimony-eyebrow">
+              THE TESTIMONY OF EVANGELIST CHRISTADASI PANI
+            </span>
+            <h1>TRIBULATION AND GLORY</h1>
+            <div className="wife-testimony-hero-line" />
+            <p>A Living Testimony of God’s Grace and Faithfulness</p>
+            <span className="wife-testimony-hero-name">
+              Evangelist Christadasi Pani · GOD’S FAMILY
             </span>
           </div>
-        </div>
-      </section>
-    </main>
+        </section>
+
+        <section className="wife-testimony-intro section-padding">
+          <div className="wife-testimony-intro-mark">
+            <Quote size={38} />
+          </div>
+          <div className="wife-testimony-intro-content">
+            <span className="wife-testimony-kicker">MY LIFE TESTIMONY</span>
+            <h2>
+              A Journey Through Tribulation, Prayer and God’s Faithfulness
+            </h2>
+            <p className="wife-testimony-greeting">
+              Dear brothers and sisters in Christ,
+            </p>
+            <p>
+              My name is Christadasi Pani. I was born and brought up in a very
+              poor family in the village of Gumma, in Gajapati District, Odisha,
+              India. With a heart full of gratitude to Almighty God, I would
+              like to share my life testimony—a journey marked by poverty,
+              family struggles, rejection, suffering, prayer, and, above all,
+              the sustaining grace of God. My life has taught me that even in
+              seasons of deep darkness, the Lord can strengthen us, shape our
+              character, and lead us according to His purpose. I pray that my
+              testimony will encourage everyone who is passing through trials
+              and remind them never to lose hope in God.
+            </p>
+            <div className="wife-testimony-author">
+              <span className="wife-testimony-author-rule" />
+              <div>
+                <strong>Evangelist Christadasi Pani</strong>
+                <span>GOD’S FAMILY</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="wife-testimony-chapters">
+          <div className="wife-testimony-section-heading">
+            <span className="wife-testimony-kicker">HER JOURNEY OF FAITH</span>
+            <h2>Through Every Season, God Remained Faithful</h2>
+            <p>
+              A personal testimony of hardship, prayer, perseverance and a life
+              dedicated to serving others.
+            </p>
+          </div>
+
+          {chapters.map((chapter, index) => (
+            <article
+              className={`wife-testimony-chapter ${
+                index % 2 === 1 ? "wife-testimony-chapter-alt" : ""
+              }`}
+              key={chapter.number}
+            >
+              <div className="wife-testimony-chapter-number">
+                <span>{chapter.number}</span>
+                <i />
+              </div>
+              <div className="wife-testimony-chapter-body">
+                <div className="wife-testimony-chapter-heading">
+                  <span>CHAPTER {chapter.number}</span>
+                  <h2>{chapter.title}</h2>
+                </div>
+                <div className="wife-testimony-paragraphs">
+                  {chapter.paragraphs.map((paragraph, paragraphIndex) => (
+                    <p key={paragraphIndex}>{paragraph}</p>
+                  ))}
+                </div>
+                {chapter.scripture && (
+                  <TestimonyScripture
+                    reference={chapter.scripture.reference}
+                    text={chapter.scripture.text}
+                  />
+                )}
+              </div>
+            </article>
+          ))}
+        </section>
+
+        <section className="wife-testimony-glory">
+          <div className="wife-testimony-glory-inner">
+            <div className="wife-testimony-glory-icon">
+              <Cross size={32} />
+            </div>
+            <span>MY TESTIMONY · MY PRAYER</span>
+            <h2>God’s Grace Has Sustained Me</h2>
+            <p>
+              The trials we face do not have to destroy our hope. We can
+              continue to seek God, pray for His help, and trust Him one day at
+              a time.
+            </p>
+            <strong>TO GOD ALONE BE ALL THE GLORY, PRAISE, AND HONOUR!</strong>
+          </div>
+        </section>
+
+        <section className="wife-testimony-prayer-contact">
+          <div className="wife-testimony-section-heading">
+            <span className="wife-testimony-kicker">
+              WE ARE HERE TO PRAY WITH YOU
+            </span>
+            <h2>Online Prayer Support</h2>
+            <p>
+              If you or your family need prayer, encouragement or spiritual
+              support, please contact GOD’S FAMILY.
+            </p>
+          </div>
+          <div className="wife-testimony-contact-grid">
+            <PrayerContact
+              title="Online Prayer Phone Number"
+              description="Call us for prayer and encouragement."
+            />
+            <PrayerContact
+              title="Emergency Prayer Call Number"
+              description="Reach us through WhatsApp for prayer support."
+              whatsapp
+            />
+          </div>
+        </section>
+
+        <section className="wife-testimony-closing">
+          <div className="wife-testimony-closing-profile">
+            <div className="wife-testimony-closing-photo">
+              <img src={christadasiPhoto} alt="Evangelist Christadasi Pani" />
+            </div>
+
+            <div className="wife-testimony-closing-details">
+              <span>WITH KIND REGARDS</span>
+              <h2 className="text-white">Evangelist Christadasi Pani</h2>
+              <p>GOD’S FAMILY</p>
+              <div className="wife-testimony-closing-divider" />
+              <span className="wife-testimony-closing-message">
+                Serving with prayer, faith and compassion
+              </span>
+            </div>
+          </div>
+        </section>
+      </main>
+    </>
   );
 }
