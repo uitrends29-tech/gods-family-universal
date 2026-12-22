@@ -4,6 +4,7 @@ import { ArrowRight, Heart, Quote } from "lucide-react";
 import founderImg from "../../assets/images/founder/pastor-pr-pani.png";
 import founderWifeImg from "../../assets/images/christadasi.jpg";
 import "../../styles/components/FounderTestimonials.css";
+import newLifeImg from "../../assets/images/founder/their-new-life.png";
 
 const founders = [
   {
@@ -24,6 +25,15 @@ const founders = [
       "Read a heartfelt testimony of faith, prayer, commitment and God's wonderful grace.",
     link: "/founder/wife-testimony",
   },
+  {
+  id: "new-life",
+  name: "Pastor P. R. Pani New Life",
+  designation: "A New Life Together",
+  image: newLifeImg,
+  description:
+    "Discover their journey of togetherness, faith, love and God's blessings as they begin a new chapter of life.",
+  link: "/founder/new-life",
+},
 ];
 
 function FounderTestimonials() {

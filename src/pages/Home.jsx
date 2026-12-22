@@ -16,6 +16,7 @@ import DonationInvitationSection from "../components/home/DonationInvitationSect
 import HomeImageSlider from "../components/HomeImageSlider";
 import FounderTestimonials from "../components/home/FounderTestimonials";
 import SEO from "../components/common/SEO";
+import MinistryFormsSection from "../components/home/MinistryFormsSection";
 
 function Home() {
   return (
@@ -43,6 +44,7 @@ function Home() {
       <DonationInvitationSection />
       <FounderTestimonials />
       <DonationSection />
+      <MinistryFormsSection />
     </>
   );
 }
