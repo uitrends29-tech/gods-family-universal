@@ -35,21 +35,15 @@ const purposes = [
 
 const initialForm = {
   fullName: "",
-  email: "",
+  fatherName: "",
+  spouseName: "",
+  age: "",
+  occupation: "",
+  stateCountry: "",
+  permanentAddress: "",
   mobile: "",
-  country: "",
-  state: "",
-  city: "",
-  amount: "",
-  currency: "INR",
-  purpose: [],
-  frequency: "One-Time Donation",
-  paymentMethod: "",
-  paymentDate: "",
-  transactionId: "",
-  message: "",
-  instructions: "",
-  declarationAccepted: false,
+  email: "",
+  prayerRequest: "",
 };
 
 const indianOptions = [
@@ -218,12 +212,7 @@ function SectionHeading({ eyebrow, title, description, icon: Icon }) {
 
 function DonationFormFields() {
   const [residency, setResidency] = useState("india");
-
-  const [form, setForm] = useState({
-    ...initialForm,
-    country: "India",
-  });
-
+  const [form, setForm] = useState(initialForm);
   const [selectedOptions, setSelectedOptions] = useState([]);
   const [sending, setSending] = useState(false);
   const [success, setSuccess] = useState("");
@@ -233,25 +222,14 @@ function DonationFormFields() {
     residency === "india" ? indianOptions : internationalOptions;
 
   const update = (event) => {
-    const { name, value, type, checked } = event.target;
+    const { name, value } = event.target;
 
     setForm((previous) => ({
       ...previous,
-      [name]: type === "checkbox" ? checked : value,
+      [name]: value,
     }));
 
     setSuccess("");
-    setError("");
-  };
-
-  const togglePurpose = (purpose) => {
-    setForm((previous) => ({
-      ...previous,
-      purpose: previous.purpose.includes(purpose)
-        ? previous.purpose.filter((item) => item !== purpose)
-        : [...previous.purpose, purpose],
-    }));
-
     setError("");
   };
 
@@ -268,13 +246,7 @@ function DonationFormFields() {
 
   const changeResidency = (type) => {
     setResidency(type);
-
-    setForm({
-      ...initialForm,
-      currency: type === "india" ? "INR" : "USD",
-      country: type === "india" ? "India" : "",
-    });
-
+    setForm({ ...initialForm });
     setSelectedOptions([]);
     setSuccess("");
     setError("");
@@ -283,20 +255,8 @@ function DonationFormFields() {
   const handleSubmit = async (event) => {
     event.preventDefault();
 
-    if (!form.purpose.length) {
-      setError("Please select at least one purpose of donation.");
-      return;
-    }
-
     if (!selectedOptions.length) {
-      setError(
-        "Please select at least one subscription/donation option."
-      );
-      return;
-    }
-
-    if (!form.declarationAccepted) {
-      setError("Please accept the declaration and privacy consent.");
+      setError("Please select at least one donation option.");
       return;
     }
 
@@ -331,12 +291,7 @@ function DonationFormFields() {
         "Thank you for your voluntary contribution and support. Your details have been submitted successfully. May the Almighty God bless you and your family. Amen."
       );
 
-      setForm({
-        ...initialForm,
-        currency: residency === "india" ? "INR" : "USD",
-        country: residency === "india" ? "India" : "",
-      });
-
+      setForm({ ...initialForm });
       setSelectedOptions([]);
     } catch (err) {
       console.error("Donation form error:", err);
@@ -354,18 +309,14 @@ function DonationFormFields() {
     <form className="df-form" onSubmit={handleSubmit}>
       <div className="df-form-header">
         <span className="df-eyebrow">ONLINE DONATION FORM</span>
-
         <h2>Donation Information</h2>
-
         <p>
-          We warmly invite you to complete the following Donation Form if you
-          wish to support GOD'S FAMILY MINISTRY. Please provide the necessary
-          details accurately so that we can acknowledge your contribution and
-          maintain proper records.
+          We warmly invite you to complete the following Donation Form
+          if you wish to support GOD'S FAMILY MINISTRY.
         </p>
       </div>
 
-      {/* APPLICANT CATEGORY */}
+      {/* RESIDENCY SELECTOR */}
 
       <div className="df-residency">
         <button
@@ -374,12 +325,10 @@ function DonationFormFields() {
           onClick={() => changeResidency("india")}
         >
           <Smartphone size={20} />
-
           <span>
             <strong>Indian Residency</strong>
             <small>Donation Form – INR</small>
           </span>
-
           {residency === "india" && <CheckCircle2 size={20} />}
         </button>
 
@@ -389,22 +338,20 @@ function DonationFormFields() {
           onClick={() => changeResidency("international")}
         >
           <Globe2 size={20} />
-
           <span>
             <strong>People Abroad</strong>
             <small>Donation Form – USD</small>
           </span>
-
           {residency === "international" && <CheckCircle2 size={20} />}
         </button>
       </div>
 
-      {/* A. DONOR INFORMATION */}
+      {/* PERSONAL INFORMATION */}
 
       <div className="df-form-block">
         <h3>
           <UserRound size={19} />
-          A. Donor Information
+          Personal Information
         </h3>
 
         <div className="df-fields">
@@ -415,159 +362,126 @@ function DonationFormFields() {
               value={form.fullName}
               onChange={update}
               required
-              placeholder="Enter your full name"
+              placeholder="Write your full name"
             />
           </label>
 
           <label>
-            Email Address
+            Father Name *
             <input
-              type="email"
-              name="email"
-              value={form.email}
+              name="fatherName"
+              value={form.fatherName}
               onChange={update}
-              required={residency === "international"}
-              placeholder="Enter your email address"
+              required
+              placeholder="Write your father name"
             />
           </label>
 
           <label>
-            Mobile / WhatsApp Number *
+            Spouse Name
+            <input
+              name="spouseName"
+              value={form.spouseName}
+              onChange={update}
+              placeholder="Your spouse name (if married)"
+            />
+          </label>
+
+          <label>
+            Age *
+            <input
+              type="number"
+              name="age"
+              value={form.age}
+              onChange={update}
+              min="1"
+              required
+              placeholder="Write your age"
+            />
+          </label>
+
+          <label>
+            Occupation *
+            <input
+              name="occupation"
+              value={form.occupation}
+              onChange={update}
+              required
+              placeholder="Write your occupation"
+            />
+          </label>
+
+          <label>
+            State & Country Name *
+            <input
+              name="stateCountry"
+              value={form.stateCountry}
+              onChange={update}
+              required
+              placeholder="Write your state and country"
+            />
+          </label>
+
+          <label className="df-field-wide">
+            Permanent Address *
+            <textarea
+              name="permanentAddress"
+              value={form.permanentAddress}
+              onChange={update}
+              rows="3"
+              required
+              placeholder="Write your permanent address"
+            />
+          </label>
+
+          <label>
+            Mobile Number *
             <input
               type="tel"
               name="mobile"
               value={form.mobile}
               onChange={update}
               required
-              placeholder="Enter mobile / WhatsApp number"
+              placeholder="Write your mobile number"
             />
           </label>
 
           <label>
-            Country *
+            Email ID {residency === "international" && "*"}
             <input
-              name="country"
-              value={form.country}
+              type="email"
+              name="email"
+              value={form.email}
               onChange={update}
-              required
-              placeholder="Enter country"
+              required={residency === "international"}
+              placeholder="Write your email ID"
             />
           </label>
 
-          <label>
-            State *
-            <input
-              name="state"
-              value={form.state}
+          <label className="df-field-wide">
+            Prayer Request *
+            <textarea
+              name="prayerRequest"
+              value={form.prayerRequest}
               onChange={update}
+              rows="4"
               required
-              placeholder="Enter state"
-            />
-          </label>
-
-          <label>
-            City / Town *
-            <input
-              name="city"
-              value={form.city}
-              onChange={update}
-              required
-              placeholder="Enter city or town"
+              placeholder="Write your prayer request in brief"
             />
           </label>
         </div>
       </div>
 
-      {/* B. DONATION DETAILS */}
-
-      <div className="df-form-block">
-        <h3>
-          <HeartHandshake size={19} />
-          B. Donation Details
-        </h3>
-
-        <div className="df-fields">
-          <label>
-            Donation Amount *
-            <input
-              type="number"
-              name="amount"
-              min="1"
-              step="0.01"
-              value={form.amount}
-              onChange={update}
-              required
-              placeholder="Enter donation amount"
-            />
-          </label>
-
-          <label>
-            Currency *
-            <select
-              name="currency"
-              value={form.currency}
-              onChange={update}
-            >
-              <option value="INR">Indian Rupees (INR)</option>
-              <option value="USD">US Dollars (USD)</option>
-            </select>
-          </label>
-
-          <label>
-            Donation Frequency *
-            <select
-              name="frequency"
-              value={form.frequency}
-              onChange={update}
-            >
-              <option>One-Time Donation</option>
-              <option>Monthly Donation</option>
-              <option>Other Voluntary Contribution</option>
-            </select>
-          </label>
-        </div>
-
-        {/* PURPOSE OF DONATION */}
-
-        <div className="df-purpose-heading">
-          <strong>Purpose of Donation *</strong>
-
-          <span>{form.purpose.length} selected</span>
-        </div>
-
-        <div className="df-purpose-grid">
-          {purposes.map((purpose) => (
-            <label className="df-purpose-option" key={purpose}>
-              <input
-                type="checkbox"
-                checked={form.purpose.includes(purpose)}
-                onChange={() => togglePurpose(purpose)}
-              />
-
-              <span className="df-check">
-                <CheckCircle2 size={16} />
-              </span>
-
-              {purpose}
-            </label>
-          ))}
-        </div>
-      </div>
-
-      {/* C. SUBSCRIPTION / DONATION OPTIONS */}
+      {/* DONATION OPTIONS */}
 
       <div className="df-form-block">
         <div className="df-options-heading">
           <div>
             <h3>
               <HandHeart size={19} />
-              C. Membership Subscription / Donation
+              Membership Subscription / Donation
             </h3>
-
-            <p>
-              Select one or more subscription or donation options from the
-              list below.
-            </p>
+            <p>Select one or more donation options.</p>
           </div>
 
           <span className="df-selected-count">
@@ -594,129 +508,6 @@ function DonationFormFields() {
         </div>
       </div>
 
-      {/* D. PAYMENT INFORMATION */}
-
-      <div className="df-form-block">
-        <h3>
-          <Landmark size={19} />
-          D. Payment Information
-        </h3>
-
-        <p className="df-field-note">
-          Only available and authorised payment methods should be selected.
-        </p>
-
-        <div className="df-fields">
-          <label>
-            Preferred Payment Method *
-            <select
-              name="paymentMethod"
-              value={form.paymentMethod}
-              onChange={update}
-              required
-            >
-              <option value="">Select payment method</option>
-              <option>Online Banking</option>
-              <option>Mobile Banking</option>
-              <option>UPI</option>
-              <option>Secure Online Payment Gateway</option>
-              <option>Other Authorised Payment Method</option>
-            </select>
-          </label>
-
-          <label>
-            Date of Payment
-            <input
-              type="date"
-              name="paymentDate"
-              value={form.paymentDate}
-              onChange={update}
-            />
-          </label>
-
-          <label className="df-field-wide">
-            Transaction ID / Payment Reference Number
-            <input
-              name="transactionId"
-              value={form.transactionId}
-              onChange={update}
-              placeholder="Enter reference number if payment has already been made"
-            />
-          </label>
-        </div>
-
-        <p className="df-field-note">
-          If you have already made a donation, kindly provide the transaction
-          reference number so that we can identify and acknowledge your
-          contribution.
-        </p>
-      </div>
-
-      {/* E. ADDITIONAL INFORMATION */}
-
-      <div className="df-form-block">
-        <h3>
-          <FileText size={19} />
-          E. Additional Information
-        </h3>
-
-        <div className="df-fields df-fields-one">
-          <label>
-            Your Message / Prayer Request (Optional)
-            <textarea
-              name="message"
-              value={form.message}
-              onChange={update}
-              rows="4"
-              placeholder="Write your message or prayer request"
-            />
-          </label>
-
-          <label>
-            Any Special Instructions (Optional)
-            <textarea
-              name="instructions"
-              value={form.instructions}
-              onChange={update}
-              rows="3"
-              placeholder="Enter any special instructions"
-            />
-          </label>
-        </div>
-      </div>
-
-      {/* F. DECLARATION */}
-
-      <div className="df-declaration">
-        <h3>
-          <ShieldCheck size={20} />
-          F. Declaration and Consent
-        </h3>
-
-        <p>
-          I voluntarily wish to contribute to GOD'S FAMILY MINISTRY. I
-          understand that my donation is given freely and without any
-          compulsion. I confirm that the information provided by me is
-          accurate to the best of my knowledge. I understand that my personal
-          information will be handled in accordance with the ministry's
-          privacy policy.
-        </p>
-
-        <label className="df-consent">
-          <input
-            type="checkbox"
-            name="declarationAccepted"
-            checked={form.declarationAccepted}
-            onChange={update}
-          />
-
-          <span>
-            I have read and agree to the Privacy Policy and the above
-            declaration.
-          </span>
-        </label>
-      </div>
-
       {/* FORM RESPONSE */}
 
       {error && (
@@ -739,17 +530,17 @@ function DonationFormFields() {
         disabled={sending}
       >
         {sending ? "Submitting..." : "Submit Donation Form"}
-
         {!sending && <Send size={18} />}
       </button>
 
       <p className="df-submit-note">
-        Submitting this form informs the ministry about your contribution.
-        It does not itself process a payment.
+        Submitting this form informs the ministry about your
+        contribution. It does not itself process a payment.
       </p>
     </form>
   );
 }
+
 
 function BankDetails() {
   return (
