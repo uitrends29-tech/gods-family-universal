@@ -30,7 +30,7 @@ function Hero() {
           </p>
 
           <div className="home-hero-actions">
-            <Link to="/prayer-tower" className="hero-btn hero-btn-primary">
+            <Link to="/prayer-request" className="hero-btn hero-btn-primary">
               <HeartHandshake size={19} />
               Request Prayer
             </Link>

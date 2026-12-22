@@ -1,8 +1,8 @@
-
 import { Outlet } from "react-router-dom";
 import Header from "./Header";
 import Footer from "./Footer";
 import WhatsAppButton from "../common/WhatsAppButton";
+import PrayerRequestBanner from "../common/PrayerRequestBanner";
 
 function MainLayout() {
   return (
@@ -12,7 +12,7 @@ function MainLayout() {
       <main className="main-content">
         <Outlet />
       </main>
-
+      <PrayerRequestBanner />
       <Footer />
 
       <WhatsAppButton />

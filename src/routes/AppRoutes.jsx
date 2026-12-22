@@ -53,6 +53,7 @@ import ContactUs from "../pages/Contact/ContactUs";
 import Gallery from "../pages/Gallery/Gallery";
 import PhotoGallery from "../pages/Gallery/PhotoGallery";
 import VideoGallery from "../pages/Gallery/VideoGallery";
+import PrayerRequest from "../pages/PrayerRequest";
 
 function AppRoutes() {
   const implementedRoutes = {
@@ -104,7 +105,8 @@ function AppRoutes() {
     "/contact-us": <ContactUs />,
     "/gallery" : <Gallery />,
     "/gallery/photo-gallery": <PhotoGallery />,
-    "/gallery/video-gallery": <VideoGallery />
+    "/gallery/video-gallery": <VideoGallery />,
+    // "/prayer-request": <PrayerRequest />
   };
 
   return (
@@ -137,6 +139,7 @@ function AppRoutes() {
               />
             )),
           )}
+          <Route path="/prayer-request" element={<PrayerRequest />} />
         <Route path="*" element={<PlaceholderPage title="Page Not Found" />} />
       </Route>
     </Routes>
