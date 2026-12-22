@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import {
   HeartHandshake,
@@ -93,8 +92,7 @@ const translations = {
     supportTitle: "Support GOD'S FAMILY MINISTRY",
     supportText:
       "We humbly request your generous prayers and financial support for GOD'S FAMILY MINISTRY. Your cheerful donations help us spread the Gospel of Jesus Christ, win souls, support poor and needy families, care for orphans, widows, blind, disabled and destitute people, and extend God's love and compassion to the suffering. Every contribution, however small, makes a meaningful difference. Become a blessing to someone in need. May God abundantly bless you and your family.",
-    supportThankYou:
-      "Thank you for your love, prayers and generous support!",
+    supportThankYou: "Thank you for your love, prayers and generous support!",
     bankTitle: "Bank Direct Transaction Details",
     westernTitle: "Western Union / MoneyGram Details",
     accountHolder: "Account Holder",
@@ -287,10 +285,7 @@ export default function PrayerRequest() {
       newErrors.fatherName = t.invalidName;
     }
 
-    if (
-      formData.spouseName.trim() &&
-      formData.spouseName.trim().length < 2
-    ) {
+    if (formData.spouseName.trim() && formData.spouseName.trim().length < 2) {
       newErrors.spouseName = t.invalidName;
     }
 
@@ -322,10 +317,7 @@ export default function PrayerRequest() {
 
     if (!formData.mobile.trim()) {
       newErrors.mobile = t.required;
-    } else if (
-      mobileDigits.length < 7 ||
-      mobileDigits.length > 15
-    ) {
+    } else if (mobileDigits.length < 7 || mobileDigits.length > 15) {
       newErrors.mobile = t.invalidMobile;
     }
 
@@ -351,12 +343,10 @@ export default function PrayerRequest() {
     e.preventDefault();
 
     if (!validateForm()) {
-      document
-        .querySelector(".prayer-field-error")
-        ?.scrollIntoView({
-          behavior: "smooth",
-          block: "center",
-        });
+      document.querySelector(".prayer-field-error")?.scrollIntoView({
+        behavior: "smooth",
+        block: "center",
+      });
 
       return;
     }
@@ -377,10 +367,28 @@ export default function PrayerRequest() {
         }),
       });
 
-      const result = await response.json();
+      const responseText = await response.text();
+
+      let result;
+
+      try {
+        result = JSON.parse(responseText);
+      } catch (error) {
+        console.error("Invalid server response:", {
+          status: response.status,
+          url: response.url,
+          response: responseText.slice(0, 1000),
+        });
+
+        throw new Error(
+          "The server returned an HTML or invalid response instead of JSON. Please check the PHP endpoint.",
+        );
+      }
 
       if (!response.ok || !result.success) {
-        throw new Error(result.message || t.errorDefault);
+        throw new Error(
+          result.message || "Unable to submit your prayer request.",
+        );
       }
 
       setSubmitted(true);
@@ -582,9 +590,7 @@ export default function PrayerRequest() {
                     </div>
 
                     <div className="prayer-field">
-                      <label htmlFor="prayer-spouseName">
-                        {t.spouseName}
-                      </label>
+                      <label htmlFor="prayer-spouseName">{t.spouseName}</label>
                       <input
                         id="prayer-spouseName"
                         name="spouseName"
@@ -719,9 +725,7 @@ export default function PrayerRequest() {
                       onChange={handleChange}
                       placeholder={t.prayerRequestPlaceholder}
                       rows={5}
-                      className={
-                        errors.prayerRequest ? "has-error" : ""
-                      }
+                      className={errors.prayerRequest ? "has-error" : ""}
                       aria-invalid={!!errors.prayerRequest}
                     />
                     {renderError("prayerRequest")}
@@ -774,9 +778,7 @@ export default function PrayerRequest() {
                 <HandHeart size={30} />
               </div>
 
-              <span className="prayer-section-eyebrow">
-                {t.supportEyebrow}
-              </span>
+              <span className="prayer-section-eyebrow">{t.supportEyebrow}</span>
 
               <h2>{t.supportTitle}</h2>
               <p>{t.supportText}</p>
@@ -830,9 +832,7 @@ export default function PrayerRequest() {
                       <div>
                         <dt>{t.mobileLabel}</dt>
                         <dd>
-                          <a href={`tel:${account.mobile}`}>
-                            {account.mobile}
-                          </a>
+                          <a href={`tel:${account.mobile}`}>{account.mobile}</a>
                         </dd>
                       </div>
                     </dl>
@@ -872,9 +872,7 @@ export default function PrayerRequest() {
                       <Phone size={17} />
                       <div>
                         <strong>{t.mobileLabel}</strong>
-                        <a href={`tel:${person.mobile}`}>
-                          {person.mobile}
-                        </a>
+                        <a href={`tel:${person.mobile}`}>{person.mobile}</a>
                       </div>
                     </div>
                   </article>
@@ -897,10 +895,7 @@ export default function PrayerRequest() {
                 <p>{t.urgentText}</p>
               </div>
 
-              <a
-                href="tel:+918754054789"
-                className="prayer-contact-button"
-              >
+              <a href="tel:+918754054789" className="prayer-contact-button">
                 <Phone size={17} />
                 {t.callUs}
               </a>
