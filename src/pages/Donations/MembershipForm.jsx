@@ -33,14 +33,6 @@ const translations = {
     address: "Full Address",
     mobile: "WhatsApp / Mobile Number",
     email: "Email Address",
-    membership: "Membership Category",
-    membershipOptions: [
-      "Individual Membership",
-      "Family Membership",
-      "Prayer Partner Membership",
-      "Volunteer Membership",
-      "Life Membership",
-    ],
     prayer: "Prayer Request / Message (Optional)",
     prayerPlaceholder: "Write your prayer request or message here...",
     declarationTitle: "Declaration and Agreement",
@@ -88,14 +80,6 @@ const translations = {
     address: "पूरा पता",
     mobile: "व्हाट्सऐप / मोबाइल नंबर",
     email: "ईमेल पता",
-    membership: "सदस्यता की श्रेणी",
-    membershipOptions: [
-      "व्यक्तिगत सदस्यता",
-      "पारिवारिक सदस्यता",
-      "प्रार्थना सहयोगी सदस्यता",
-      "स्वयंसेवक सदस्यता",
-      "आजीवन सदस्यता",
-    ],
     prayer: "प्रार्थना निवेदन / संदेश (वैकल्पिक)",
     prayerPlaceholder: "अपना प्रार्थना निवेदन या संदेश यहाँ लिखें...",
     declarationTitle: "घोषणा और सहमति",
@@ -129,7 +113,6 @@ const initialForm = {
   address: "",
   mobile: "",
   email: "",
-  membershipType: "Individual Membership",
   prayerRequest: "",
 };
 
@@ -234,8 +217,7 @@ export default function MembershipApplicationForm() {
       !formData.occupation.trim() ||
       !formData.stateCountry.trim() ||
       !formData.address.trim() ||
-      !formData.mobile.trim() ||
-      !formData.membershipType
+      !formData.mobile.trim() 
     ) {
       setMessage(t.formError);
       setMessageType("error");
@@ -484,33 +466,6 @@ export default function MembershipApplicationForm() {
                 required={residency === "international"}
               />
             </div>
-          </div>
-
-          <div className="membership-form-field membership-membership-type">
-            <label>{t.membership} *</label>
-            <select
-              name="membershipType"
-              value={formData.membershipType}
-              onChange={updateField}
-              required
-            >
-              {t.membershipOptions.map((option, index) => (
-                <option
-                  key={option}
-                  value={
-                    [
-                      "Individual Membership",
-                      "Family Membership",
-                      "Prayer Partner Membership",
-                      "Volunteer Membership",
-                      "Life Membership",
-                    ][index]
-                  }
-                >
-                  {option}
-                </option>
-              ))}
-            </select>
           </div>
 
           <div className="membership-form-field membership-prayer-field">
