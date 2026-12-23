@@ -422,9 +422,9 @@ try {
 
 <div style="max-width:700px;margin:auto;background:#ffffff;border-radius:10px;overflow:hidden;border:1px solid #e2e8f0;">
 
-    <div style="background:#2456a6;padding:25px 20px;text-align:center;color:#ffffff;">
-        <h1 style="margin:0;font-size:23px;">GOD\'S FAMILY INDIA</h1>
-        <p style="margin:8px 0 0;font-size:14px;">ONLINE PRAYER TOWER INDIA</p>
+    <div style="background:#3d1738;padding:25px 20px;text-align:center;color:#ffffff;">
+        <h1 style="margin:0;font-size:23px;">GOD\'S FAMILY </h1>
+        <p style="margin:8px 0 0;font-size:14px;">The Universal Family</p>
         <p style="margin:15px 0 0;font-size:18px;font-weight:bold;">' . $escape($formTitle) . '</p>
     </div>
 
@@ -440,7 +440,7 @@ try {
 
         $html .= '
     <div style="padding:0 25px 20px;">
-        <h2 style="font-size:17px;color:#2456a6;border-bottom:2px solid #e6edf7;padding-bottom:10px;">
+        <h2 style="font-size:17px;color:#3d1738;border-bottom:2px solid #e6edf7;padding-bottom:10px;">
             ' . ($formType === 'donation' ? 'Donation Information' : 'Membership Information') . '
         </h2>
 
@@ -469,7 +469,7 @@ try {
 
     $html .= '
     <div style="padding:0 25px 20px;">
-        <h2 style="font-size:17px;color:#2456a6;border-bottom:2px solid #e6edf7;padding-bottom:10px;">
+        <h2 style="font-size:17px;color:#3d1738;border-bottom:2px solid #e6edf7;padding-bottom:10px;">
             Personal Details
         </h2>
 
@@ -498,7 +498,7 @@ try {
     </div>
 
     <div style="padding:0 25px 20px;">
-        <h2 style="font-size:17px;color:#2456a6;border-bottom:2px solid #e6edf7;padding-bottom:10px;">
+        <h2 style="font-size:17px;color:#3d1738;border-bottom:2px solid #e6edf7;padding-bottom:10px;">
             Contact Details
         </h2>
 
@@ -534,7 +534,7 @@ try {
 
         $html .= '
     <div style="padding:0 25px 20px;">
-        <h2 style="font-size:17px;color:#2456a6;border-bottom:2px solid #e6edf7;padding-bottom:10px;">
+        <h2 style="font-size:17px;color:#3d1738;border-bottom:2px solid #e6edf7;padding-bottom:10px;">
             ' . $escape($optionsTitle) . '
         </h2>
 
@@ -550,11 +550,11 @@ try {
 
     $html .= '
     <div style="padding:0 25px 25px;">
-        <h2 style="font-size:17px;color:#2456a6;border-bottom:2px solid #e6edf7;padding-bottom:10px;">
+        <h2 style="font-size:17px;color:#3d1738;border-bottom:2px solid #e6edf7;padding-bottom:10px;">
             Prayer Request
         </h2>
 
-        <div style="background:#f2f6fc;border-left:4px solid #2456a6;padding:16px;border-radius:5px;font-size:14px;line-height:1.8;white-space:pre-wrap;">' . $prayerRequest . '</div>
+        <div style="background:#f2f6fc;border-left:4px solid #3d1738;padding:16px;border-radius:5px;font-size:14px;line-height:1.8;white-space:pre-wrap;">' . $prayerRequest . '</div>
     </div>
 
     <div style="padding:0 25px 25px;">
@@ -564,7 +564,7 @@ try {
     </div>
 
     <div style="background:#f4f7fb;padding:22px;text-align:center;border-top:1px solid #e2e8f0;">
-        <p style="margin:0;font-size:14px;font-weight:bold;color:#2456a6;">
+        <p style="margin:0;font-size:14px;font-weight:bold;color:#3d1738;">
             GOD\'S FAMILY INDIA
         </p>
         <p style="margin:6px 0 0;font-size:13px;color:#64748b;">

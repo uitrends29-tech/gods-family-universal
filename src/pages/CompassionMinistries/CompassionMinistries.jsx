@@ -20,6 +20,7 @@ import {
 
 import "../../styles/pages/compassion-ministries/love-and-compassion-page.css";
 import SEO from "../../components/common/SEO";
+import CombinedMinistryImages from "../Gallery/CombinedMinistryImages";
 
 const whatsappNumbers = [
   { display: "+91 8754054789", number: "918754054789" },
@@ -486,7 +487,7 @@ export default function LoveAndCompassion() {
             </div>
           </div>
         </section>
-
+              <CombinedMinistryImages />
         {/* APPROACH */}
         <section className="compassion-approach section-padding">
           <div className="compassion-container">

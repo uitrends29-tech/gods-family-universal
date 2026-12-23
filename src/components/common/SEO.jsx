@@ -1,20 +1,22 @@
+
 import { Helmet } from "react-helmet-async";
 
 export default function SEO({
   title,
   description,
   path = "",
-  image = "/og-image.png",
+  image = "/social-preview.png",
 }) {
-  const siteName = "GOD'S FAMILY INDIA";
-  const siteUrl = "https://godsfamily.in";
+  const siteName = "God's Family";
+  const siteTagline = "The Universal Family";
+  const siteUrl = "https://www.godsfamily.in";
 
   const defaultDescription =
-    "GOD'S FAMILY INDIA - ONLINE PRAYER TOWER INDIA. Share your prayer requests and connect with our ministry for prayer support, spiritual guidance, healing and blessings.";
+    "God's Family | The Universal Family. Sharing God's love, care, compassion and salvation with people and families around the world through prayer, Gospel outreach and compassionate service.";
 
   const pageTitle = title
-    ? `${title} | ${siteName}`
-    : `${siteName} - ONLINE PRAYER TOWER INDIA`;
+    ? `${title} | ${siteTagline}`
+    : `${siteName} | ${siteTagline}`;
 
   const pageDescription = description || defaultDescription;
 
@@ -32,25 +34,57 @@ export default function SEO({
     <Helmet>
       {/* Basic SEO */}
       <title>{pageTitle}</title>
-      <meta name="description" content={pageDescription} />
+
+      <meta
+        name="description"
+        content={pageDescription}
+      />
+
       <meta name="robots" content="index, follow" />
+
+      <meta name="author" content={siteName} />
+
+      <meta name="theme-color" content="#6e1f61" />
 
       {/* Canonical URL */}
       <link rel="canonical" href={canonicalUrl} />
 
       {/* Open Graph - Facebook / WhatsApp */}
       <meta property="og:type" content="website" />
+
       <meta property="og:site_name" content={siteName} />
+
       <meta property="og:title" content={pageTitle} />
-      <meta property="og:description" content={pageDescription} />
+
+      <meta
+        property="og:description"
+        content={pageDescription}
+      />
+
       <meta property="og:url" content={canonicalUrl} />
+
       <meta property="og:image" content={imageUrl} />
-      <meta property="og:image:alt" content={siteName} />
+
+      <meta
+        property="og:image:alt"
+        content={`${siteName} | ${siteTagline}`}
+      />
+
+      <meta property="og:locale" content="en_IN" />
 
       {/* Twitter / X */}
-      <meta name="twitter:card" content="summary_large_image" />
+      <meta
+        name="twitter:card"
+        content="summary_large_image"
+      />
+
       <meta name="twitter:title" content={pageTitle} />
-      <meta name="twitter:description" content={pageDescription} />
+
+      <meta
+        name="twitter:description"
+        content={pageDescription}
+      />
+
       <meta name="twitter:image" content={imageUrl} />
     </Helmet>
   );

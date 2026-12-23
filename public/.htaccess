@@ -1,0 +1,12 @@
+
+# Social Media Preview - Facebook, WhatsApp, Twitter, LinkedIn
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    RewriteCond %{HTTP_USER_AGENT} (facebookexternalhit|Facebot|WhatsApp|Twitterbot|LinkedInBot|TelegramBot|Pinterest|Slackbot|Discordbot) [NC]
+
+    RewriteCond %{REQUEST_URI} !^/social-preview\.php$ [NC]
+
+    RewriteRule ^ social-preview.php [L]
+</IfModule>

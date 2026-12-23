@@ -17,6 +17,8 @@ import HomeImageSlider from "../components/HomeImageSlider";
 import FounderTestimonials from "../components/home/FounderTestimonials";
 import SEO from "../components/common/SEO";
 import MinistryFormsSection from "../components/home/MinistryFormsSection";
+import CombinedMinistryImages from "./Gallery/CombinedMinistryImages";
+import "../styles/home.css";
 
 function Home() {
   return (
@@ -42,6 +44,11 @@ function Home() {
       <BibleVersesListSection />
       <HomeImageSlider />
       <DonationInvitationSection />
+      <div className="home-section-images">
+      <h2>LOVE AND COMPASSION TO THE DESTITUTE</h2>
+      <CombinedMinistryImages />
+      <p>Your Kindness Can Change a Life. Join Us in Bringing Hope to The Hopeless and Comfort to The Suffering.</p>
+      </div>
       <FounderTestimonials />
       <DonationSection />
       <MinistryFormsSection />

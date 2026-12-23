@@ -10,8 +10,8 @@
   top: 0;
   width: 100%;
   z-index: 9999;
-  background: var(--white);
-  box-shadow: var(--shadow-sm);
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
 /* Header */
@@ -30,6 +30,15 @@
 .sticky-header-wrapper .navbar {
   position: relative;
   top: auto;
+}
+.sticky-header-wrapper .header-topbar,
+.sticky-header-wrapper .header-main,
+.sticky-header-wrapper .main-navbar {
+  position: relative;
+}
+
+.sticky-header-wrapper .main-navbar {
+  z-index: 10;
 }
 
 /* Mobile */
@@ -152,14 +161,19 @@
 /* DESKTOP NAVIGATION */
 
 .main-navbar {
-  background: var(--primary-color);
   position: relative;
-  z-index: 100;
+  z-index: 10;
+  background: #3d1738;
+  box-shadow: 0 4px 12px rgba(23, 59, 114, 0.13);
+  width: 100%;
 }
 
 .navbar-inner {
+  position: relative;
+  min-height: 55px;
   display: flex;
   align-items: center;
+  justify-content: center;
 }
 
 .desktop-navigation {
@@ -330,13 +344,13 @@
     padding: 8px 0;
   }
 
-  .header-contact {
+  /* .header-contact {
     flex-wrap: wrap;
     justify-content: center;
     gap: 8px 15px;
-  }
+  } */
 
-  .header-top-message,
+  .header-contact, .header-top-message,
   .header-prayer-action {
     display: none;
   }
@@ -365,5 +379,25 @@
 
   .header-brand-text span {
     font-size: 9px;
+  }
+}
+
+@media (max-width: 1100px) {
+  .navbar-inner {
+    min-height: 50px;
+    justify-content: flex-end;
+  }
+
+  .navbar-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 20;
+  }
+}
+@media screen and (max-width: 600px) {
+  .sticky-header-wrapper .header-topbar {
+    display: none !important;
   }
 }
