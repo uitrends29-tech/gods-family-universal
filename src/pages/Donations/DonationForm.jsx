@@ -625,8 +625,8 @@ export default function DonationForm() {
       <SEO
         title="Support Our Ministry"
         description="Support GOD’S FAMILY – The Universal Family and its prayer, evangelism and compassion ministries through your voluntary contributions."
-        path="/donations"
-        image="/logo.jpg"
+        path="/donations/donation-form"
+        image="/logo.png"
       />
       <main className="donation-page">
         {/* FIRST VIEW: INVITATION ON THE LEFT AND DONATION FORM ON THE RIGHT */}

@@ -1,12 +1,12 @@
-
-# Social Media Preview - Facebook, WhatsApp, Twitter, LinkedIn
-
 <IfModule mod_rewrite.c>
-    RewriteEngine On
+  RewriteEngine On
+  RewriteBase /
 
-    RewriteCond %{HTTP_USER_AGENT} (facebookexternalhit|Facebot|WhatsApp|Twitterbot|LinkedInBot|TelegramBot|Pinterest|Slackbot|Discordbot) [NC]
+  # Serve existing files and directories normally
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
 
-    RewriteCond %{REQUEST_URI} !^/social-preview\.php$ [NC]
-
-    RewriteRule ^ social-preview.php [L]
+  # Send all other routes to the React application
+  RewriteRule ^ index.html [L]
 </IfModule>

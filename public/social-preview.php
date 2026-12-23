@@ -5,7 +5,7 @@ $siteName = "God's Family";
 $siteTagline = "The Universal Family";
 $siteUrl = "https://www.godsfamily.in";
 
-$logoUrl = $siteUrl . "/logo.jpg";
+$logoUrl = $siteUrl . "/logo.png";
 $defaultTitle = "God's Family | The Universal Family";
 
 $defaultDescription =

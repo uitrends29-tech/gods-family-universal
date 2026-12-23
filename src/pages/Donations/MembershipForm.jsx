@@ -287,6 +287,8 @@ export default function MembershipApplicationForm() {
     
 
 return (
+    <>
+   
   <section className="membership-subscription-section">
     <div className="membership-form-container membership-top-layout">
 
@@ -593,6 +595,7 @@ return (
       </div>
     </div>
   </section>
+   </>
 );
 
 }

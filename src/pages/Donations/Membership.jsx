@@ -130,8 +130,8 @@ export default function Membership() {
       <SEO
         title="Become a Member"
         description="Become a member of GOD'S FAMILY INDIA and participate in supporting Christian ministry and compassionate service."
-        path="/membership"
-         image="/logo.jpg"
+        path="/donations/membership-form"
+         image="/logo.png"
 
       />
       <main className="mem-page">
