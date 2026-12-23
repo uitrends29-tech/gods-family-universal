@@ -1041,3 +1041,311 @@
     flex-direction: column;
   }
 }
+/* =========================================
+   CONTACT PAGE – LEFT / RIGHT FORM LAYOUT
+========================================= */
+
+.contact-top-section {
+  padding: 55px 0 70px;
+  background: var(--contact-bg);
+}
+
+.contact-top-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: start;
+  gap: 28px;
+}
+
+/* LEFT INTRODUCTION */
+
+.contact-top-intro {
+  min-width: 0;
+  padding: 32px 28px;
+  color: #fff;
+  background: linear-gradient(145deg, #6e1f61, #3d1738);
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(61, 23, 56, 0.12);
+}
+
+.contact-top-badge {
+  display: inline-block;
+  padding: 7px 12px;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.13);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 30px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.contact-top-intro h1 {
+  margin: 20px 0 12px;
+  color: #fff;
+  font-size: clamp(27px, 3vw, 36px);
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.contact-top-intro h2 {
+  margin: 0 0 20px;
+  color: #f0d89f;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.contact-top-intro blockquote {
+  margin: 0 0 24px;
+  padding: 15px 17px;
+  color: rgba(255, 255, 255, 0.9);
+  background: rgba(255, 255, 255, 0.09);
+  border-left: 3px solid var(--contact-accent);
+  border-radius: 8px;
+  font-size: 13px;
+  font-style: italic;
+  line-height: 1.8;
+}
+
+.contact-top-intro blockquote strong {
+  display: inline-block;
+  margin-top: 5px;
+  color: #f0d89f;
+}
+
+.contact-invitation {
+  padding-bottom: 22px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.17);
+}
+
+.contact-invitation > strong {
+  display: block;
+  margin-bottom: 12px;
+  color: #f0d89f;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+}
+
+.contact-invitation p {
+  margin: 0 0 13px;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.contact-invitation p:last-child {
+  margin-bottom: 0;
+}
+
+/* CONTACT DETAILS */
+
+.contact-top-intro .contact-info {
+  padding-top: 10px;
+}
+
+.contact-top-intro .contact-info-item {
+  gap: 13px;
+  padding: 17px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.contact-top-intro .contact-info-item:last-child {
+  border-bottom: 0;
+}
+
+.contact-top-intro .contact-info-item > svg {
+  width: 40px;
+  height: 40px;
+  padding: 10px;
+  color: #f0d89f;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 11px;
+}
+
+.contact-top-intro .contact-info-item h3 {
+  color: #fff;
+  font-size: 13px;
+}
+
+.contact-top-intro .contact-info-item p {
+  color: rgba(255, 255, 255, 0.83);
+  font-size: 12px;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+/* RIGHT FORM */
+
+.contact-top-form {
+  width: 100%;
+  min-width: 0;
+}
+
+.contact-top-form .gfi-contact-form-card {
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(61, 23, 56, 0.08);
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+  .contact-top-layout {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .contact-top-intro {
+    padding: 30px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .contact-page .contact-top-section {
+    padding: 22px 0 45px;
+  }
+
+  .contact-page .contact-top-layout {
+    width: calc(100% - 26px);
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "invitation"
+      "form"
+      "details";
+    gap: 15px;
+  }
+
+  /*
+    Flatten the intro wrapper on mobile so the form
+    can appear immediately after the invitation.
+  */
+  .contact-top-intro {
+    display: contents;
+  }
+
+  .contact-top-badge,
+  .contact-top-intro h1,
+  .contact-top-intro h2,
+  .contact-top-intro blockquote {
+    display: none;
+  }
+
+  .contact-invitation {
+    grid-area: invitation;
+    padding: 19px 17px;
+    background: linear-gradient(145deg, #6e1f61, #3d1738);
+    border: 0;
+    border-radius: 13px;
+  }
+
+  .contact-invitation > strong {
+    margin-bottom: 7px;
+    font-size: 14px;
+  }
+
+  .contact-invitation p {
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  .contact-top-form {
+    grid-area: form;
+  }
+
+  .contact-top-form .gfi-contact-form-card {
+    padding: 20px 15px;
+    border-radius: 13px;
+  }
+
+  /* Compact form heading on mobile */
+  .contact-top-form .gfi-contact-form-top,
+  .contact-top-form .gfi-contact-form-divider {
+    display: none;
+  }
+
+  .contact-top-form .gfi-contact-fields-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .contact-top-form .gfi-contact-field-full {
+    grid-column: auto;
+  }
+
+  .contact-top-form .gfi-contact-form-section-heading {
+    gap: 10px;
+    margin-bottom: 17px;
+  }
+
+  .contact-top-form .gfi-contact-form-section-heading h3 {
+    font-size: 15px;
+  }
+
+  .contact-top-form .gfi-contact-form-section-heading p {
+    font-size: 11px;
+  }
+
+  .contact-top-form .gfi-contact-section-number {
+    width: 34px;
+    height: 34px;
+  }
+
+  .contact-top-form .gfi-contact-prayer-heading {
+    margin-top: 25px;
+    padding-top: 20px;
+  }
+
+  .contact-top-form .gfi-contact-form-footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .contact-top-form .gfi-contact-submit-btn {
+    width: 100%;
+  }
+
+  /* Contact details appear after the form */
+  .contact-top-intro .contact-info {
+    grid-area: details;
+    padding: 10px 17px;
+    background: #fff;
+    border: 1px solid var(--contact-border);
+    border-radius: 13px;
+  }
+
+  .contact-top-intro .contact-info-item {
+    padding: 15px 0;
+    border-bottom: 1px solid var(--contact-border);
+  }
+
+  .contact-top-intro .contact-info-item:last-child {
+    border-bottom: 0;
+  }
+
+  .contact-top-intro .contact-info-item > svg {
+    color: var(--contact-primary);
+    background: #f0e5ef;
+  }
+
+  .contact-top-intro .contact-info-item h3 {
+    color: var(--contact-secondary);
+  }
+
+  .contact-top-intro .contact-info-item p {
+    color: var(--contact-muted);
+  }
+}
+
+@media (max-width: 380px) {
+  .contact-top-form .gfi-contact-form-card {
+    padding: 18px 13px;
+  }
+
+  .contact-invitation {
+    padding: 17px 14px;
+  }
+}

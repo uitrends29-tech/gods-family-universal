@@ -135,103 +135,15 @@ export default function Membership() {
 
       />
       <main className="mem-page">
-        {/* HERO */}
-        <section className="mem-hero">
-          <div className="mem-hero-pattern" />
-          <div className="mem-container mem-hero-layout">
-            <div className="mem-hero-content">
-              <span className="mem-kicker">
-                GOD’S FAMILY – THE UNIVERSAL FAMILY
-              </span>
-
-              <h1>
-                BECOME A<span> MEMBER OF</span>
-                GOD’S FAMILY
-              </h1>
-
-              <h2>Join Hands with Us in Prayer, Love, Faith and Service</h2>
-
-              <blockquote className="mem-hero-verse">
-                “For we are members of his body, of his flesh, and of his
-                bones.”
-                <cite>— Ephesians 5:30 (KJV)</cite>
-              </blockquote>
-
-              <a href="#membership-application" className="mem-hero-button">
-                Apply for Membership <ArrowRight size={17} />
-              </a>
-            </div>
-
-            <div className="mem-hero-art">
-              <div className="mem-hero-ring mem-ring-one" />
-              <div className="mem-hero-ring mem-ring-two" />
-              <div className="mem-hero-emblem">
-                <Users size={57} strokeWidth={1.2} />
-                <span>ONE FAMILY</span>
-                <small>UNITED IN CHRIST</small>
-              </div>
-              <div className="mem-hero-floating">
-                <Heart size={18} />
-                LOVE • FAITH • SERVICE
-              </div>
-            </div>
-          </div>
-          <div className="mem-hero-bottom">
-            <span>PRAYER</span>
-            <i />
-            <span>FELLOWSHIP</span>
-            <i />
-            <span>COMPASSION</span>
-            <i />
-            <span>SERVICE</span>
-          </div>
-        </section>
-
-        {/* INTRODUCTION */}
-        <section className="mem-intro mem-section">
-          <div className="mem-container mem-intro-layout">
-            <div className="mem-intro-side">
-              <div className="mem-intro-icon">
-                <HeartHandshake size={46} />
-              </div>
-              <span>UNITED IN CHRIST</span>
-              <h2>One Family. One Faith. One Mission.</h2>
-            </div>
-
-            <div className="mem-intro-content">
-              <span className="mem-eyebrow">WELCOME TO OUR FELLOWSHIP</span>
-              <h2>Become Part of GOD’S FAMILY</h2>
-              <p>
-                GOD’S FAMILY is a Christian ministry committed to serving God by
-                serving His people through prayer, evangelism, spiritual
-                counselling, follow-up, soul winning, discipleship, church
-                planting, children’s ministry, meetings and programmes, and love
-                and compassion activities.
-              </p>
-              <p>
-                Our vision is to bring people and families closer to God, share
-                the Gospel of Jesus Christ, strengthen Christian fellowship and
-                extend love and compassion to those who are suffering and in
-                need.
-              </p>
-              <p>
-                We warmly invite individuals, families, prayer partners,
-                pastors, church leaders, missionaries, volunteers and
-                well-wishers who share our vision and mission to become members
-                of GOD’S FAMILY.
-              </p>
-              <p>
-                Membership provides an opportunity to identify with our
-                ministry, participate in suitable activities, support our
-                mission and grow together in Christian faith and fellowship.
-              </p>
-              <p className="mem-intro-highlight">
-                Let us become one family in Christ, united in prayer,
-                strengthened by faith and committed to serving humanity.
-              </p>
-            </div>
-          </div>
-        </section>
+       {/* MEMBERSHIP APPLICATION FORM */}
+<section
+  className="mem-application mem-section"
+  id="membership-application"
+>
+  <div className="mem-container">
+    <MembershipApplicationForm />
+  </div>
+</section>
 
         {/* MEMBERSHIP VISION */}
         <section className="mem-vision mem-section">
@@ -303,26 +215,7 @@ export default function Membership() {
           </div>
         </section>
 
-        {/* APPLICATION FORM */}
-        <section
-          className="mem-application mem-section"
-          id="membership-application"
-        >
-          <div className="mem-container">
-            <div className="mem-section-heading">
-              <span className="mem-eyebrow">TAKE THE NEXT STEP</span>
-              <h2>Membership Application Form</h2>
-              <p>
-                Kindly complete the form below to express your interest in
-                becoming part of GOD’S FAMILY. Our ministry will review your
-                application and contact you.
-              </p>
-              <span className="mem-heading-line" />
-            </div>
 
-            <MembershipApplicationForm />
-          </div>
-        </section>
 
         {/* CONTACT PRAYER SUPPORT */}
         <section className="mem-prayer-contact mem-section">

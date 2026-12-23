@@ -420,102 +420,97 @@ export default function PrayerRequest() {
       />
 
       <main className="prayer-request-page">
-        {/* HERO */}
-        <section className="prayer-hero">
-          <div className="prayer-container">
-            <div className="prayer-hero-content">
-              <span className="prayer-eyebrow">
-                <HeartHandshake size={16} />
-                {t.badge}
-              </span>
-
-              <h1>{t.title}</h1>
-
-              <p>{t.subtitle}</p>
-
-              <div className="prayer-hero-divider">
-                <span />
-                <HeartHandshake size={19} />
-                <span />
-              </div>
-
-              <strong>GOD'S FAMILY INDIA</strong>
-              <small>ONLINE PRAYER TOWER INDIA</small>
-            </div>
-          </div>
-        </section>
-
-        {/* INTRODUCTION */}
-        <section className="prayer-intro-section">
-          <div className="prayer-container">
-            <div className="prayer-intro">
-              <div className="prayer-intro-icon">
-                <HandHeart size={30} />
-              </div>
-
-              <div className="prayer-intro-content">
-                <span className="prayer-section-eyebrow">
-                  PRAYER CHANGES EVERYTHING
-                </span>
-
-                <h2>{t.introTitle}</h2>
-                <p>{t.introText}</p>
-
-                <blockquote>
-                  <p>“{t.bibleQuote}”</p>
-                  <cite>{t.bibleReference}</cite>
-                </blockquote>
-              </div>
-            </div>
-          </div>
-        </section>
 
         {/* PRAYER FORM */}
-        <section className="prayer-main-section">
-          <div className="prayer-container">
-            <div className="prayer-form-card">
-              <div className="prayer-form-header">
-                <div className="prayer-form-icon">
-                  <HeartHandshake size={29} />
-                </div>
+{/* PRAYER REQUEST INTRO + FORM */}
+<section className="prayer-top-layout">
+  <div className="prayer-container prayer-top-grid">
 
-                <div className="prayer-form-heading">
-                  <span className="prayer-section-eyebrow">
-                    GOD'S FAMILY INDIA
-                  </span>
-                  <h2>{t.formTitle}</h2>
-                  <p>{t.formSubtitle}</p>
-                </div>
-              </div>
+    {/* LEFT INTRODUCTION */}
+    <aside className="prayer-top-intro">
+      <span className="prayer-section-eyebrow">
+        GOD'S FAMILY – THE UNIVERSAL FAMILY
+      </span>
 
-              <div className="prayer-form-divider" />
+      <h2>KINDLY FILL OUT THIS PRAYER REQUEST FORM</h2>
 
-              <div className="prayer-language-row">
-                <span>
-                  <Globe2 size={16} />
-                  {t.languageLabel}
-                </span>
+      <p>
+        Kindly fill out this Prayer Request Form to receive our 24/7 Online
+        Prayer Support for Divine Healing, Baby Blessing, Deliverance from
+        Witchcraft and Black Magic, Divine Comfort, Spiritual Counselling
+        and Guidance, the Message of Salvation and Eternal Hope during
+        difficult circumstances, the Anointing of the Holy Spirit,
+        Miracles, and All Kinds of Heavenly Blessings from the Almighty GOD.
+      </p>
 
-                <div className="prayer-language-switch">
-                  <button
-                    type="button"
-                    className={language === "en" ? "active" : ""}
-                    onClick={() => setLanguage("en")}
-                  >
-                    English
-                  </button>
+      <div className="prayer-top-note">
+        <HandHeart size={25} />
+        <div>
+          <strong>We Believe in the Power of Prayer</strong>
+          <p>
+            Whatever you are going through, you are not alone. Our ministry
+            team is ready to stand with you in prayer.
+          </p>
+        </div>
+      </div>
 
-                  <button
-                    type="button"
-                    className={language === "hi" ? "active" : ""}
-                    onClick={() => setLanguage("hi")}
-                  >
-                    हिन्दी
-                  </button>
-                </div>
-              </div>
+      <div className="prayer-top-verse">
+        <p>
+          “Again I say to you, that if two of you agree on earth concerning
+          anything that they ask, it will be done for them by My Father in heaven.”
+        </p>
+        <strong>Matthew 18:19</strong>
+      </div>
+    </aside>
 
-              <p className="prayer-form-intro">{t.formIntro}</p>
+    {/* RIGHT PRAYER FORM */}
+    <section className="prayer-form-section">
+      <div className="prayer-form-card">
+
+        {/* FORM HEADER */}
+        <div className="prayer-form-header">
+          <div className="prayer-form-icon">
+            <HeartHandshake size={29} />
+          </div>
+
+          <div className="prayer-form-heading">
+            <span className="prayer-section-eyebrow">
+              GOD'S FAMILY INDIA
+            </span>
+            <h2>{t.formTitle}</h2>
+            <p>{t.formSubtitle}</p>
+          </div>
+        </div>
+
+        <div className="prayer-form-divider" />
+
+        {/* LANGUAGE SELECTION */}
+        <div className="prayer-language-row">
+          <span>
+            <Globe2 size={16} />
+            {t.languageLabel}
+          </span>
+
+          <div className="prayer-language-switch">
+            <button
+              type="button"
+              className={language === "en" ? "active" : ""}
+              onClick={() => setLanguage("en")}
+            >
+              English
+            </button>
+
+            <button
+              type="button"
+              className={language === "hi" ? "active" : ""}
+              onClick={() => setLanguage("hi")}
+            >
+              हिन्दी
+            </button>
+          </div>
+        </div>
+
+        <p className="prayer-form-intro">{t.formIntro}</p>
 
               {submitted ? (
                 <div className="prayer-success" role="status">
@@ -768,6 +763,7 @@ export default function PrayerRequest() {
                 </form>
               )}
             </div>
+            </section>
           </div>
         </section>
 

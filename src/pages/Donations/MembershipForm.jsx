@@ -284,26 +284,36 @@ export default function MembershipApplicationForm() {
   setMessage("");
   setMessageType("");
 };
+    
 
-  return (
-    <section className="membership-form-section">
-      <div className="membership-form-container">
-        <div className="membership-form-heading">
-          <span className="membership-form-badge">
-            <UserRound size={16} />
-            {t.badge}
-          </span>
+return (
+  <section className="membership-subscription-section">
+    <div className="membership-form-container membership-top-layout">
 
-          <h2>{t.title}</h2>
-          <h3>{t.subtitle}</h3>
+      {/* LEFT SIDE - MEMBERSHIP INTRODUCTION */}
+      <aside className="membership-top-intro">
+        <h2>MEMBERSHIP FORM</h2>
 
-          <p className="membership-form-verse">{t.verse}</p>
-          <span className="membership-form-reference">{t.reference}</span>
-          <p className="membership-form-intro">{t.intro}</p>
-        </div>
+        <p className="membership-top-message">
+          <strong>KINDLY JOIN WITH US</strong>
+          To Share GOD’S Truth, Power, Glory, Holiness,
+          Righteousness, Love, Care and Compassion and Message
+          of Salvation and Eternal Hope to the Sick, Blind,
+          Lepers, Beggars, Physically Challenged, Orphan,
+          Childless Women, Fatherless, Motherless, Widow,
+          Prisoner, Destitute, Persecuted, Rejected, Neglected,
+          Backward, Downtrodden, Poor, Needy, Helpless and
+          Broken-Hearted People and Families of The WORLD.
+        </p>
+      </aside>
 
+      {/* RIGHT SIDE - MEMBERSHIP APPLICATION FORM */}
+      <div className="membership-form-content">
+
+        {/* LANGUAGE SELECTION */}
         <div className="membership-form-language">
           <label>{t.language}</label>
+
           <div className="membership-language-buttons">
             <button
               type="button"
@@ -324,6 +334,8 @@ export default function MembershipApplicationForm() {
         </div>
 
         <form onSubmit={handleSubmit}>
+
+          {/* APPLICANT CATEGORY */}
           <div className="membership-residency">
             <label>
               <Globe2 size={18} />
@@ -337,6 +349,8 @@ export default function MembershipApplicationForm() {
                 onClick={() => {
                   setResidency("indian");
                   setSelectedOptions([]);
+                  setMessage("");
+                  setMessageType("");
                 }}
               >
                 {t.indian}
@@ -348,6 +362,8 @@ export default function MembershipApplicationForm() {
                 onClick={() => {
                   setResidency("international");
                   setSelectedOptions([]);
+                  setMessage("");
+                  setMessageType("");
                 }}
               >
                 {t.international}
@@ -355,12 +371,14 @@ export default function MembershipApplicationForm() {
             </div>
           </div>
 
+          {/* PERSONAL INFORMATION */}
           <h3 className="membership-form-section-title">
             <UserRound size={19} />
             {t.personal}
           </h3>
 
           <div className="membership-form-grid">
+
             <div className="membership-form-field">
               <label>{t.fullName} *</label>
               <input
@@ -466,8 +484,10 @@ export default function MembershipApplicationForm() {
                 required={residency === "international"}
               />
             </div>
+
           </div>
 
+          {/* PRAYER REQUEST */}
           <div className="membership-form-field membership-prayer-field">
             <label>{t.prayer}</label>
             <textarea
@@ -479,7 +499,8 @@ export default function MembershipApplicationForm() {
             />
           </div>
 
-          <section className="membership-form-section">
+          {/* MEMBERSHIP SUBSCRIPTION / DONATION */}
+          <section className="membership-subscription-section">
             <div className="membership-options-heading">
               <div>
                 <h3>{t.optionsHeading} *</h3>
@@ -510,6 +531,7 @@ export default function MembershipApplicationForm() {
             </div>
           </section>
 
+          {/* DECLARATION */}
           <div className="membership-declaration">
             <h3>
               <FileText size={19} />
@@ -533,12 +555,15 @@ export default function MembershipApplicationForm() {
               <input
                 type="checkbox"
                 checked={privacyAccepted}
-                onChange={(event) => setPrivacyAccepted(event.target.checked)}
+                onChange={(event) =>
+                  setPrivacyAccepted(event.target.checked)
+                }
               />
               <span>{t.privacy}</span>
             </label>
           </div>
 
+          {/* SUCCESS / ERROR MESSAGE */}
           {message && (
             <div
               className={`membership-form-message ${messageType}`}
@@ -549,6 +574,7 @@ export default function MembershipApplicationForm() {
             </div>
           )}
 
+          {/* SUBMIT */}
           <button
             type="submit"
             className="membership-form-submit"
@@ -562,8 +588,11 @@ export default function MembershipApplicationForm() {
             <ShieldCheck size={17} />
             {t.privacy}
           </p>
+
         </form>
       </div>
-    </section>
-  );
+    </div>
+  </section>
+);
+
 }

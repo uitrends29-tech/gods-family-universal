@@ -18,6 +18,7 @@ import {
   Gift,
 } from "lucide-react";
 import "../../styles/pages/donations/donation-form-page.css";
+import SEO from "../../components/common/SEO";
 
 const purposes = [
   "General Donation",
@@ -218,8 +219,7 @@ function DonationFormFields() {
   const [success, setSuccess] = useState("");
   const [error, setError] = useState("");
 
-  const options =
-    residency === "india" ? indianOptions : internationalOptions;
+  const options = residency === "india" ? indianOptions : internationalOptions;
 
   const update = (event) => {
     const { name, value } = event.target;
@@ -237,7 +237,7 @@ function DonationFormFields() {
     setSelectedOptions((previous) =>
       previous.includes(option)
         ? previous.filter((item) => item !== option)
-        : [...previous, option]
+        : [...previous, option],
     );
 
     setError("");
@@ -283,12 +283,12 @@ function DonationFormFields() {
       if (!response.ok || result.success !== true) {
         throw new Error(
           result.message ||
-            "Unable to submit your donation form. Please try again."
+            "Unable to submit your donation form. Please try again.",
         );
       }
 
       setSuccess(
-        "Thank you for your voluntary contribution and support. Your details have been submitted successfully. May the Almighty God bless you and your family. Amen."
+        "Thank you for your voluntary contribution and support. Your details have been submitted successfully. May the Almighty God bless you and your family. Amen.",
       );
 
       setForm({ ...initialForm });
@@ -297,8 +297,7 @@ function DonationFormFields() {
       console.error("Donation form error:", err);
 
       setError(
-        err.message ||
-          "Unable to submit your donation form. Please try again."
+        err.message || "Unable to submit your donation form. Please try again.",
       );
     } finally {
       setSending(false);
@@ -307,14 +306,14 @@ function DonationFormFields() {
 
   return (
     <form className="df-form" onSubmit={handleSubmit}>
-      <div className="df-form-header">
+      {/* <div className="df-form-header">
         <span className="df-eyebrow">ONLINE DONATION FORM</span>
         <h2>Donation Information</h2>
         <p>
-          We warmly invite you to complete the following Donation Form
-          if you wish to support GOD'S FAMILY MINISTRY.
+          We warmly invite you to complete the following Donation Form if you
+          wish to support GOD'S FAMILY MINISTRY.
         </p>
-      </div>
+      </div> */}
 
       {/* RESIDENCY SELECTOR */}
 
@@ -524,23 +523,18 @@ function DonationFormFields() {
 
       {/* SUBMIT */}
 
-      <button
-        className="df-submit"
-        type="submit"
-        disabled={sending}
-      >
+      <button className="df-submit" type="submit" disabled={sending}>
         {sending ? "Submitting..." : "Submit Donation Form"}
         {!sending && <Send size={18} />}
       </button>
 
       <p className="df-submit-note">
-        Submitting this form informs the ministry about your
-        contribution. It does not itself process a payment.
+        Submitting this form informs the ministry about your contribution. It
+        does not itself process a payment.
       </p>
     </form>
   );
 }
-
 
 function BankDetails() {
   return (
@@ -559,15 +553,42 @@ function BankDetails() {
               <Landmark size={21} />
               <h3>{account.name}</h3>
             </div>
-            <div className="df-bank-row"><span>Bank</span><strong>State Bank of India (SBI)</strong></div>
-            <div className="df-bank-row"><span>Account Number</span><strong>{account.account}</strong></div>
-            <div className="df-bank-row"><span>IFSC</span><strong>SBIN0013074</strong></div>
-            <div className="df-bank-row"><span>SWIFT Code</span><strong>SBININBB473</strong></div>
-            <div className="df-bank-row"><span>Branch Code</span><strong>13074</strong></div>
-            <div className="df-bank-row"><span>MICR</span><strong>632002100</strong></div>
-            <div className="df-bank-row"><span>CIF No.</span><strong>86955694425</strong></div>
-            <div className="df-bank-row"><span>Branch</span><strong>Katpadi Branch, Vellore, Tamil Nadu, India</strong></div>
-            <div className="df-bank-row"><span>Mobile</span><strong>{account.mobile}</strong></div>
+            <div className="df-bank-row">
+              <span>Bank</span>
+              <strong>State Bank of India (SBI)</strong>
+            </div>
+            <div className="df-bank-row">
+              <span>Account Number</span>
+              <strong>{account.account}</strong>
+            </div>
+            <div className="df-bank-row">
+              <span>IFSC</span>
+              <strong>SBIN0013074</strong>
+            </div>
+            <div className="df-bank-row">
+              <span>SWIFT Code</span>
+              <strong>SBININBB473</strong>
+            </div>
+            <div className="df-bank-row">
+              <span>Branch Code</span>
+              <strong>13074</strong>
+            </div>
+            <div className="df-bank-row">
+              <span>MICR</span>
+              <strong>632002100</strong>
+            </div>
+            <div className="df-bank-row">
+              <span>CIF No.</span>
+              <strong>86955694425</strong>
+            </div>
+            <div className="df-bank-row">
+              <span>Branch</span>
+              <strong>Katpadi Branch, Vellore, Tamil Nadu, India</strong>
+            </div>
+            <div className="df-bank-row">
+              <span>Mobile</span>
+              <strong>{account.mobile}</strong>
+            </div>
           </article>
         ))}
       </div>
@@ -588,7 +609,9 @@ function BankDetails() {
               <br />
               India.
             </address>
-            <p><strong>Mobile No.: {account.mobile}</strong></p>
+            <p>
+              <strong>Mobile No.: {account.mobile}</strong>
+            </p>
           </article>
         ))}
       </div>
@@ -598,236 +621,370 @@ function BankDetails() {
 
 export default function DonationForm() {
   return (
-    <main className="donation-page">
-      <section className="df-hero">
-        <div className="df-container df-hero-content">
-          <span className="df-hero-kicker"><HeartHandshake size={17} /> DONATIONS · SUBMENU 3</span>
-          <h1>Donation Form</h1>
-          <h2>Your Generous Support Can Help Us Serve More People in Need</h2>
-          <p>A Heartfelt Invitation to Support GOD’S FAMILY MINISTRY</p>
-          <blockquote>
-            “Give, and it shall be given unto you; good measure, pressed down,
-            and shaken together, and running over…” – Luke 6:38 (KJV)
-          </blockquote>
-        </div>
-      </section>
+    <>
+      <SEO
+        title="Support Our Ministry"
+        description="Support GOD’S FAMILY – The Universal Family and its prayer, evangelism and compassion ministries through your voluntary contributions."
+        path="/donations"
+        image="/logo.jpg"
+      />
+      <main className="donation-page">
+        {/* FIRST VIEW: INVITATION ON THE LEFT AND DONATION FORM ON THE RIGHT */}
+        <section className="df-top-layout df-container" id="donation-application">
+          <aside className="df-top-intro">
+            <span className="df-eyebrow">GOD’S FAMILY – THE UNIVERSAL FAMILY</span>
+            <h2>KINDLY JOIN WITH US</h2>
+            <p>
+              To Share GOD’S Truth, Power, Glory, Holiness, Righteousness, Love,
+              Care and Compassion and Message of Salvation and Eternal Hope to
+              the Sick, Blind, Lepers, Beggars, Physically Challenged, Orphan,
+              Childless Women, Fatherless, Motherless, Widow, Prisoner,
+              Destitute, Persecuted, Rejected, Neglected, Backward, Downtrodden,
+              Poor, Needy, Helpless and Broken-Hearted People and Families of
+              The WORLD.
+            </p>
+            <div className="df-top-support">
+              <span className="df-eyebrow">SUPPORT OUR MINISTRY</span>
+              <p>
+                Thank you for considering a voluntary donation to GOD’S FAMILY
+                MINISTRY. We appreciate your willingness to partner with us in
+                prayer and in the work of Gospel proclamation, spiritual
+                encouragement, and love and compassion.
+              </p>
+              <p>
+                Your support helps us reach poor and needy families, children,
+                widows, orphaned people and others who need care and
+                encouragement.
+              </p>
+              <div className="df-top-note">
+                <HeartHandshake size={19} />
+                <div>
+                  <strong>Every Contribution Matters</strong>
+                  <p>
+                    Become a blessing to someone in need through your prayers
+                    and voluntary support.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </aside>
 
-      <div className="df-container df-page-content">
-        <section className="df-welcome">
-          <span className="df-eyebrow">A HEARTFELT INVITATION</span>
-          <h2>Dear Beloved Brothers and Sisters in Christ,</h2>
-          <p>Greetings to you in the precious name of our Lord and Saviour Jesus Christ!</p>
-          <p>
-            We sincerely thank God for touching your heart and inspiring you to
-            support the mission and activities of GOD’S FAMILY – The Universal
-            Family.
-          </p>
-          <p>
-            GOD’S FAMILY MINISTRY is committed to sharing the Gospel of Jesus
-            Christ, praying for suffering individuals and families,
-            strengthening broken homes, encouraging the needy, and extending
-            love and compassion to people who are facing difficulties in life.
-          </p>
-          <p>
-            Through your voluntary and generous contributions, you can become a
-            valuable part of these efforts. Your support can help us extend our
-            prayer ministry, evangelistic activities, follow-up programmes,
-            discipleship, church planting, Sunday School programmes, and Love
-            and Compassion Ministry.
-          </p>
-          <p>
-            Every contribution, whether small or large, is sincerely
-            appreciated. What matters is not the amount you give, but the love,
-            faith and willingness with which you give.
-          </p>
+          <section className="df-form-section">
+            <div className="df-form-intro">
+              <span className="df-eyebrow">YOUR SUPPORT MAKES A DIFFERENCE</span>
+              <h2>KINDLY FILL THIS DONATION FORM</h2>
+              <p>
+                Complete the following form to let us know how you wish to
+                support GOD’S FAMILY MINISTRY.
+              </p>
+            </div>
+            <DonationFormFields />
+          </section>
         </section>
 
-        <section className="df-reasons-section">
-          <SectionHeading
-            eyebrow="PARTNER WITH OUR MISSION"
-            title="Why Should You Support GOD’S FAMILY MINISTRY?"
-            description="Your generous contribution may help us to:"
-            icon={HandHeart}
-          />
-          <div className="df-reasons-grid">
-            {ministryReasons.map((item, index) => {
-              const Icon = item.icon;
-              return (
-                <article className="df-reason-card" key={item.title}>
-                  <span className="df-reason-number">{String(index + 1).padStart(2, "0")}</span>
-                  <span className="df-reason-icon"><Icon size={23} /></span>
-                  <h3>{item.title}</h3>
-                  <p>{item.description}</p>
+        <div className="df-container df-page-content">
+          <section className="df-contact-strip">
+            <div>
+              <span className="df-eyebrow">INTERNATIONAL PRAYER SUPPORT</span>
+              <h2>We are here to connect with you.</h2>
+              <p>Prayer support contact number – WhatsApp / Phone</p>
+            </div>
+            <div className="df-contact-numbers">
+              {[
+                "+918754054789",
+                "+919677486631",
+                "+918124013328",
+                "+918754685724",
+              ].map((number) => (
+                <a
+                  key={number}
+                  href={`https://wa.me/${number.replace("+", "")}`}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <MessageCircle size={17} /> {number}
+                </a>
+              ))}
+            </div>
+          </section>
+
+          <div className="df-content-columns">
+            <div className="df-content-left">
+          <section className="df-welcome">
+            <span className="df-eyebrow">A HEARTFELT INVITATION</span>
+            <h2>Dear Beloved Brothers and Sisters in Christ,</h2>
+            <p>
+              Greetings to you in the precious name of our Lord and Saviour
+              Jesus Christ!
+            </p>
+            <p>
+              We sincerely thank God for touching your heart and inspiring you
+              to support the mission and activities of GOD’S FAMILY – The
+              Universal Family.
+            </p>
+            <p>
+              GOD’S FAMILY MINISTRY is committed to sharing the Gospel of Jesus
+              Christ, praying for suffering individuals and families,
+              strengthening broken homes, encouraging the needy, and extending
+              love and compassion to people who are facing difficulties in life.
+            </p>
+            <p>
+              Through your voluntary and generous contributions, you can become
+              a valuable part of these efforts. Your support can help us extend
+              our prayer ministry, evangelistic activities, follow-up
+              programmes, discipleship, church planting, Sunday School
+              programmes, and Love and Compassion Ministry.
+            </p>
+            <p>
+              Every contribution, whether small or large, is sincerely
+              appreciated. What matters is not the amount you give, but the
+              love, faith and willingness with which you give.
+            </p>
+          </section>
+
+          <section className="df-reasons-section">
+            <SectionHeading
+              eyebrow="PARTNER WITH OUR MISSION"
+              title="Why Should You Support GOD’S FAMILY MINISTRY?"
+              description="Your generous contribution may help us to:"
+              icon={HandHeart}
+            />
+            <div className="df-reasons-grid">
+              {ministryReasons.map((item, index) => {
+                const Icon = item.icon;
+                return (
+                  <article className="df-reason-card" key={item.title}>
+                    <span className="df-reason-number">
+                      {String(index + 1).padStart(2, "0")}
+                    </span>
+                    <span className="df-reason-icon">
+                      <Icon size={23} />
+                    </span>
+                    <h3>{item.title}</h3>
+                    <p>{item.description}</p>
+                  </article>
+                );
+              })}
+            </div>
+            <p className="df-reasons-ending">
+              Your support will help us reach more people with the love, hope
+              and message of Jesus Christ.
+            </p>
+          </section>
+
+
+          <section className="df-bible-section">
+            <SectionHeading
+              eyebrow="GIVING WITH A WILLING HEART"
+              title="Biblical Teaching About Giving"
+              description="The Holy Bible teaches us to give willingly, cheerfully and generously. Christian giving should come from a loving and grateful heart, not from compulsion or pressure."
+              icon={BookOpen}
+            />
+            <div className="df-verses-grid">
+              {bibleVerses.map((item, index) => (
+                <article className="df-verse-card" key={item.reference}>
+                  <span>{String(index + 1).padStart(2, "0")}</span>
+                  <p>“{item.verse}”</p>
+                  <strong>{item.reference}</strong>
                 </article>
-              );
-            })}
-          </div>
-          <p className="df-reasons-ending">
-            Your support will help us reach more people with the love, hope and
-            message of Jesus Christ.
-          </p>
-        </section>
+              ))}
+            </div>
+          </section>
 
-        <section className="df-contact-strip">
-          <div>
-            <span className="df-eyebrow">INTERNATIONAL PRAYER SUPPORT</span>
-            <h2>We are here to connect with you.</h2>
-            <p>Prayer support contact number – WhatsApp / Phone</p>
-          </div>
-          <div className="df-contact-numbers">
-            {["+918754054789", "+919677486631", "+918124013328", "+918754685724"].map((number) => (
-              <a key={number} href={`https://wa.me/${number.replace("+", "")}`} target="_blank" rel="noreferrer">
-                <MessageCircle size={17} /> {number}
-              </a>
-            ))}
-          </div>
-        </section>
+          <section className="df-donor-information">
+            <SectionHeading
+              eyebrow="PLEASE READ BEFORE GIVING"
+              title="Important Information for Donors"
+              icon={ShieldCheck}
+            />
+            <ol>
+              <li>
+                All donations are completely voluntary and should be given
+                according to one's willingness and ability.
+              </li>
+              <li>
+                No person is required to make a donation to receive prayer,
+                counselling or spiritual support from GOD’S FAMILY MINISTRY.
+              </li>
+              <li>
+                Donations do not guarantee healing, miracles, financial
+                prosperity or any particular spiritual outcome.
+              </li>
+              <li>
+                Please verify the ministry's authorised payment details before
+                transferring money.
+              </li>
+              <li>
+                If you have already made a donation, kindly provide the
+                transaction reference number so that we can identify and
+                acknowledge your contribution.
+              </li>
+              <li>
+                Donation receipts and any applicable tax-related documentation
+                will be issued only in accordance with the ministry's actual
+                procedures and applicable laws. Please contact us to confirm
+                eligibility before making a donation for tax purposes.
+              </li>
+              <li>
+                We are committed to using contributions responsibly for the
+                ministry's activities and charitable purposes, subject to
+                available resources and applicable requirements.
+              </li>
+            </ol>
+          </section>
 
-        <section className="df-bible-section">
-          <SectionHeading
-            eyebrow="GIVING WITH A WILLING HEART"
-            title="Biblical Teaching About Giving"
-            description="The Holy Bible teaches us to give willingly, cheerfully and generously. Christian giving should come from a loving and grateful heart, not from compulsion or pressure."
-            icon={BookOpen}
-          />
-          <div className="df-verses-grid">
-            {bibleVerses.map((item, index) => (
-              <article className="df-verse-card" key={item.reference}>
-                <span>{String(index + 1).padStart(2, "0")}</span>
-                <p>“{item.verse}”</p>
-                <strong>{item.reference}</strong>
-              </article>
-            ))}
-          </div>
-        </section>
+          <section className="df-generosity">
+            <span className="df-generosity-icon">
+              <HeartHandshake size={30} />
+            </span>
+            <span className="df-eyebrow">LOVE · PRAYER · COMPASSION</span>
+            <h2>Your Generosity Can Become a Blessing to Someone</h2>
+            <p>Dear Beloved Friends,</p>
+            <p>
+              Somewhere in the world, a family may be waiting for encouragement.
+              A poor child may be longing for educational support. A lonely
+              widow may be hoping for someone to care. A sick person may be
+              waiting for prayer and comfort. A family in distress may need
+              someone to listen, guide and encourage them.
+            </p>
+            <p>
+              Together, through love, prayer, compassion and generous hearts, we
+              can reach out to such people and remind them that they are not
+              forgotten.
+            </p>
+            <p>
+              Your contribution can become a means of extending kindness,
+              sharing hope and supporting the work of God's Kingdom.
+            </p>
+            <p>
+              We humbly request you to join hands with us in this noble mission.
+              Give cheerfully, pray faithfully and participate willingly
+              according to the blessings and resources God has entrusted to you.
+            </p>
+            <strong>
+              May the Lord bless you and your family with His grace, peace and
+              guidance.
+            </strong>
+          </section>
 
-        <section className="df-form-section" id="donation-application">
-          <DonationFormFields />
-        </section>
+            </div>
 
-        <section className="df-donor-information">
-          <SectionHeading
-            eyebrow="PLEASE READ BEFORE GIVING"
-            title="Important Information for Donors"
-            icon={ShieldCheck}
-          />
-          <ol>
-            <li>All donations are completely voluntary and should be given according to one's willingness and ability.</li>
-            <li>No person is required to make a donation to receive prayer, counselling or spiritual support from GOD’S FAMILY MINISTRY.</li>
-            <li>Donations do not guarantee healing, miracles, financial prosperity or any particular spiritual outcome.</li>
-            <li>Please verify the ministry's authorised payment details before transferring money.</li>
-            <li>If you have already made a donation, kindly provide the transaction reference number so that we can identify and acknowledge your contribution.</li>
-            <li>Donation receipts and any applicable tax-related documentation will be issued only in accordance with the ministry's actual procedures and applicable laws. Please contact us to confirm eligibility before making a donation for tax purposes.</li>
-            <li>We are committed to using contributions responsibly for the ministry's activities and charitable purposes, subject to available resources and applicable requirements.</li>
-          </ol>
-        </section>
+            <div className="df-content-right">
+          <BankDetails />
 
-        <section className="df-generosity">
-          <span className="df-generosity-icon"><HeartHandshake size={30} /></span>
-          <span className="df-eyebrow">LOVE · PRAYER · COMPASSION</span>
-          <h2>Your Generosity Can Become a Blessing to Someone</h2>
-          <p>Dear Beloved Friends,</p>
-          <p>
-            Somewhere in the world, a family may be waiting for encouragement.
-            A poor child may be longing for educational support. A lonely widow
-            may be hoping for someone to care. A sick person may be waiting for
-            prayer and comfort. A family in distress may need someone to listen,
-            guide and encourage them.
-          </p>
-          <p>
-            Together, through love, prayer, compassion and generous hearts, we
-            can reach out to such people and remind them that they are not
-            forgotten.
-          </p>
-          <p>
-            Your contribution can become a means of extending kindness, sharing
-            hope and supporting the work of God's Kingdom.
-          </p>
-          <p>
-            We humbly request you to join hands with us in this noble mission.
-            Give cheerfully, pray faithfully and participate willingly
-            according to the blessings and resources God has entrusted to you.
-          </p>
-          <strong>May the Lord bless you and your family with His grace, peace and guidance.</strong>
-        </section>
-
-        <BankDetails />
-
-        <section className="df-payment-methods">
-          <SectionHeading
-            eyebrow="WAYS TO CONTRIBUTE"
-            title="You Can Send Your Donation / Free Will Offering"
-            icon={Smartphone}
-          />
-          <div className="df-payment-cards">
-            <article>
-              <span><Landmark size={25} /></span>
-              <h3>DD / Cheque / Money Order</h3>
-              <p>Send your donation to the GOD’S FAMILY address mentioned below.</p>
-            </article>
-            <article>
-              <span><Smartphone size={25} /></span>
-              <h3>GPay / PhonePe / Paytm / UPI</h3>
-              <p>Mobile No.: 8754054789 / 9677486631</p>
-              <a href="tel:+918754054789">Contact for payment verification</a>
-            </article>
-          </div>
-        </section>
-
-        <section className="df-ministry-contact">
-          <SectionHeading
-            eyebrow="WE WELCOME YOUR CONNECTION"
-            title="Contact GOD’S FAMILY MINISTRY"
-            icon={MapPin}
-          />
-          <h3>GOD’S FAMILY – THE UNIVERSAL FAMILY</h3>
-          <p className="df-motto-small">Serving God by Serving His People.</p>
-          <p><strong>Founder Cum President: Pastor P. R. Pani</strong></p>
-          <div className="df-contact-details">
-            <div>
-              <MapPin size={22} />
-              <section>
-                <h4>Prayer Tower Address</h4>
+          <section className="df-payment-methods">
+            <SectionHeading
+              eyebrow="WAYS TO CONTRIBUTE"
+              title="You Can Send Your Donation / Free Will Offering"
+              icon={Smartphone}
+            />
+            <div className="df-payment-cards">
+              <article>
+                <span>
+                  <Landmark size={25} />
+                </span>
+                <h3>DD / Cheque / Money Order</h3>
                 <p>
-                  Indira Super Specialty Hospital, Silk Mill,
-                  <br />
-                  Near Millennium Plaza and Rangalaya Hotel,
-                  <br />
-                  Katpadi Road, Vellore – 632007,
-                  <br />
-                  Tamil Nadu, India.
+                  Send your donation to the GOD’S FAMILY address mentioned
+                  below.
                 </p>
-              </section>
+              </article>
+              <article>
+                <span>
+                  <Smartphone size={25} />
+                </span>
+                <h3>GPay / PhonePe / Paytm / UPI</h3>
+                <p>Mobile No.: 8754054789 / 9677486631</p>
+                <a href="tel:+918754054789">Contact for payment verification</a>
+              </article>
             </div>
-            <div>
-              <Smartphone size={22} />
-              <section>
-                <h4>Mobile / WhatsApp</h4>
-                {["+91 8754054789", "+91 9677486631", "+91 8124013328", "+91 8754685724"].map((number) => (
-                  <p key={number}><a href={`tel:${number.replaceAll(" ", "")}`}>{number}</a></p>
-                ))}
-              </section>
+          </section>
+
+          <section className="df-ministry-contact">
+            <SectionHeading
+              eyebrow="WE WELCOME YOUR CONNECTION"
+              title="Contact GOD’S FAMILY MINISTRY"
+              icon={MapPin}
+            />
+            <h3>GOD’S FAMILY – THE UNIVERSAL FAMILY</h3>
+            <p className="df-motto-small">Serving God by Serving His People.</p>
+            <p>
+              <strong>Founder Cum President: Pastor P. R. Pani</strong>
+            </p>
+            <div className="df-contact-details">
+              <div>
+                <MapPin size={22} />
+                <section>
+                  <h4>Prayer Tower Address</h4>
+                  <p>
+                    Indira Super Specialty Hospital, Silk Mill,
+                    <br />
+                    Near Millennium Plaza and Rangalaya Hotel,
+                    <br />
+                    Katpadi Road, Vellore – 632007,
+                    <br />
+                    Tamil Nadu, India.
+                  </p>
+                </section>
+              </div>
+              <div>
+                <Smartphone size={22} />
+                <section>
+                  <h4>Mobile / WhatsApp</h4>
+                  {[
+                    "+91 8754054789",
+                    "+91 9677486631",
+                    "+91 8124013328",
+                    "+91 8754685724",
+                  ].map((number) => (
+                    <p key={number}>
+                      <a href={`tel:${number.replaceAll(" ", "")}`}>{number}</a>
+                    </p>
+                  ))}
+                </section>
+              </div>
+              <div>
+                <Mail size={22} />
+                <section>
+                  <h4>Email</h4>
+                  <p>
+                    <a href="mailto:godsfamily2000@gmail.com">
+                      godsfamily2000@gmail.com
+                    </a>
+                  </p>
+                  <p>
+                    <a href="mailto:godsfamily2001@gmail.com">
+                      godsfamily2001@gmail.com
+                    </a>
+                  </p>
+                </section>
+              </div>
             </div>
-            <div>
-              <Mail size={22} />
-              <section>
-                <h4>Email</h4>
-                <p><a href="mailto:godsfamily2000@gmail.com">godsfamily2000@gmail.com</a></p>
-                <p><a href="mailto:godsfamily2001@gmail.com">godsfamily2001@gmail.com</a></p>
-              </section>
+          </section>
+
             </div>
           </div>
-        </section>
 
-        <section className="df-final-message">
-          <span className="df-eyebrow">OUR MINISTRY MOTTO</span>
-          <h2>WE LOVE, WE CARE, WE SHARE AND WE PRAY FOR THE FAMILIES OF THE WORLD.</h2>
-          <p>“Serving God by Serving His People.”</p>
-          <strong>THANK YOU FOR YOUR LOVE, PRAYERS AND GENEROUS SUPPORT!</strong>
-          <p>May the Almighty God bless you abundantly and make you a blessing to many others.</p>
-          <span className="df-glory">To God Alone Be All the Glory! Amen.</span>
-        </section>
-      </div>
-    </main>
+          <section className="df-final-message">
+            <span className="df-eyebrow">OUR MINISTRY MOTTO</span>
+            <h2>
+              WE LOVE, WE CARE, WE SHARE AND WE PRAY FOR THE FAMILIES OF THE
+              WORLD.
+            </h2>
+            <p>“Serving God by Serving His People.”</p>
+            <strong>
+              THANK YOU FOR YOUR LOVE, PRAYERS AND GENEROUS SUPPORT!
+            </strong>
+            <p>
+              May the Almighty God bless you abundantly and make you a blessing
+              to many others.
+            </p>
+            <span className="df-glory">
+              To God Alone Be All the Glory! Amen.
+            </span>
+          </section>
+        </div>
+      </main>
+    </>
   );
 }

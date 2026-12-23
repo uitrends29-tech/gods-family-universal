@@ -133,77 +133,142 @@ const hopeVerses = [
   },
 ];
 
+
 function ContactUs() {
   return (
     <main className="contact-page">
-
       <SEO
         title="Contact Us | GOD'S FAMILY INDIA"
         description="Contact GOD'S FAMILY INDIA for prayer support, spiritual guidance, counselling, fellowship and ministry enquiries."
         path="/about-us/contact-us"
-         image="/logo.jpg"
+        image="/logo.jpg"
       />
 
-      {/* HERO SECTION */}
+      {/* CONTACT INTRODUCTION AND FORM */}
+      <section className="section contact-top-section">
+        <div className="container contact-top-layout">
 
-      <section className="contact-hero">
-        <div className="container">
-          <span className="contact-eyebrow">
-            GOD’S FAMILY INDIA
-          </span>
+          {/* LEFT: CONTACT INVITATION AND DETAILS */}
+          <aside className="contact-top-intro">
+            <span className="contact-top-badge">
+              GOD'S FAMILY – THE UNIVERSAL FAMILY
+            </span>
 
-          <h1>CONTACT US</h1>
+            <h1>CONTACT US</h1>
 
-          <h2>
-            We Are Here to Pray With You – You Are Not Alone!
-          </h2>
+            <h2>
+              We Are Here to Pray With You – You Are Not Alone!
+            </h2>
 
-          <blockquote>
-            “Call unto me, and I will answer thee, and shew thee
-            great and mighty things, which thou knowest not.”
-            <strong> — Jeremiah 33:3 (KJV)</strong>
-          </blockquote>
-        </div>
-      </section>
+            <blockquote>
+              “Call unto me, and I will answer thee, and shew thee
+              great and mighty things, which thou knowest not.”
+              <strong> — Jeremiah 33:3 (KJV)</strong>
+            </blockquote>
 
-      {/* CONTACT INTRODUCTION */}
+            <div className="contact-invitation">
+              <strong>KINDLY CONTACT US</strong>
 
-      <section className="section contact-intro-section">
-        <div className="container">
+              <p>
+                Are you suffering from sickness, pain, family problems,
+                childlessness, fear, spiritual struggles or difficult
+                circumstances? Are you longing for healing, a Baby
+                Blessing, Children Blessing, deliverance or peace and
+                unity in your family?
+              </p>
 
-          <div className="contact-intro-content">
-            <p>
-              Are you suffering from sickness, pain, family problems,
-              childlessness, fear, spiritual struggles or difficult
-              circumstances? Are you longing for healing, deliverance,
-              a Baby Blessing, Children Blessing or peace and unity
-              in your family?
-            </p>
+              <p>
+                Whatever your situation may be, do not lose hope.
+                GOD'S FAMILY MINISTRY warmly welcomes you. We are here
+                to listen, encourage you and pray with you through
+                personal prayer, telephone prayer, online prayer and
+                fasting prayer programmes.
+              </p>
 
-            <p>
-              Whatever your situation may be, do not lose hope.
-              GOD’S FAMILY MINISTRY warmly welcomes you. We are here
-              to listen, encourage you and pray with you through
-              personal prayer, telephone prayer, online prayer and
-              fasting prayer programmes.
-            </p>
+              <p>
+                You can reach us through phone calls, WhatsApp, email
+                and our website. We also arrange hospital and home
+                visits for sick and bedridden people, subject to
+                availability.
+              </p>
+            </div>
 
-            <p>
-              We receive prayer requests every day through phone
-              calls, WhatsApp, email, Facebook, Instagram and our
-              website. We also arrange hospital and home visits for
-              sick and bedridden people, subject to availability.
-            </p>
+            <div className="contact-info">
+              <div className="contact-info-item">
+                <Phone />
+
+                <div>
+                  <h3>WhatsApp / Phone</h3>
+                  <p>+91 8754054789</p>
+                  <p>+91 9677486631</p>
+                  <p>+91 8124013328</p>
+                  <p>+91 8754685724</p>
+                </div>
+              </div>
+
+              <div className="contact-info-item">
+                <Mail />
+
+                <div>
+                  <h3>Email</h3>
+                  <p>godsfamily2000@gmail.com</p>
+                  <p>godsfamily2001@gmail.com</p>
+                </div>
+              </div>
+
+              <div className="contact-info-item">
+                <Globe />
+
+                <div>
+                  <h3>Website and Social Media</h3>
+                  <p>
+                    You may also contact us through our website,
+                    Facebook and Instagram.
+                  </p>
+                </div>
+              </div>
+
+              <div className="contact-info-item">
+                <MapPin />
+
+                <div>
+                  <h3>Postal and Courier Address</h3>
+                  <p>
+                    GOD'S FAMILY INDIA,
+                    At – Indira Super Speciality Hospital,
+                    Near Silk Mill Bus Stop, Gandhinagar,
+                    Katpadi Road, Vellore,
+                    Tamil Nadu State – 632006.
+                  </p>
+                </div>
+              </div>
+
+              <div className="contact-info-item">
+                <Church />
+
+                <div>
+                  <h3>GOD'S FAMILY MINISTRY</h3>
+                  <p>Serving God by Serving His People</p>
+                  <p>
+                    We Love, We Care, We Share and We Pray
+                    for the Families of the World.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </aside>
+
+          {/* RIGHT: EXISTING CONTACT FORM */}
+          <div className="contact-top-form">
+            <ContactForm />
           </div>
 
         </div>
       </section>
 
       {/* WE PRAY FOR */}
-
       <section className="section contact-prayer-needs-section">
         <div className="container">
-
           <div className="contact-section-heading">
             <span className="contact-eyebrow">
               YOU ARE NOT ALONE
@@ -223,145 +288,38 @@ function ContactUs() {
                 <div className="contact-prayer-need-icon">
                   <Heart size={21} />
                 </div>
-
                 <p>{need}</p>
               </div>
             ))}
           </div>
-
         </div>
       </section>
 
-      {/* GOD'S WORD OUR HOPE */}
-
+      {/* GOD'S WORD – OUR HOPE */}
       <section className="section contact-scripture-section">
         <div className="container">
-
           <div className="contact-section-heading">
             <span className="contact-eyebrow">
               FAITH AND ENCOURAGEMENT
             </span>
-
             <h2>GOD’S WORD – OUR HOPE</h2>
           </div>
 
           <div className="contact-scripture-grid">
             {hopeVerses.map((verse, index) => (
-              <div
-                className="contact-scripture-card"
-                key={index}
-              >
+              <div className="contact-scripture-card" key={index}>
                 <BookOpen size={25} />
-
                 <h3>{verse.reference}</h3>
-
                 <p>“{verse.text}”</p>
               </div>
             ))}
           </div>
-
-        </div>
-      </section>
-
-      {/* CONTACT DETAILS AND FORM */}
-
-      <section className="section contact-form-section">
-        <div className="container contact-grid">
-
-          <div className="contact-info">
-            <span className="contact-eyebrow">
-              PRAYER SUPPORT
-            </span>
-
-            <h2>CONTACT GOD’S FAMILY – PRAYER SUPPORT</h2>
-
-            <p>
-              Dear friend, do not suffer in silence. Share your
-              prayer request with us. Let us pray together, trust
-              in God's grace and seek His guidance for your life
-              and family.
-            </p>
-
-            <div className="contact-info-item">
-              <Phone />
-
-              <div>
-                <h3>WhatsApp / Phone</h3>
-
-                <p>+91 8754054789</p>
-                <p>+91 9677486631</p>
-                <p>+91 8124013328</p>
-                <p>+91 8754685724</p>
-              </div>
-            </div>
-
-            <div className="contact-info-item">
-              <Mail />
-
-              <div>
-                <h3>Email</h3>
-
-                <p>godsfamily2000@gmail.com</p>
-                <p>godsfamily2001@gmail.com</p>
-              </div>
-            </div>
-
-            <div className="contact-info-item">
-              <Globe />
-
-              <div>
-                <h3>Website and Social Media</h3>
-
-                <p>
-                  You may also contact us through our website,
-                  Facebook and Instagram.
-                </p>
-              </div>
-            </div>
-
-            <div className="contact-info-item">
-              <MapPin />
-
-              <div>
-                <h3>Postal and Courier Address</h3>
-
-                <p>
-                  GOD’S FAMILY INDIA,
-                  At – Indira Super Speciality Hospital,
-                  Near Silk Mill Bus Stop, Gandhinagar,
-                  Katpadi Road, Vellore,
-                  Tamil Nadu State – 632006.
-                </p>
-              </div>
-            </div>
-
-            <div className="contact-info-item">
-              <Church />
-
-              <div>
-                <h3>GOD’S FAMILY MINISTRY</h3>
-
-                <p>Serving God by Serving His People</p>
-
-                <p>
-                  We Love, We Care, We Share and We Pray
-                  for the Families of the World.
-                </p>
-              </div>
-            </div>
-
-          </div>
-
-          <ContactForm />
-
         </div>
       </section>
 
       {/* MEDICAL CARE NOTICE */}
-
       <section className="section contact-medical-notice-section">
         <div className="container">
-
           <div className="contact-medical-notice">
             <ShieldCheck size={27} />
 
@@ -383,15 +341,12 @@ function ContactUs() {
               </p>
             </div>
           </div>
-
         </div>
       </section>
 
-      {/* DONATION SECTION - EXISTING PAYMENT DETAILS RETAINED */}
-
+      {/* DONATION INFORMATION */}
       <section className="section contact-donation-section">
         <div className="container">
-
           <div className="contact-section-heading">
             <span className="contact-eyebrow">BE A BLESSING</span>
 
@@ -408,7 +363,6 @@ function ContactUs() {
           </div>
 
           <div className="upi-donation-card">
-
             <div className="upi-card-icon">
               <Smartphone size={30} />
             </div>
@@ -419,7 +373,6 @@ function ContactUs() {
               </span>
 
               <h3>Donate Through UPI</h3>
-
               <p>GPay / PhonePe / Paytm</p>
 
               <div className="upi-number-list">
@@ -434,23 +387,17 @@ function ContactUs() {
                 </a>
               </div>
             </div>
-
           </div>
 
           <div className="donation-section-title">
-            <span className="contact-eyebrow">
-              BANKING DETAILS
-            </span>
-
+            <span className="contact-eyebrow">BANKING DETAILS</span>
             <h2>Direct Bank Transfer</h2>
-
             <p>
               Select the recipient's account for bank transfers.
             </p>
           </div>
 
           <div className="donation-account-grid">
-
             <BankAccountCard
               number="01"
               name="Pranaya Ranjan Pani P"
@@ -464,7 +411,6 @@ function ContactUs() {
               account="20270942294"
               mobile="+919677486631"
             />
-
           </div>
 
           <div className="donation-section-title international-title">
@@ -480,7 +426,6 @@ function ContactUs() {
           </div>
 
           <div className="donation-transfer-grid">
-
             <TransferCard
               name="Pranaya Ranjan Pani"
               mobile="+918754054789"
@@ -491,7 +436,6 @@ function ContactUs() {
               mobile="+919677486631"
               spouse
             />
-
           </div>
 
           <div className="donation-thankyou">
@@ -506,12 +450,11 @@ function ContactUs() {
               you more. Amen.
             </p>
           </div>
-
         </div>
       </section>
-
     </main>
   );
 }
 
 export default ContactUs;
+
