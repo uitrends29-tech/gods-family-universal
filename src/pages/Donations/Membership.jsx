@@ -131,6 +131,8 @@ export default function Membership() {
         title="Become a Member"
         description="Become a member of GOD'S FAMILY INDIA and participate in supporting Christian ministry and compassionate service."
         path="/membership"
+         image="/logo.jpg"
+
       />
       <main className="mem-page">
         {/* HERO */}

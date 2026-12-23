@@ -416,6 +416,7 @@ export default function PrayerRequest() {
         title="Prayer Request"
         description="Share your prayer request with GOD'S FAMILY INDIA - ONLINE PRAYER TOWER INDIA. Our ministry team will stand with you in prayer."
         path="/prayer-request"
+         image="/logo.jpg"
       />
 
       <main className="prayer-request-page">

@@ -141,6 +141,7 @@ function ContactUs() {
         title="Contact Us | GOD'S FAMILY INDIA"
         description="Contact GOD'S FAMILY INDIA for prayer support, spiritual guidance, counselling, fellowship and ministry enquiries."
         path="/about-us/contact-us"
+         image="/logo.jpg"
       />
 
       {/* HERO SECTION */}

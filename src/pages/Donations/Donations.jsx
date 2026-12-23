@@ -256,6 +256,7 @@ export default function Donations() {
         title="Support Our Ministry"
         description="Support GOD'S FAMILY INDIA and its prayer, evangelism and compassion ministries through your voluntary contributions."
         path="/donations"
+         image="/logo.jpg"  
       />
 
       <main className="don-page">
