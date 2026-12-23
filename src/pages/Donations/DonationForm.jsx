@@ -642,7 +642,8 @@ export default function DonationForm() {
               Destitute, Persecuted, Rejected, Neglected, Backward, Downtrodden,
               Poor, Needy, Helpless and Broken-Hearted People and Families of
               The WORLD.
-            </p>
+            </p> <br/>
+            <p className="form-title">KINDLY FILL THIS DONATION FORM</p>
             <div className="df-top-support">
               <span className="df-eyebrow">SUPPORT OUR MINISTRY</span>
               <p>

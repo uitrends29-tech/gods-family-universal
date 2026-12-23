@@ -307,6 +307,8 @@ return (
           Backward, Downtrodden, Poor, Needy, Helpless and
           Broken-Hearted People and Families of The WORLD.
         </p>
+            <p className="form-title">KINDLY FILL THIS MEMBERSHIP FORM</p>
+        
       </aside>
 
       {/* RIGHT SIDE - MEMBERSHIP APPLICATION FORM */}

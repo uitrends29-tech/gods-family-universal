@@ -432,7 +432,6 @@ export default function PrayerRequest() {
         GOD'S FAMILY – THE UNIVERSAL FAMILY
       </span>
 
-      <h2>KINDLY FILL OUT THIS PRAYER REQUEST FORM</h2>
 
       <p>
         Kindly fill out this Prayer Request Form to receive our 24/7 Online
@@ -442,6 +441,7 @@ export default function PrayerRequest() {
         difficult circumstances, the Anointing of the Holy Spirit,
         Miracles, and All Kinds of Heavenly Blessings from the Almighty GOD.
       </p>
+      <h2>KINDLY FILL OUT THIS PRAYER REQUEST FORM</h2>
 
       <div className="prayer-top-note">
         <HandHeart size={25} />

@@ -1,4 +1,3 @@
-
 import {
   Mail,
   Phone,
@@ -78,18 +77,13 @@ function TransferCard({ name, mobile, spouse = false }) {
       <span className="donation-card-label">TRANSFER RECIPIENT</span>
       <h3>{name}</h3>
 
-      {spouse && (
-        <p className="transfer-relation">
-          W/O - Pranaya Ranjan Pani
-        </p>
-      )}
+      {spouse && <p className="transfer-relation">W/O - Pranaya Ranjan Pani</p>}
 
       <div className="transfer-address">
         <MapPin size={18} />
         <p>
-          No. 18, 3rd Main Road, Bharathinagar, 3rd Cross,
-          Dharapadavedu, Katpadi, Vellore - 632007,
-          Tamil Nadu State, India.
+          No. 18, 3rd Main Road, Bharathinagar, 3rd Cross, Dharapadavedu,
+          Katpadi, Vellore - 632007, Tamil Nadu State, India.
         </p>
       </div>
 
@@ -133,7 +127,6 @@ const hopeVerses = [
   },
 ];
 
-
 function ContactUs() {
   return (
     <main className="contact-page">
@@ -147,7 +140,6 @@ function ContactUs() {
       {/* CONTACT INTRODUCTION AND FORM */}
       <section className="section contact-top-section">
         <div className="container contact-top-layout">
-
           {/* LEFT: CONTACT INVITATION AND DETAILS */}
           <aside className="contact-top-intro">
             <span className="contact-top-badge">
@@ -156,13 +148,11 @@ function ContactUs() {
 
             <h1>CONTACT US</h1>
 
-            <h2>
-              We Are Here to Pray With You – You Are Not Alone!
-            </h2>
+            <h2>We Are Here to Pray With You – You Are Not Alone!</h2>
 
             <blockquote>
-              “Call unto me, and I will answer thee, and shew thee
-              great and mighty things, which thou knowest not.”
+              “Call unto me, and I will answer thee, and shew thee great and
+              mighty things, which thou knowest not.”
               <strong> — Jeremiah 33:3 (KJV)</strong>
             </blockquote>
 
@@ -172,25 +162,24 @@ function ContactUs() {
               <p>
                 Are you suffering from sickness, pain, family problems,
                 childlessness, fear, spiritual struggles or difficult
-                circumstances? Are you longing for healing, a Baby
-                Blessing, Children Blessing, deliverance or peace and
-                unity in your family?
+                circumstances? Are you longing for healing, a Baby Blessing,
+                Children Blessing, deliverance or peace and unity in your
+                family?
               </p>
 
               <p>
-                Whatever your situation may be, do not lose hope.
-                GOD'S FAMILY MINISTRY warmly welcomes you. We are here
-                to listen, encourage you and pray with you through
-                personal prayer, telephone prayer, online prayer and
-                fasting prayer programmes.
+                Whatever your situation may be, do not lose hope. GOD'S FAMILY
+                MINISTRY warmly welcomes you. We are here to listen, encourage
+                you and pray with you through personal prayer, telephone prayer,
+                online prayer and fasting prayer programmes.
               </p>
 
               <p>
-                You can reach us through phone calls, WhatsApp, email
-                and our website. We also arrange hospital and home
-                visits for sick and bedridden people, subject to
-                availability.
+                You can reach us through phone calls, WhatsApp, email and our
+                website. We also arrange hospital and home visits for sick and
+                bedridden people, subject to availability.
               </p>
+              <p className="form-title">KINDLY FILL THIS CONTACT FORM</p>
             </div>
 
             <div className="contact-info">
@@ -222,8 +211,8 @@ function ContactUs() {
                 <div>
                   <h3>Website and Social Media</h3>
                   <p>
-                    You may also contact us through our website,
-                    Facebook and Instagram.
+                    You may also contact us through our website, Facebook and
+                    Instagram.
                   </p>
                 </div>
               </div>
@@ -234,10 +223,8 @@ function ContactUs() {
                 <div>
                   <h3>Postal and Courier Address</h3>
                   <p>
-                    GOD'S FAMILY INDIA,
-                    At – Indira Super Speciality Hospital,
-                    Near Silk Mill Bus Stop, Gandhinagar,
-                    Katpadi Road, Vellore,
+                    GOD'S FAMILY INDIA, At – Indira Super Speciality Hospital,
+                    Near Silk Mill Bus Stop, Gandhinagar, Katpadi Road, Vellore,
                     Tamil Nadu State – 632006.
                   </p>
                 </div>
@@ -250,8 +237,8 @@ function ContactUs() {
                   <h3>GOD'S FAMILY MINISTRY</h3>
                   <p>Serving God by Serving His People</p>
                   <p>
-                    We Love, We Care, We Share and We Pray
-                    for the Families of the World.
+                    We Love, We Care, We Share and We Pray for the Families of
+                    the World.
                   </p>
                 </div>
               </div>
@@ -262,7 +249,6 @@ function ContactUs() {
           <div className="contact-top-form">
             <ContactForm />
           </div>
-
         </div>
       </section>
 
@@ -270,15 +256,13 @@ function ContactUs() {
       <section className="section contact-prayer-needs-section">
         <div className="container">
           <div className="contact-section-heading">
-            <span className="contact-eyebrow">
-              YOU ARE NOT ALONE
-            </span>
+            <span className="contact-eyebrow">YOU ARE NOT ALONE</span>
 
             <h2>WE PRAY FOR</h2>
 
             <p>
-              Whatever your need or situation, we are ready to
-              stand with you in prayer and faith.
+              Whatever your need or situation, we are ready to stand with you in
+              prayer and faith.
             </p>
           </div>
 
@@ -299,9 +283,7 @@ function ContactUs() {
       <section className="section contact-scripture-section">
         <div className="container">
           <div className="contact-section-heading">
-            <span className="contact-eyebrow">
-              FAITH AND ENCOURAGEMENT
-            </span>
+            <span className="contact-eyebrow">FAITH AND ENCOURAGEMENT</span>
             <h2>GOD’S WORD – OUR HOPE</h2>
           </div>
 
@@ -327,17 +309,15 @@ function ContactUs() {
               <h3>Important Health Advisory</h3>
 
               <p>
-                Prayer support is not a substitute for medical
-                treatment or emergency care. Please continue
-                appropriate medical care and seek urgent
-                professional help when needed.
+                Prayer support is not a substitute for medical treatment or
+                emergency care. Please continue appropriate medical care and
+                seek urgent professional help when needed.
               </p>
 
               <p>
-                As Jesus Christ said in Matthew 9:12 (KJV):
-                “But when Jesus heard that, he said unto them,
-                They that be whole need not a physician,
-                but they that are sick.”
+                As Jesus Christ said in Matthew 9:12 (KJV): “But when Jesus
+                heard that, he said unto them, They that be whole need not a
+                physician, but they that are sick.”
               </p>
             </div>
           </div>
@@ -353,11 +333,10 @@ function ContactUs() {
             <h2>Support God's Family Ministry</h2>
 
             <p>
-              We humbly request your generous prayers and financial
-              support for GOD'S FAMILY MINISTRY. Your cheerful
-              donations help us spread the Gospel of Jesus Christ,
-              support poor and needy families, care for vulnerable
-              people, and extend God's love and compassion to the
+              We humbly request your generous prayers and financial support for
+              GOD'S FAMILY MINISTRY. Your cheerful donations help us spread the
+              Gospel of Jesus Christ, support poor and needy families, care for
+              vulnerable people, and extend God's love and compassion to the
               suffering.
             </p>
           </div>
@@ -368,9 +347,7 @@ function ContactUs() {
             </div>
 
             <div className="upi-card-content">
-              <span className="donation-card-label">
-                QUICK DONATION
-              </span>
+              <span className="donation-card-label">QUICK DONATION</span>
 
               <h3>Donate Through UPI</h3>
               <p>GPay / PhonePe / Paytm</p>
@@ -392,9 +369,7 @@ function ContactUs() {
           <div className="donation-section-title">
             <span className="contact-eyebrow">BANKING DETAILS</span>
             <h2>Direct Bank Transfer</h2>
-            <p>
-              Select the recipient's account for bank transfers.
-            </p>
+            <p>Select the recipient's account for bank transfers.</p>
           </div>
 
           <div className="donation-account-grid">
@@ -414,22 +389,15 @@ function ContactUs() {
           </div>
 
           <div className="donation-section-title international-title">
-            <span className="contact-eyebrow">
-              INTERNATIONAL DONATIONS
-            </span>
+            <span className="contact-eyebrow">INTERNATIONAL DONATIONS</span>
 
             <h2>Western Union & MoneyGram</h2>
 
-            <p>
-              Recipient details for international money transfers.
-            </p>
+            <p>Recipient details for international money transfers.</p>
           </div>
 
           <div className="donation-transfer-grid">
-            <TransferCard
-              name="Pranaya Ranjan Pani"
-              mobile="+918754054789"
-            />
+            <TransferCard name="Pranaya Ranjan Pani" mobile="+918754054789" />
 
             <TransferCard
               name="Christadasi Pani"
@@ -441,13 +409,10 @@ function ContactUs() {
           <div className="donation-thankyou">
             <HeartHandshake size={34} />
 
-            <h3>
-              Thank You for Your Love, Prayers and Generous Support!
-            </h3>
+            <h3>Thank You for Your Love, Prayers and Generous Support!</h3>
 
             <p>
-              May the Almighty GOD be with you always and bless
-              you more. Amen.
+              May the Almighty GOD be with you always and bless you more. Amen.
             </p>
           </div>
         </div>
@@ -457,4 +422,3 @@ function ContactUs() {
 }
 
 export default ContactUs;
-

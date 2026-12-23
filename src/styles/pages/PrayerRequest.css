@@ -1157,9 +1157,10 @@
 .prayer-top-intro h2 {
   margin: 17px 0;
   color: #ffffff;
-  font-family: "Playfair Display", Georgia, serif;
-  font-size: clamp(25px, 3vw, 34px);
+  /* font-family: "Playfair Display", Georgia, serif; */
+  font-size: clamp(20px, 3vw, 34px);
   line-height: 1.35;
+  text-align: center;
 }
 
 .prayer-top-intro > p {
@@ -1266,8 +1267,7 @@
   }
 
   /* Hide introductory headings on mobile */
-  .prayer-top-intro > .prayer-section-eyebrow,
-  .prayer-top-intro h2 {
+  .prayer-top-intro > .prayer-section-eyebrow {
     display: none !important;
   }
 

@@ -1117,6 +1117,15 @@
   padding-bottom: 22px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.17);
 }
+.contact-invitation {
+   .form-title{
+        text-align: center;
+        font-size: 20px;
+        font-weight: 700;
+    }
+}
+
+
 
 .contact-invitation > strong {
   display: block;
@@ -1125,6 +1134,8 @@
   font-size: 16px;
   font-weight: 800;
   letter-spacing: 0.6px;
+  text-align: center;
+
 }
 
 .contact-invitation p {
