@@ -1,4 +1,3 @@
-
 import {
   ArrowRight,
   BookOpen,
@@ -14,6 +13,8 @@ import {
   Users,
 } from "lucide-react";
 import "../../styles/pages/evangelism/baptism-page.css";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const whatsappNumbers = [
   "918754054789",
@@ -114,8 +115,8 @@ function BaptismContactLinks({ message }) {
           rel="noreferrer"
           key={number}
         >
-          <MessageCircle size={16} />
-          +{number.slice(0, 2)} {number.slice(2, 6)} {number.slice(6)}
+          <MessageCircle size={16} />+{number.slice(0, 2)} {number.slice(2, 6)}{" "}
+          {number.slice(6)}
         </a>
       ))}
     </div>
@@ -142,7 +143,8 @@ export default function Baptism() {
           <h1>BAPTISM</h1>
 
           <p className="baptism-hero-subtitle">
-            Baptism in the Name of the Father, and of the Son, and of the Holy Ghost
+            Baptism in the Name of the Father, and of the Son, and of the Holy
+            Ghost
           </p>
 
           <div className="baptism-hero-verse">
@@ -302,7 +304,7 @@ export default function Baptism() {
               key={item}
               href={whatsappLink(
                 whatsappNumbers[0],
-                `Hello GOD'S FAMILY, I would like to ${item.toLowerCase()}. Please guide me.`
+                `Hello GOD'S FAMILY, I would like to ${item.toLowerCase()}. Please guide me.`,
               )}
               target="_blank"
               rel="noreferrer"
@@ -433,8 +435,8 @@ export default function Baptism() {
 
           <p>
             GOD’S FAMILY is committed to sharing the Gospel, guiding new
-            believers, encouraging spiritual growth and reaching individuals
-            and families with the love of Jesus Christ.
+            believers, encouraging spiritual growth and reaching individuals and
+            families with the love of Jesus Christ.
           </p>
 
           <p>
@@ -456,6 +458,11 @@ export default function Baptism() {
         </div>
       </section>
 
+      <VideoContainer
+        title="Ministry Videos"
+        categories={[requestedVideos.baptism]}
+        columns={3}
+      />
       {/* MOTTO AND CLOSING */}
       <section className="baptism-closing">
         <Sparkles size={25} />

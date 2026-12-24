@@ -1,4 +1,3 @@
-
 import {
   ArrowRight,
   BookOpen,
@@ -24,6 +23,8 @@ import { Link } from "react-router-dom";
 import "../../styles/pages/multiple-ministries/social-media-ministry-page.css";
 import YouTubeMedia from "../../components/common/YouTubeMedia";
 import youtubeVideoCategories from "../../data/youtubeVideos";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const whatsappNumbers = [
   "918754054789",
@@ -54,7 +55,7 @@ const digitalActivities = [
   {
     number: "02",
     title: "Facebook Ministry",
-    icon: Share2 ,
+    icon: Share2,
     description:
       "We use Facebook to share Bible verses, Gospel messages, Christian articles, prayer requests, ministry updates, testimonies and spiritual encouragement with friends and followers.",
   },
@@ -109,7 +110,8 @@ const youtubeChannels = [
   {
     number: "03",
     name: "ONLINE PRAYER TOWER INDIA",
-    description: "Prayer programmes, Bible-based prayers and spiritual fellowship.",
+    description:
+      "Prayer programmes, Bible-based prayers and spiritual fellowship.",
   },
   {
     number: "04",
@@ -176,7 +178,9 @@ function PrayerContactBand({ light = false }) {
           <div>
             <span className="social-eyebrow">WE ARE HERE TO PRAY WITH YOU</span>
             <h2>24/7 Healing Prayer Contact</h2>
-            <p>Connect with us through WhatsApp for prayer and encouragement.</p>
+            <p>
+              Connect with us through WhatsApp for prayer and encouragement.
+            </p>
           </div>
         </div>
 
@@ -189,8 +193,8 @@ function PrayerContactBand({ light = false }) {
               rel="noreferrer"
               className="social-prayer-number"
             >
-              <MessageCircle size={16} />
-              +{number.replace(/^(\d{2})(\d{4})(\d{6})$/, "$1 $2 $3")}
+              <MessageCircle size={16} />+
+              {number.replace(/^(\d{2})(\d{4})(\d{6})$/, "$1 $2 $3")}
               <ArrowRight size={15} />
             </a>
           ))}
@@ -284,10 +288,7 @@ export default function SocialMediaMinistry() {
       </section>
 
       {/* Introduction */}
-      <section
-        className="social-introduction"
-        id="social-introduction"
-      >
+      <section className="social-introduction" id="social-introduction">
         <div className="social-intro-aside">
           <span className="social-intro-number">01</span>
           <span className="social-eyebrow">OUR DIGITAL CALLING</span>
@@ -301,12 +302,12 @@ export default function SocialMediaMinistry() {
 
         <div className="social-intro-content">
           <p>
-            The Social Media Ministry of GOD’S FAMILY – The universal Family
-            is dedicated to proclaiming the Gospel of our Lord Jesus Christ
-            through various digital and social media platforms. Our heartfelt
-            desire is to use modern technology as a powerful means of sharing
-            God’s Word, spreading the message of salvation and reaching people
-            and families throughout the world.
+            The Social Media Ministry of GOD’S FAMILY – The universal Family is
+            dedicated to proclaiming the Gospel of our Lord Jesus Christ through
+            various digital and social media platforms. Our heartfelt desire is
+            to use modern technology as a powerful means of sharing God’s Word,
+            spreading the message of salvation and reaching people and families
+            throughout the world.
           </p>
           <p>
             Today, millions of people use the internet and social media every
@@ -320,13 +321,13 @@ export default function SocialMediaMinistry() {
             God’s glory, can become a valuable instrument for evangelism.
             Through our digital ministry, we desire to reach those who are
             unable to attend church services, those who are searching for
-            spiritual guidance, and those who need encouragement, prayer and
-            the message of God’s love.
+            spiritual guidance, and those who need encouragement, prayer and the
+            message of God’s love.
           </p>
           <p>
             Our mission is to make the Word of God accessible to people
-            everywhere and to proclaim the saving grace of Jesus Christ
-            through every suitable digital opportunity.
+            everywhere and to proclaim the saving grace of Jesus Christ through
+            every suitable digital opportunity.
           </p>
         </div>
       </section>
@@ -400,9 +401,9 @@ export default function SocialMediaMinistry() {
           <span className="social-eyebrow">CONNECT WITH OUR CONTENT</span>
           <h2>Our Official YouTube Channels</h2>
           <p>
-            We warmly invite you to visit our YouTube channels, subscribe,
-            like, comment and share the videos with your family members,
-            friends and others who may be blessed by the Word of God.
+            We warmly invite you to visit our YouTube channels, subscribe, like,
+            comment and share the videos with your family members, friends and
+            others who may be blessed by the Word of God.
           </p>
         </div>
 
@@ -463,10 +464,14 @@ export default function SocialMediaMinistry() {
       <section className="social-messenger">
         <div className="social-messenger-symbol">
           <Share2 size={43} />
-          <span><Heart size={17} fill="currentColor" /></span>
+          <span>
+            <Heart size={17} fill="currentColor" />
+          </span>
         </div>
         <div className="social-messenger-content">
-          <span className="social-eyebrow">YOUR MESSAGE CAN MAKE A DIFFERENCE</span>
+          <span className="social-eyebrow">
+            YOUR MESSAGE CAN MAKE A DIFFERENCE
+          </span>
           <h2>Be a Digital Gospel Messenger</h2>
           <p className="social-messenger-greeting">
             Dear brothers and sisters in Christ,
@@ -483,8 +488,8 @@ export default function SocialMediaMinistry() {
             video may introduce someone to the saving love of Jesus Christ.
           </p>
           <p>
-            Therefore, we warmly encourage you to become a digital messenger
-            of God’s Word.
+            Therefore, we warmly encourage you to become a digital messenger of
+            God’s Word.
           </p>
 
           <h3>You can participate by:</h3>
@@ -517,15 +522,15 @@ export default function SocialMediaMinistry() {
             requires time, dedication, technology and financial resources.
           </p>
           <p>
-            Your voluntary support can help us prepare Christian videos,
-            create Gospel messages, develop digital resources and reach more
-            people through online platforms.
+            Your voluntary support can help us prepare Christian videos, create
+            Gospel messages, develop digital resources and reach more people
+            through online platforms.
           </p>
           <p>
-            If God places this ministry in your heart, we humbly request you
-            to support GOD’S FAMILY MINISTRY through your prayers,
-            encouragement, participation and cheerful financial contributions
-            according to your willingness and ability.
+            If God places this ministry in your heart, we humbly request you to
+            support GOD’S FAMILY MINISTRY through your prayers, encouragement,
+            participation and cheerful financial contributions according to your
+            willingness and ability.
           </p>
           <p>
             Your support can help us continue sharing the Word of God and
@@ -542,6 +547,11 @@ export default function SocialMediaMinistry() {
         </div>
       </section>
 
+      <VideoContainer
+        title="Social Media Ministries – Videos"
+        categories={[requestedVideos.socialMediaMinistries]}
+        columns={3}
+      />
       {/* Closing */}
       <section className="social-closing">
         <div className="social-closing-icon">
@@ -559,17 +569,17 @@ export default function SocialMediaMinistry() {
           <span />
         </div>
         <p className="social-closing-blessing">
-          May every video become a message of hope, every Bible verse become
-          a light to someone’s path, every testimony strengthen someone’s
-          faith, and every digital platform become an instrument for the
-          glory of our Almighty God.
+          May every video become a message of hope, every Bible verse become a
+          light to someone’s path, every testimony strengthen someone’s faith,
+          and every digital platform become an instrument for the glory of our
+          Almighty God.
         </p>
         <h3>GOD’S FAMILY – The universal Family</h3>
         <p className="social-closing-tagline">
-          Using Digital Media to Share God’s Word, Spread His Love and
-          Proclaim the Salvation of Jesus Christ.
+          Using Digital Media to Share God’s Word, Spread His Love and Proclaim
+          the Salvation of Jesus Christ.
         </p>
-       <YouTubeMedia
+        <YouTubeMedia
           categories={youtubeVideoCategories}
           title="Watch Our Shorts"
           type="shorts"
@@ -577,7 +587,6 @@ export default function SocialMediaMinistry() {
           columns={3}
         />
       </section>
-
     </main>
   );
 }

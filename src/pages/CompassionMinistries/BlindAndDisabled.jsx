@@ -21,6 +21,8 @@ import {
 import "../../styles/pages/compassion-ministries/blind-and-disabled-page.css";
 import BlindPeopleImages from "../Gallery/BlindPeopleImages";
 import SEO from "../../components/common/SEO";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const whatsappNumbers = [
   { display: "+91 8754054789", number: "918754054789" },
@@ -563,6 +565,12 @@ export default function BlindAndDisabled() {
             </div>
           </div>
         </section>
+
+        <VideoContainer
+          title="Blind and Disabled – Compassion Ministry Videos"
+          categories={[requestedVideos.blindAndDisabled]}
+          columns={3}
+        />
 
         {/* CLOSING */}
         <section className="blind-closing">

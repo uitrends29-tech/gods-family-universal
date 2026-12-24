@@ -11,6 +11,8 @@ import {
   ArrowRight,
 } from "lucide-react";
 import "../../styles/pages/mission-statement.css";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const phoneNumbers = [
   "+918754054789",
@@ -159,7 +161,9 @@ function MissionStatement() {
 
           <div className="ms-compassion-text">
             <span className="ms-small-label">OUR MISSION STATEMENT</span>
-            <h3>Love one another. Pray for one another. Care for one another.</h3>
+            <h3>
+              Love one another. Pray for one another. Care for one another.
+            </h3>
             <p>
               Our mission is to express GOD’S LOVE, CARE AND COMPASSION to each
               and every individual person and family of the world. We believe
@@ -181,7 +185,9 @@ function MissionStatement() {
           <div className="ms-universal-icon">
             <Globe size={32} />
           </div>
-          <span className="ms-small-label">ONE WORLD • ONE UNIVERSAL FAMILY</span>
+          <span className="ms-small-label">
+            ONE WORLD • ONE UNIVERSAL FAMILY
+          </span>
           <h2>The World Is a Universal Family</h2>
           <p>
             The Almighty GOD is the Creator, Master, Father, Savior, Redeemer,
@@ -208,9 +214,9 @@ function MissionStatement() {
             <div>
               <h3>ALL MANKIND ARE HIS CREATION AND HIS CHILDREN</h3>
               <p>
-                All are equal before HIM and there is no any different in
-                Caste, Creed, Colour and Religion in HIS sight, for GOD created
-                all human being in HIS own image and likeness.
+                All are equal before HIM and there is no any different in Caste,
+                Creed, Colour and Religion in HIS sight, for GOD created all
+                human being in HIS own image and likeness.
               </p>
             </div>
           </div>
@@ -244,9 +250,9 @@ function MissionStatement() {
           </span>
           <h2>God’s Word Teaches Us to Love One Another</h2>
           <p>
-            Our mission is founded upon the Holy Bible. These scriptures
-            remind us of God's love and our responsibility to love, care for
-            and show compassion to one another.
+            Our mission is founded upon the Holy Bible. These scriptures remind
+            us of God's love and our responsibility to love, care for and show
+            compassion to one another.
           </p>
         </div>
 
@@ -276,8 +282,8 @@ function MissionStatement() {
           </span>
           <h2>24/7 Hours Online Healing Prayer Support</h2>
           <p>
-            Contact GOD’S FAMILY PRAYER TOWER, Vellore, Tamilnadu State of
-            India and receive DIVINE HEALING, DELIVERANCE, ANOINTING, PROPHESY,
+            Contact GOD’S FAMILY PRAYER TOWER, Vellore, Tamilnadu State of India
+            and receive DIVINE HEALING, DELIVERANCE, ANOINTING, PROPHESY,
             MIRACLE, DIVINE COMFORT IN SOUL AND HEAVENLY BLESSINGS!
           </p>
         </div>
@@ -303,7 +309,9 @@ function MissionStatement() {
         </div>
 
         <div className="ms-youtube-content">
-          <span className="ms-small-label">STAY CONNECTED WITH OUR MINISTRY</span>
+          <span className="ms-small-label">
+            STAY CONNECTED WITH OUR MINISTRY
+          </span>
           <h2>Kindly Go Through Our YouTube Channels</h2>
           <p>
             Subscribe, like and share our YouTube channels and stay connected
@@ -327,12 +335,19 @@ function MissionStatement() {
         </div>
       </section>
 
+      <VideoContainer
+        title="Ministry Videos"
+        categories={[requestedVideos.missionStatement]}
+        columns={3}
+      />
       {/* FOUNDER */}
       <section className="ms-founder-section">
         <div className="ms-founder-symbol">
           <Cross size={34} />
         </div>
-        <span className="ms-small-label">SERVING GOD BY SERVING HIS PEOPLE</span>
+        <span className="ms-small-label">
+          SERVING GOD BY SERVING HIS PEOPLE
+        </span>
         <h2>Pastor P. R. Pani</h2>
         <p>Founder and President</p>
         <h3>GOD’S FAMILY – The universal Family</h3>

@@ -1,4 +1,3 @@
-
 import {
   BookOpen,
   Cross,
@@ -17,6 +16,8 @@ import {
 } from "lucide-react";
 
 import "../../styles/pages/our-goal.css";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const phoneNumbers = [
   "+918754054789",
@@ -157,7 +158,6 @@ function PrayerContactPanel({ type, title, description }) {
 function OurGoal() {
   return (
     <main className="our-goal-page">
-
       {/* HERO */}
       <section className="og-hero">
         <div className="og-hero-overlay" />
@@ -170,8 +170,8 @@ function OurGoal() {
           <h1>Our Goal</h1>
 
           <p>
-            To Proclaim GOD’S TRUTH and the Salvation of Jesus Christ
-            throughout the world.
+            To Proclaim GOD’S TRUTH and the Salvation of Jesus Christ throughout
+            the world.
           </p>
 
           <div className="og-hero-tag">
@@ -189,9 +189,7 @@ function OurGoal() {
             <span>OUR GOAL</span>
             <strong>FOR THE WORLD</strong>
           </div>
-          <div className="og-intro-side-text">
-            GOD'S FAMILY MINISTRY
-          </div>
+          <div className="og-intro-side-text">GOD'S FAMILY MINISTRY</div>
         </div>
 
         <div className="og-intro-content">
@@ -200,15 +198,12 @@ function OurGoal() {
             OUR PRIMARY GOAL
           </span>
 
-          <h2>
-            Proclaiming God's Truth, Love and Salvation to Every Family
-          </h2>
+          <h2>Proclaiming God's Truth, Love and Salvation to Every Family</h2>
 
           <p>
             The primary goal of GOD’S FAMILY MINISTRY is to proclaim the Truth,
-            Power, Glory, Holiness, Righteousness, Love, Care and Compassion
-            of Almighty God to every individual and family throughout the
-            world.
+            Power, Glory, Holiness, Righteousness, Love, Care and Compassion of
+            Almighty God to every individual and family throughout the world.
           </p>
 
           <p>
@@ -220,8 +215,8 @@ function OurGoal() {
           <p>
             Our goal is to help people understand the difference between
             darkness and light, unrighteousness and righteousness, hatred and
-            love, despair and hope, and spiritual bondage and the freedom
-            that comes through Christ.
+            love, despair and hope, and spiritual bondage and the freedom that
+            comes through Christ.
           </p>
         </div>
       </section>
@@ -259,9 +254,7 @@ function OurGoal() {
                 </div>
 
                 <div className="og-goal-content">
-                  <span className="og-goal-kicker">
-                    GOAL {goal.number}
-                  </span>
+                  <span className="og-goal-kicker">GOAL {goal.number}</span>
 
                   <h3>{goal.title}</h3>
 
@@ -295,13 +288,13 @@ function OurGoal() {
 
           <p>
             Our ultimate goal is to glorify Almighty God through prayer,
-            evangelism, spiritual service, love, compassion and the
-            proclamation of everlasting salvation through Jesus Christ.
+            evangelism, spiritual service, love, compassion and the proclamation
+            of everlasting salvation through Jesus Christ.
           </p>
 
           <div className="og-ultimate-highlight">
-            May every individual and family come to know the love of God,
-            walk in His truth and become a blessing to others.
+            May every individual and family come to know the love of God, walk
+            in His truth and become a blessing to others.
           </div>
 
           <div className="og-ultimate-divider">
@@ -357,8 +350,8 @@ function OurGoal() {
             <h2>Holy Bible Verses – Our Goal</h2>
 
             <p>
-              These Bible verses reflect our commitment to proclaim God's
-              truth, salvation and the hope found in Jesus Christ.
+              These Bible verses reflect our commitment to proclaim God's truth,
+              salvation and the hope found in Jesus Christ.
             </p>
           </div>
 
@@ -407,20 +400,20 @@ function OurGoal() {
           <h3>Dear Friends,</h3>
 
           <p>
-            The work of sharing God's Word, praying for suffering families
-            and serving the needy requires commitment, dedication, prayer
-            and financial resources.
+            The work of sharing God's Word, praying for suffering families and
+            serving the needy requires commitment, dedication, prayer and
+            financial resources.
           </p>
 
           <p>
-            We lovingly invite you to join hands with GOD’S FAMILY MINISTRY
-            as a prayer partner, volunteer, member or financial supporter.
+            We lovingly invite you to join hands with GOD’S FAMILY MINISTRY as a
+            prayer partner, volunteer, member or financial supporter.
           </p>
 
           <p>
-            Your voluntary donations will help us extend our outreach,
-            conduct prayer and evangelistic programmes, support charitable
-            activities and reach more people with the message of God's love.
+            Your voluntary donations will help us extend our outreach, conduct
+            prayer and evangelistic programmes, support charitable activities
+            and reach more people with the message of God's love.
           </p>
 
           <div className="og-support-points">
@@ -446,6 +439,11 @@ function OurGoal() {
           </div>
         </div>
       </section>
+      <VideoContainer
+        title="Ministry Videos"
+        categories={[requestedVideos.goal]}
+        columns={3}
+      />
 
       {/* FOUNDER */}
       <section className="og-founder-section">
@@ -453,9 +451,7 @@ function OurGoal() {
           <Cross size={32} />
         </div>
 
-        <span className="og-section-label">
-          GOD'S FAMILY MINISTRY
-        </span>
+        <span className="og-section-label">GOD'S FAMILY MINISTRY</span>
 
         <h2>Pastor P. R. Pani</h2>
 
@@ -465,7 +461,6 @@ function OurGoal() {
 
         <div className="og-founder-line" />
       </section>
-
     </main>
   );
 }

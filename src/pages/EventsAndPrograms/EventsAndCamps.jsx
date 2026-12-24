@@ -1,4 +1,3 @@
-
 import React from "react";
 import {
   CalendarDays,
@@ -27,6 +26,8 @@ import {
 
 import "../../styles/pages/events-and-programs/events-and-camps-page.css";
 import CombinedMinistryImages from "../Gallery/CombinedMinistryImages";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const contacts = [
   { number: "918754054789", display: "+91 8754054789" },
@@ -62,8 +63,7 @@ const programmes = [
       "Fasting and prayer are important spiritual disciplines that help believers devote themselves to seeking God with humility and sincerity.",
     detail:
       "We encourage fasting prayer programmes for spiritual renewal, repentance, guidance, family concerns, evangelism, the Church and the needs of suffering humanity.",
-    note:
-      "Our fasting programmes are conducted with an emphasis on prayer, biblical teaching and sincere devotion to God. Participants should consider their individual health circumstances and seek appropriate medical advice when necessary.",
+    note: "Our fasting programmes are conducted with an emphasis on prayer, biblical teaching and sincere devotion to God. Participants should consider their individual health circumstances and seek appropriate medical advice when necessary.",
   },
   {
     number: "04",
@@ -126,8 +126,7 @@ const programmes = [
       "Churches, pastors, missionaries and evangelists.",
       "Peace among communities and nations.",
     ],
-    note:
-      "These programmes offer prayer and spiritual encouragement. They do not replace medical treatment, professional counselling or other necessary assistance.",
+    note: "These programmes offer prayer and spiritual encouragement. They do not replace medical treatment, professional counselling or other necessary assistance.",
   },
   {
     number: "08",
@@ -301,15 +300,15 @@ function EventsAndCamps() {
 
             <p className="ec-hero-intro">
               Come together in faith, encourage one another and grow in the
-              knowledge of God's Word through meaningful Christian meetings
-              and programmes.
+              knowledge of God's Word through meaningful Christian meetings and
+              programmes.
             </p>
 
             <div className="ec-hero-verse">
               <Quote size={27} />
               <p>
-                “For where two or three are gathered together in my name,
-                there am I in the midst of them.”
+                “For where two or three are gathered together in my name, there
+                am I in the midst of them.”
               </p>
               <strong>MATTHEW 18:20 (KJV)</strong>
             </div>
@@ -367,8 +366,8 @@ function EventsAndCamps() {
               <span> STRENGTHEN FAITH</span>
             </h2>
             <p>
-              Different opportunities to pray, learn, worship and grow
-              together in Christ.
+              Different opportunities to pray, learn, worship and grow together
+              in Christ.
             </p>
             <div className="ec-intro-decoration">
               <span />
@@ -397,7 +396,9 @@ function EventsAndCamps() {
       <section className="ec-programmes-section ec-section-space">
         <div className="ec-container">
           <div className="ec-section-heading">
-            <span className="ec-section-label">OUR MEETINGS AND ACTIVITIES</span>
+            <span className="ec-section-label">
+              OUR MEETINGS AND ACTIVITIES
+            </span>
             <h2>TWELVE WAYS TO GATHER IN FAITH</h2>
             <p>
               Each programme provides an opportunity for prayer, learning,
@@ -411,9 +412,7 @@ function EventsAndCamps() {
 
               return (
                 <article className="ec-programme-card" key={programme.number}>
-                  <div className="ec-programme-number">
-                    {programme.number}
-                  </div>
+                  <div className="ec-programme-number">{programme.number}</div>
 
                   <div className="ec-programme-icon">
                     <Icon size={29} strokeWidth={1.5} />
@@ -425,9 +424,7 @@ function EventsAndCamps() {
 
                     {programme.detail && <p>{programme.detail}</p>}
 
-                    {programme.listTitle && (
-                      <h4>{programme.listTitle}</h4>
-                    )}
+                    {programme.listTitle && <h4>{programme.listTitle}</h4>}
 
                     {programme.items && (
                       <ul className="ec-programme-bullet-list">
@@ -497,8 +494,8 @@ function EventsAndCamps() {
               <p>
                 People who wish to participate may contact GOD’S FAMILY to
                 enquire about meeting schedules and joining instructions.
-                Meeting schedules and online access details may be updated
-                from time to time. Please contact the ministry for the latest
+                Meeting schedules and online access details may be updated from
+                time to time. Please contact the ministry for the latest
                 information.
               </p>
             </div>
@@ -518,16 +515,16 @@ function EventsAndCamps() {
             <h2>PARTICIPATION AND FELLOWSHIP</h2>
 
             <p>
-              We warmly welcome individuals, families, pastors, church
-              leaders, prayer partners, missionaries, Christian organisations
-              and believers from different places to participate in our
-              meetings and programmes.
+              We warmly welcome individuals, families, pastors, church leaders,
+              prayer partners, missionaries, Christian organisations and
+              believers from different places to participate in our meetings and
+              programmes.
             </p>
 
             <p>
-              Whether you are a new believer, a regular church member or
-              someone who is searching for spiritual encouragement, we invite
-              you to join us in prayer, worship and the study of God’s Word.
+              Whether you are a new believer, a regular church member or someone
+              who is searching for spiritual encouragement, we invite you to
+              join us in prayer, worship and the study of God’s Word.
             </p>
 
             <p>
@@ -537,9 +534,9 @@ function EventsAndCamps() {
             </p>
 
             <div className="ec-participation-highlight">
-              We believe that when people come together in love and unity,
-              they can strengthen one another and become a blessing to their
-              families and communities.
+              We believe that when people come together in love and unity, they
+              can strengthen one another and become a blessing to their families
+              and communities.
             </div>
           </div>
         </div>
@@ -549,7 +546,9 @@ function EventsAndCamps() {
       <section className="ec-contacts-section ec-section-space">
         <div className="ec-container">
           <div className="ec-contacts-heading">
-            <span className="ec-section-label">WE ARE HERE TO PRAY WITH YOU</span>
+            <span className="ec-section-label">
+              WE ARE HERE TO PRAY WITH YOU
+            </span>
             <h2>EMERGENCY PRAYER SUPPORT</h2>
             <p>
               If you or your family need prayer, please connect with GOD’S
@@ -613,14 +612,13 @@ function EventsAndCamps() {
             </p>
 
             <p>
-              Are you looking for a place where you can pray, worship God,
-              study His Word and experience Christian fellowship?
+              Are you looking for a place where you can pray, worship God, study
+              His Word and experience Christian fellowship?
             </p>
 
             <p>
-              Do you desire to grow spiritually, strengthen your family
-              through prayer or receive encouragement during difficult
-              circumstances?
+              Do you desire to grow spiritually, strengthen your family through
+              prayer or receive encouragement during difficult circumstances?
             </p>
 
             <p>
@@ -636,8 +634,8 @@ function EventsAndCamps() {
             </p>
 
             <p>
-              Let us gather together in faith, encourage one another in love
-              and glorify the name of our Lord Jesus Christ.
+              Let us gather together in faith, encourage one another in love and
+              glorify the name of our Lord Jesus Christ.
             </p>
 
             <div className="ec-invitation-call">
@@ -660,28 +658,27 @@ function EventsAndCamps() {
             <p>Heavenly Father,</p>
 
             <p>
-              We thank You for the wonderful privilege of gathering together
-              in Your holy name. Thank You for the gift of prayer, the
-              fellowship of believers and the precious Word of God.
+              We thank You for the wonderful privilege of gathering together in
+              Your holy name. Thank You for the gift of prayer, the fellowship
+              of believers and the precious Word of God.
             </p>
 
             <p>
               Bless every prayer meeting, fasting programme, Bible study,
-              worship gathering and special programme conducted through
-              GOD’S FAMILY.
+              worship gathering and special programme conducted through GOD’S
+              FAMILY.
             </p>
 
             <p>
               Touch the hearts of everyone who participates. Strengthen those
-              who are weak, comfort those who are suffering, encourage those
-              who are discouraged and guide those who are searching for Your
-              truth.
+              who are weak, comfort those who are suffering, encourage those who
+              are discouraged and guide those who are searching for Your truth.
             </p>
 
             <p>
               Bless every family, every church, every pastor, every missionary,
-              every prayer partner and every believer. May our gatherings
-              bring glory to Your holy name.
+              every prayer partner and every believer. May our gatherings bring
+              glory to Your holy name.
             </p>
 
             <p>
@@ -691,8 +688,8 @@ function EventsAndCamps() {
             </p>
 
             <p>
-              May Your Word guide our lives, Your love unite our hearts and
-              Your peace fill our families and communities.
+              May Your Word guide our lives, Your love unite our hearts and Your
+              peace fill our families and communities.
             </p>
 
             <p className="ec-prayer-ending">
@@ -729,7 +726,9 @@ function EventsAndCamps() {
             <ul className="ec-support-list">
               {supportItems.map((item, index) => (
                 <li key={index}>
-                  <span><HandHelping size={17} /></span>
+                  <span>
+                    <HandHelping size={17} />
+                  </span>
                   {item}
                 </li>
               ))}
@@ -742,8 +741,8 @@ function EventsAndCamps() {
             </div>
 
             <p className="ec-support-closing">
-              Together, let us create opportunities for people to pray,
-              worship, learn God’s Word and experience the love of Jesus Christ.
+              Together, let us create opportunities for people to pray, worship,
+              learn God’s Word and experience the love of Jesus Christ.
             </p>
           </div>
 
@@ -764,7 +763,9 @@ function EventsAndCamps() {
       <section className="ec-contact-section">
         <div className="ec-container">
           <div className="ec-contact-heading">
-            <span className="ec-section-label">WE WOULD LOVE TO HEAR FROM YOU</span>
+            <span className="ec-section-label">
+              WE WOULD LOVE TO HEAR FROM YOU
+            </span>
             <h2>CONTACT US</h2>
           </div>
 
@@ -818,6 +819,11 @@ function EventsAndCamps() {
         </div>
       </section>
 
+      <VideoContainer
+        title="Ministry Videos"
+        categories={[requestedVideos.eventsAndCamps]}
+        columns={3}
+      />
       {/* FINAL MOTTO */}
       <section className="ec-final-section">
         <div className="ec-container ec-final-inner">

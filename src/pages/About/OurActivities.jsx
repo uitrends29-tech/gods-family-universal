@@ -1,4 +1,3 @@
-
 import {
   Heart,
   HeartHandshake,
@@ -23,24 +22,79 @@ import {
 } from "lucide-react";
 
 import pastorImage from "../../assets/images/founder/pastor-pr-pani.png";
-import aboutUsHero from '../../assets/images/banners/about-us-hero.png'
+import aboutUsHero from "../../assets/images/banners/about-us-hero.png";
 
 import "../../styles/pages/our-activities.css";
 import CombinedMinistryImages from "../Gallery/CombinedMinistryImages";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const peopleWeServe = [
-  { icon: Stethoscope, title: "Sick and Suffering", description: "People suffering from chronic diseases, physical infirmities and health challenges." },
-  { icon: Accessibility, title: "Blind and Disabled", description: "Blind people and persons living with physical disabilities." },
-  { icon: HeartPulse, title: "People Affected by Leprosy", description: "People affected by leprosy and other challenging conditions." },
-  { icon: Baby, title: "Orphans and Children", description: "Fatherless, motherless and orphaned children." },
-  { icon: Home, title: "Widows and Homeless Families", description: "Widows, destitute people and families without shelter." },
-  { icon: HandHeart, title: "Poor and Needy", description: "Poor, helpless, disadvantaged and needy people." },
-  { icon: Users, title: "Childless Couples", description: "Couples and families facing difficulties and longing for a child." },
-  { icon: Heart, title: "Broken-hearted People", description: "Those experiencing loneliness, grief and broken relationships." },
-  { icon: HeartHandshake, title: "Families in Difficulties", description: "Families facing disputes, separation and domestic problems." },
-  { icon: ShieldCheck, title: "Prisoners and Persecuted", description: "People facing persecution, rejection, neglect and injustice." },
-  { icon: Cross, title: "Spiritual Struggles", description: "Individuals struggling with sinful habits and spiritual difficulties." },
-  { icon: HelpingHand, title: "Financially Struggling", description: "Families facing financial hardship, unemployment and business difficulties." },
+  {
+    icon: Stethoscope,
+    title: "Sick and Suffering",
+    description:
+      "People suffering from chronic diseases, physical infirmities and health challenges.",
+  },
+  {
+    icon: Accessibility,
+    title: "Blind and Disabled",
+    description: "Blind people and persons living with physical disabilities.",
+  },
+  {
+    icon: HeartPulse,
+    title: "People Affected by Leprosy",
+    description: "People affected by leprosy and other challenging conditions.",
+  },
+  {
+    icon: Baby,
+    title: "Orphans and Children",
+    description: "Fatherless, motherless and orphaned children.",
+  },
+  {
+    icon: Home,
+    title: "Widows and Homeless Families",
+    description: "Widows, destitute people and families without shelter.",
+  },
+  {
+    icon: HandHeart,
+    title: "Poor and Needy",
+    description: "Poor, helpless, disadvantaged and needy people.",
+  },
+  {
+    icon: Users,
+    title: "Childless Couples",
+    description:
+      "Couples and families facing difficulties and longing for a child.",
+  },
+  {
+    icon: Heart,
+    title: "Broken-hearted People",
+    description:
+      "Those experiencing loneliness, grief and broken relationships.",
+  },
+  {
+    icon: HeartHandshake,
+    title: "Families in Difficulties",
+    description: "Families facing disputes, separation and domestic problems.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Prisoners and Persecuted",
+    description: "People facing persecution, rejection, neglect and injustice.",
+  },
+  {
+    icon: Cross,
+    title: "Spiritual Struggles",
+    description:
+      "Individuals struggling with sinful habits and spiritual difficulties.",
+  },
+  {
+    icon: HelpingHand,
+    title: "Financially Struggling",
+    description:
+      "Families facing financial hardship, unemployment and business difficulties.",
+  },
 ];
 
 const activities = [
@@ -48,67 +102,78 @@ const activities = [
     number: "01",
     icon: Heart,
     title: "Prayer and Intercession",
-    description: "Regular prayer for individuals, families, communities and nations.",
+    description:
+      "Regular prayer for individuals, families, communities and nations.",
   },
   {
     number: "02",
     icon: Phone,
     title: "Prayer Tower Ministry",
-    description: "Providing prayer support through personal contact, mobile calls, WhatsApp and online meetings.",
+    description:
+      "Providing prayer support through personal contact, mobile calls, WhatsApp and online meetings.",
   },
   {
     number: "03",
     icon: BookOpen,
     title: "Spiritual Counselling",
-    description: "Encouraging people through biblical teachings, prayer and spiritual guidance.",
+    description:
+      "Encouraging people through biblical teachings, prayer and spiritual guidance.",
   },
   {
     number: "04",
     icon: Cross,
     title: "Evangelism",
-    description: "Sharing the Gospel of Jesus Christ and the message of salvation.",
+    description:
+      "Sharing the Gospel of Jesus Christ and the message of salvation.",
   },
   {
     number: "05",
     icon: HeartPulse,
     title: "Healing and Deliverance Prayer",
-    description: "Praying for those experiencing sickness, suffering and spiritual struggles.",
+    description:
+      "Praying for those experiencing sickness, suffering and spiritual struggles.",
   },
   {
     number: "06",
     icon: Baby,
     title: "Baby Blessing Prayer",
-    description: "Offering special prayer and encouragement to families longing for the gift of a child.",
+    description:
+      "Offering special prayer and encouragement to families longing for the gift of a child.",
   },
   {
     number: "07",
     icon: Users,
     title: "Follow-Up Ministry",
-    description: "Maintaining spiritual fellowship through house visits, cottage prayer meetings, WhatsApp and Bible study.",
+    description:
+      "Maintaining spiritual fellowship through house visits, cottage prayer meetings, WhatsApp and Bible study.",
   },
   {
     number: "08",
     icon: GraduationCap,
     title: "Soul Winning and Discipleship",
-    description: "Encouraging people to follow Jesus Christ and grow in Christian faith.",
+    description:
+      "Encouraging people to follow Jesus Christ and grow in Christian faith.",
   },
   {
     number: "09",
     icon: Church,
     title: "Church Planting",
-    description: "Encouraging Christian fellowship, building churches and conducting Sunday School programmes.",
+    description:
+      "Encouraging Christian fellowship, building churches and conducting Sunday School programmes.",
   },
   {
     number: "10",
     icon: HandHeart,
     title: "Love and Compassion Ministry",
-    description: "Extending assistance, care and encouragement to poor, needy and disadvantaged people.",
+    description:
+      "Extending assistance, care and encouragement to poor, needy and disadvantaged people.",
   },
   {
     number: "11",
     icon: Globe,
     title: "Online Ministry",
-    description: "Sharing God's Word through YouTube, Facebook, Instagram, WhatsApp and online prayer meetings.",
+    description:
+      "Sharing God's Word through YouTube, Facebook, Instagram, WhatsApp and online prayer meetings.",
   },
 ];
 
@@ -190,7 +255,6 @@ function PhonePanel({ type, title, description, Icon }) {
 function OurActivities() {
   return (
     <main className="our-activities-page">
-
       {/* PAGE HERO */}
       <section className="oa-hero">
         <div className="oa-hero-overlay" />
@@ -199,9 +263,7 @@ function OurActivities() {
             GOD'S FAMILY – THE UNIVERSAL FAMILY
           </span>
           <h1>Our Activities</h1>
-          <p>
-            Serving God by Serving His People
-          </p>
+          <p>Serving God by Serving His People</p>
           <div className="oa-hero-divider">
             <span />
             <Cross size={19} />
@@ -228,28 +290,26 @@ function OurActivities() {
 
           <p>
             GOD’S FAMILY – The universal Family is a Christian ministry
-            established with the desire to proclaim the love, truth,
-            holiness, righteousness, compassion and salvation of Almighty
-            God to the people and families of the world.
+            established with the desire to proclaim the love, truth, holiness,
+            righteousness, compassion and salvation of Almighty God to the
+            people and families of the world.
           </p>
 
           <p>
-            Our ministry is founded upon the teachings of the Holy Bible
-            and the example of love and compassion demonstrated by our
-            Lord and Saviour Jesus Christ.
+            Our ministry is founded upon the teachings of the Holy Bible and the
+            example of love and compassion demonstrated by our Lord and Saviour
+            Jesus Christ.
           </p>
 
           <p>
-            We believe that every individual is precious before God and
-            that we are called to love, pray for, care for and encourage
-            one another.
+            We believe that every individual is precious before God and that we
+            are called to love, pray for, care for and encourage one another.
           </p>
 
           <p>
-            The Almighty God created humanity in His own image and
-            likeness. Therefore, we desire to serve people without
-            discrimination based on caste, creed, colour, nationality
-            or social background.
+            The Almighty God created humanity in His own image and likeness.
+            Therefore, we desire to serve people without discrimination based on
+            caste, creed, colour, nationality or social background.
           </p>
 
           <div className="oa-intro-highlight">
@@ -293,8 +353,8 @@ function OurActivities() {
           <div className="oa-compassion-statement">
             <Heart size={25} />
             <p>
-              Our desire is to bring encouragement, comfort and hope to
-              those who feel forgotten or abandoned.
+              Our desire is to bring encouragement, comfort and hope to those
+              who feel forgotten or abandoned.
             </p>
           </div>
         </div>
@@ -317,9 +377,9 @@ function OurActivities() {
               <span>OUR DIVINE CALLING</span>
               <h3>Faith in Action. Love in Service.</h3>
               <p>
-                Through prayer, evangelism, spiritual guidance and
-                compassionate service, we desire to share the love of
-                Jesus Christ with individuals and families.
+                Through prayer, evangelism, spiritual guidance and compassionate
+                service, we desire to share the love of Jesus Christ with
+                individuals and families.
               </p>
               <div className="oa-feature-verse">
                 "SERVICE TO MANKIND IS SERVICE TO GOD."
@@ -354,7 +414,10 @@ function OurActivities() {
       <section className="oa-founder-section section-padding">
         <div className="oa-founder-inner">
           <div className="oa-founder-image">
-            <img src={pastorImage} alt="Pastor P. R. Pani, Founder and President" />
+            <img
+              src={pastorImage}
+              alt="Pastor P. R. Pani, Founder and President"
+            />
           </div>
 
           <div className="oa-founder-content">
@@ -364,9 +427,9 @@ function OurActivities() {
             <span className="oa-founder-line" />
             <p>GOD’S FAMILY – The universal Family</p>
             <p>
-              Through this ministry, we desire to serve God by serving
-              His people and to share the love of Jesus Christ with
-              individuals and families throughout the world.
+              Through this ministry, we desire to serve God by serving His
+              people and to share the love of Jesus Christ with individuals and
+              families throughout the world.
             </p>
           </div>
         </div>
@@ -381,11 +444,11 @@ function OurActivities() {
           <span className="oa-eyebrow">WHY WE SERVE</span>
           <h2>Our Purpose</h2>
           <p>
-            Our purpose is not merely to conduct prayer meetings or
-            religious programmes. Our deeper desire is to encourage
-            people to know the living God, experience the love of Jesus
-            Christ, grow in holiness and righteousness, love one another
-            and become a blessing to society.
+            Our purpose is not merely to conduct prayer meetings or religious
+            programmes. Our deeper desire is to encourage people to know the
+            living God, experience the love of Jesus Christ, grow in holiness
+            and righteousness, love one another and become a blessing to
+            society.
           </p>
         </div>
       </section>
@@ -421,7 +484,7 @@ function OurActivities() {
         </div>
       </section>
 
-          <CombinedMinistryImages />
+      <CombinedMinistryImages />
 
       {/* PRAYER SUPPORT */}
       <section className="oa-prayer-section section-padding">
@@ -456,26 +519,25 @@ function OurActivities() {
           <h2>Join Hands with God's Family</h2>
           <p className="oa-join-greeting">Beloved Friends,</p>
           <p>
-            We warmly invite you to become part of this ministry and
-            participate in our mission of love, prayer, evangelism and
-            compassion.
+            We warmly invite you to become part of this ministry and participate
+            in our mission of love, prayer, evangelism and compassion.
           </p>
           <p>
-            Your prayers, encouragement, time, talents and voluntary
-            financial contributions can help us reach more people and
-            extend our ministry activities to needy families.
+            Your prayers, encouragement, time, talents and voluntary financial
+            contributions can help us reach more people and extend our ministry
+            activities to needy families.
           </p>
           <p>
-            Let us stand together for those who are suffering. Let us
-            bring hope to the hopeless, encouragement to the discouraged
-            and love to those who feel neglected.
+            Let us stand together for those who are suffering. Let us bring hope
+            to the hopeless, encouragement to the discouraged and love to those
+            who feel neglected.
           </p>
 
           <div className="oa-join-highlight">
             <HeartHandshake size={28} />
             <span>
-              Your partnership can make a meaningful difference in the
-              lives of many people.
+              Your partnership can make a meaningful difference in the lives of
+              many people.
             </span>
           </div>
 
@@ -484,6 +546,11 @@ function OurActivities() {
           </p>
         </div>
       </section>
+      <VideoContainer
+        title="Ministry Videos"
+        categories={[requestedVideos.activities]}
+        columns={3}
+      />
 
       {/* FINAL CONTACT */}
       <section className="oa-final-contact">
@@ -501,7 +568,6 @@ function OurActivities() {
           </div>
         </div>
       </section>
-
     </main>
   );
 }

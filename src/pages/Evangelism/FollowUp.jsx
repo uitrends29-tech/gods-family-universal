@@ -1,4 +1,3 @@
-
 import {
   ArrowRight,
   HeartHandshake,
@@ -24,6 +23,8 @@ import {
 } from "lucide-react";
 
 import "../../styles/pages/evangelism/followup-page.css";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const numbers = [
   "+91 8754054789",
@@ -32,10 +33,7 @@ const numbers = [
   "+91 8754685724",
 ];
 
-const emails = [
-  "godsfamily2000@gmail.com",
-  "godsfamily2001@gmail.com",
-];
+const emails = ["godsfamily2000@gmail.com", "godsfamily2001@gmail.com"];
 
 const missionPoints = [
   "Maintain regular contact with people who receive the Gospel and participate in our ministry programmes.",
@@ -158,8 +156,7 @@ const scriptures = [
   },
   {
     reference: "GALATIANS 6:2",
-    verse:
-      "Bear ye one another's burdens, and so fulfil the law of Christ.",
+    verse: "Bear ye one another's burdens, and so fulfil the law of Christ.",
   },
   {
     reference: "HEBREWS 10:24–25",
@@ -219,17 +216,13 @@ function FollowUp() {
 
           <div className="followup-hero-rule"></div>
 
-          <h2>
-            Walking Together in Faith, Love, Prayer and Fellowship
-          </h2>
+          <h2>Walking Together in Faith, Love, Prayer and Fellowship</h2>
 
           <blockquote>
             “BEAR YE ONE ANOTHER'S BURDENS, AND SO FULFIL THE LAW OF CHRIST.”
           </blockquote>
 
-          <span className="followup-hero-reference">
-            GALATIANS 6:2 (KJV)
-          </span>
+          <span className="followup-hero-reference">GALATIANS 6:2 (KJV)</span>
 
           <a href="#followup-introduction" className="followup-hero-button">
             Explore Follow-Up Ministry <ArrowRight size={17} />
@@ -248,10 +241,7 @@ function FollowUp() {
       </section>
 
       {/* INTRODUCTION */}
-      <section
-        className="followup-introduction"
-        id="followup-introduction"
-      >
+      <section className="followup-introduction" id="followup-introduction">
         <div className="followup-intro-sidebar">
           <span className="followup-vertical-label">A CONTINUING JOURNEY</span>
           <div className="followup-sidebar-line"></div>
@@ -278,30 +268,29 @@ function FollowUp() {
             <div>
               <p>
                 At GOD’S FAMILY, we believe that sharing the Gospel of Jesus
-                Christ is not the end of our responsibility; it is the
-                beginning of a beautiful spiritual journey. Every person who
-                receives the Word of God needs love, encouragement, prayer,
-                spiritual guidance and fellowship to grow in faith and become
-                firmly rooted in Christ.
+                Christ is not the end of our responsibility; it is the beginning
+                of a beautiful spiritual journey. Every person who receives the
+                Word of God needs love, encouragement, prayer, spiritual
+                guidance and fellowship to grow in faith and become firmly
+                rooted in Christ.
               </p>
 
               <p>
                 Our Follow-Up Ministry is dedicated to maintaining loving
                 contact with individuals and families who participate in our
                 prayer meetings, evangelistic programmes, worship services and
-                other ministry activities. We desire to encourage every
-                believer to develop a personal relationship with Jesus Christ,
-                understand the Holy Bible and live a life that reflects God's
-                love.
+                other ministry activities. We desire to encourage every believer
+                to develop a personal relationship with Jesus Christ, understand
+                the Holy Bible and live a life that reflects God's love.
               </p>
             </div>
 
             <div>
               <p>
                 We understand that people face many challenges in their daily
-                lives. Some need prayer, some need spiritual guidance, some
-                need encouragement, and others simply need someone to visit
-                them, listen to them and stand beside them.
+                lives. Some need prayer, some need spiritual guidance, some need
+                encouragement, and others simply need someone to visit them,
+                listen to them and stand beside them.
               </p>
 
               <p>
@@ -339,8 +328,8 @@ function FollowUp() {
           </p>
 
           <p>
-            We desire to see people strengthened in their faith, families
-            united in love, new believers established in Christ and more people
+            We desire to see people strengthened in their faith, families united
+            in love, new believers established in Christ and more people
             becoming active participants in God's work.
           </p>
 
@@ -393,9 +382,7 @@ function FollowUp() {
         <div>
           <span>WE WOULD BE GLAD TO PRAY WITH YOU</span>
           <h2>Submit Your Prayer Request</h2>
-          <p>
-            Share your prayer needs with GOD’S FAMILY through WhatsApp.
-          </p>
+          <p>Share your prayer needs with GOD’S FAMILY through WhatsApp.</p>
         </div>
         <a href={prayerLink} target="_blank" rel="noreferrer">
           Share Prayer Request <ArrowRight size={17} />
@@ -467,16 +454,15 @@ function FollowUp() {
           </p>
 
           <p>
-            A person who receives the Gospel may still have questions,
-            struggles and difficulties. New believers especially need spiritual
-            guidance to understand the Bible, develop a prayer life and remain
-            strong in faith.
+            A person who receives the Gospel may still have questions, struggles
+            and difficulties. New believers especially need spiritual guidance
+            to understand the Bible, develop a prayer life and remain strong in
+            faith.
           </p>
 
           <p>
-            Follow-up ministry helps people remain connected with the
-            fellowship of believers and encourages them to continue growing in
-            Christ.
+            Follow-up ministry helps people remain connected with the fellowship
+            of believers and encourages them to continue growing in Christ.
           </p>
 
           <div className="followup-importance-quote">
@@ -535,10 +521,7 @@ function FollowUp() {
             <h3>WhatsApp / Mobile Numbers</h3>
             <div className="followup-contact-details">
               {numbers.map((number) => (
-                <a
-                  href={`tel:${number.replace(/\s/g, "")}`}
-                  key={number}
-                >
+                <a href={`tel:${number.replace(/\s/g, "")}`} key={number}>
                   <PhoneCall size={16} />
                   {number}
                 </a>
@@ -585,8 +568,8 @@ function FollowUp() {
             </p>
 
             <p>
-              Your voluntary financial contributions can help us continue
-              house visits, cottage prayer meetings, Bible study programmes,
+              Your voluntary financial contributions can help us continue house
+              visits, cottage prayer meetings, Bible study programmes,
               evangelism, follow-up activities and compassionate outreach.
             </p>
 
@@ -596,14 +579,19 @@ function FollowUp() {
             </p>
 
             <blockquote>
-              “And let us not be weary in well doing: for in due season we
-              shall reap, if we faint not.”
+              “And let us not be weary in well doing: for in due season we shall
+              reap, if we faint not.”
               <strong> GALATIANS 6:9 (KJV)</strong>
             </blockquote>
           </div>
         </div>
       </section>
 
+      <VideoContainer
+        title="Ministry Videos"
+        categories={[requestedVideos.evangelismMinistry]}
+        columns={3}
+      />
       {/* CLOSING */}
       <section className="followup-closing">
         <div className="followup-closing-heart">
@@ -621,10 +609,10 @@ function FollowUp() {
         <h3>GOD’S FAMILY – SERVING GOD BY SERVING HIS PEOPLE.</h3>
 
         <p>
-          May Almighty God bless everyone who participates in this ministry.
-          May He strengthen every believer, unite every family and help us
-          become instruments of His love, peace and compassion. Together, let
-          us continue to walk in faith, serve in love and bring hope to the
+          May Almighty God bless everyone who participates in this ministry. May
+          He strengthen every believer, unite every family and help us become
+          instruments of His love, peace and compassion. Together, let us
+          continue to walk in faith, serve in love and bring hope to the
           families of the world.
         </p>
 

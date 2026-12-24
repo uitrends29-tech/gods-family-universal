@@ -1,4 +1,3 @@
-
 import {
   Baby,
   BookOpen,
@@ -29,6 +28,8 @@ import {
 
 import "../../styles/pages/events-and-programs/christmas-programs-page.css";
 import ChristmasImages from "../Gallery/ChristmasImages";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const prayerNumbers = [
   { number: "+91 8754054789", link: "918754054789" },
@@ -52,12 +53,14 @@ const christmasActivities = [
   {
     icon: Gift,
     title: "Christmas and New Year Celebrations",
-    description: "Organising special Christmas and New Year celebration programmes.",
+    description:
+      "Organising special Christmas and New Year celebration programmes.",
   },
   {
     icon: Music,
     title: "Christmas Carols",
-    description: "Singing Christmas carols and sharing the message of Jesus Christ.",
+    description:
+      "Singing Christmas carols and sharing the message of Jesus Christ.",
   },
   {
     icon: Church,
@@ -67,7 +70,8 @@ const christmasActivities = [
   {
     icon: BookOpen,
     title: "Sharing the Gospel",
-    description: "Sharing the Gospel and the wonderful story of the birth of Jesus.",
+    description:
+      "Sharing the Gospel and the wonderful story of the birth of Jesus.",
   },
   {
     icon: Utensils,
@@ -82,22 +86,26 @@ const christmasActivities = [
   {
     icon: Snowflake,
     title: "Winter Care",
-    description: "Distributing sweaters, blankets and winter clothing to those in need.",
+    description:
+      "Distributing sweaters, blankets and winter clothing to those in need.",
   },
   {
     icon: HelpingHand,
     title: "Daily Necessities",
-    description: "Providing basic daily-use materials and essential necessities.",
+    description:
+      "Providing basic daily-use materials and essential necessities.",
   },
   {
     icon: Baby,
     title: "Children's Gifts",
-    description: "Arranging special programmes and gifts for orphaned and underprivileged children.",
+    description:
+      "Arranging special programmes and gifts for orphaned and underprivileged children.",
   },
   {
     icon: HeartHandshake,
     title: "Visits and Encouragement",
-    description: "Visiting and encouraging widows, disabled people, leprosy-affected individuals and destitute families.",
+    description:
+      "Visiting and encouraging widows, disabled people, leprosy-affected individuals and destitute families.",
   },
 ];
 
@@ -150,7 +158,8 @@ const sponsorshipItems = [
   {
     icon: Gift,
     title: "Children's Gifts",
-    description: "Gifts and educational materials for orphaned and underprivileged children.",
+    description:
+      "Gifts and educational materials for orphaned and underprivileged children.",
   },
   {
     icon: HelpingHand,
@@ -160,7 +169,8 @@ const sponsorshipItems = [
   {
     icon: Users,
     title: "Special Programmes",
-    description: "Special Christmas and New Year programmes for widows and vulnerable communities.",
+    description:
+      "Special Christmas and New Year programmes for widows and vulnerable communities.",
   },
 ];
 
@@ -231,9 +241,9 @@ function ChristmasPrograms() {
             </p>
 
             <p className="cp-hero-description">
-              Celebrating the birth of Jesus Christ by sharing love,
-              compassion, encouragement and practical care with people who are
-              suffering, neglected, lonely and underprivileged.
+              Celebrating the birth of Jesus Christ by sharing love, compassion,
+              encouragement and practical care with people who are suffering,
+              neglected, lonely and underprivileged.
             </p>
 
             <div className="cp-hero-verse">
@@ -321,20 +331,17 @@ function ChristmasPrograms() {
               At GOD’S FAMILY MINISTRY, we believe that the true joy of
               Christmas becomes even more meaningful when it is shared with
               those who are suffering, neglected, lonely and underprivileged.
-              Therefore, every year, we organise special Christmas and New
-              Year Programs to share the love of Christ, the joy of Christmas
-              and the compassion of Almighty God with people who are often
-              forgotten by society.
+              Therefore, every year, we organise special Christmas and New Year
+              Programs to share the love of Christ, the joy of Christmas and the
+              compassion of Almighty God with people who are often forgotten by
+              society.
             </p>
           </div>
         </div>
       </section>
 
       {/* CHRISTMAS OUTREACH */}
-      <section
-        className="cp-outreach cp-section-space"
-        id="christmas-outreach"
-      >
+      <section className="cp-outreach cp-section-space" id="christmas-outreach">
         <div className="cp-container">
           <div className="cp-section-heading">
             <span className="cp-eyebrow">OUR COMPASSIONATE OUTREACH</span>
@@ -374,11 +381,11 @@ function ChristmasPrograms() {
               </p>
 
               <p>
-                Our desire is not simply to organise a celebration, but to
-                make every person feel loved, respected, valued and
-                remembered. We want to bring smiles to sorrowful faces, hope
-                to discouraged hearts and the warmth of Christian fellowship
-                to those who experience loneliness and hardship.
+                Our desire is not simply to organise a celebration, but to make
+                every person feel loved, respected, valued and remembered. We
+                want to bring smiles to sorrowful faces, hope to discouraged
+                hearts and the warmth of Christian fellowship to those who
+                experience loneliness and hardship.
               </p>
 
               <h3>WE REACH OUT TO</h3>
@@ -402,9 +409,9 @@ function ChristmasPrograms() {
             <span className="cp-eyebrow">LOVE EXPRESSED THROUGH ACTION</span>
             <h2>Our Christmas and New Year Activities</h2>
             <p>
-              During these special occasions, we organise various programmes
-              and extend practical assistance according to the needs of the
-              people and the resources available to our ministry.
+              During these special occasions, we organise various programmes and
+              extend practical assistance according to the needs of the people
+              and the resources available to our ministry.
             </p>
           </div>
 
@@ -494,14 +501,12 @@ function ChristmasPrograms() {
               </article>
             ))}
           </div>
-        <ChristmasImages />
+          <ChristmasImages />
         </div>
-
       </section>
 
       {/* SECOND PRAYER CONTACTS */}
       <section className="cp-prayer-reminder">
-
         <div className="cp-container cp-prayer-reminder-inner">
           <div>
             <span className="cp-eyebrow">YOU ARE NOT ALONE</span>
@@ -525,7 +530,6 @@ function ChristmasPrograms() {
             ))}
           </div>
         </div>
-
       </section>
 
       {/* INVITATION */}
@@ -549,11 +553,11 @@ function ChristmasPrograms() {
 
             <p>
               While many families celebrate Christmas and New Year with joy,
-              delicious food, beautiful clothes and wonderful gifts, there
-              are countless children and families who struggle even to obtain
-              their daily necessities. Some children long for a new dress,
-              some families need a proper meal, and some lonely widows simply
-              wish that someone would remember them.
+              delicious food, beautiful clothes and wonderful gifts, there are
+              countless children and families who struggle even to obtain their
+              daily necessities. Some children long for a new dress, some
+              families need a proper meal, and some lonely widows simply wish
+              that someone would remember them.
             </p>
 
             <p>
@@ -582,22 +586,21 @@ function ChristmasPrograms() {
               })}
             </div>
 
-
             <div className="cp-invitation-highlight">
               <Sparkles size={21} />
               <p>
                 No gift is too small when it is given with genuine love. Your
-                contribution may bring a smile to a child's face, warmth to
-                an elderly widow, comfort to a lonely person and hope to a
+                contribution may bring a smile to a child's face, warmth to an
+                elderly widow, comfort to a lonely person and hope to a
                 struggling family.
               </p>
             </div>
 
             <p>
               Let us celebrate Christmas not only with decorations and
-              festivities, but also by sharing God's love through practical
-              acts of kindness. Let us make the coming New Year brighter for
-              those who need our care and support.
+              festivities, but also by sharing God's love through practical acts
+              of kindness. Let us make the coming New Year brighter for those
+              who need our care and support.
             </p>
           </div>
         </div>
@@ -639,8 +642,8 @@ function ChristmasPrograms() {
             <span className="cp-eyebrow">WE WELCOME YOUR CONNECTION</span>
             <h2>Contact Us</h2>
             <p>
-              Connect with GOD’S FAMILY MINISTRY for prayer support and
-              ministry information.
+              Connect with GOD’S FAMILY MINISTRY for prayer support and ministry
+              information.
             </p>
           </div>
 
@@ -694,6 +697,11 @@ function ChristmasPrograms() {
           </div>
         </div>
       </section>
+      <VideoContainer
+        title="Ministry Videos"
+        categories={[requestedVideos.christmasProgram]}
+        columns={3}
+      />
 
       {/* FINAL CLOSING */}
       <section className="cp-final-section">
@@ -702,9 +710,7 @@ function ChristmasPrograms() {
             <Sparkles size={30} />
           </div>
           <span className="cp-eyebrow">THE MESSAGE OF CHRISTMAS</span>
-          <h2>
-            Let Us Share the Love of Christ and Bring Hope to Every Heart
-          </h2>
+          <h2>Let Us Share the Love of Christ and Bring Hope to Every Heart</h2>
           <div className="cp-final-divider" />
           <p className="cp-final-motto">
             “WE LOVE, WE CARE, WE SHARE AND WE PRAY FOR THE FAMILIES OF THE

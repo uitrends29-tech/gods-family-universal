@@ -1,27 +1,28 @@
-
 import {
-    ArrowRight,
-    BookOpen,
-    BriefcaseBusiness,
-    Cross,
-    GraduationCap,
-    HandHeart,
-    Headphones,
-    Heart,
-    HeartHandshake,
-    Lightbulb,
-    Mail,
-    MessageCircle,
-    Phone,
-    Quote,
-    RefreshCcw,
-    ShieldCheck,
-    Users,
-    Video,
-    Wallet
+  ArrowRight,
+  BookOpen,
+  BriefcaseBusiness,
+  Cross,
+  GraduationCap,
+  HandHeart,
+  Headphones,
+  Heart,
+  HeartHandshake,
+  Lightbulb,
+  Mail,
+  MessageCircle,
+  Phone,
+  Quote,
+  RefreshCcw,
+  ShieldCheck,
+  Users,
+  Video,
+  Wallet,
 } from "lucide-react";
 
 import "../../styles/pages/prayer-counseling.css";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const prayerNumbers = [
   "+918754054789",
@@ -245,15 +246,15 @@ function PrayerCounseling() {
             </p>
 
             <p>
-              GOD’S FAMILY MINISTRY warmly welcomes individuals and families
-              who are seeking prayerful support, biblical encouragement and
-              guidance through the Word of God.
+              GOD’S FAMILY MINISTRY warmly welcomes individuals and families who
+              are seeking prayerful support, biblical encouragement and guidance
+              through the Word of God.
             </p>
 
             <p>
-              Our desire is to listen with love, care with compassion,
-              encourage with God&apos;s Word and pray for those who are passing
-              through difficult circumstances.
+              Our desire is to listen with love, care with compassion, encourage
+              with God&apos;s Word and pray for those who are passing through
+              difficult circumstances.
             </p>
 
             <p>
@@ -284,13 +285,12 @@ function PrayerCounseling() {
             <div className="counseling-gold-line" />
             <p>
               Our vision is to encourage people and families throughout the
-              world to live with faith, love, peace, unity and obedience to
-              God.
+              world to live with faith, love, peace, unity and obedience to God.
             </p>
             <p>
-              Our mission is to provide spiritual counselling and guidance
-              based on the teachings of the Holy Bible, together with prayer
-              and compassionate support.
+              Our mission is to provide spiritual counselling and guidance based
+              on the teachings of the Holy Bible, together with prayer and
+              compassionate support.
             </p>
           </div>
 
@@ -347,8 +347,8 @@ function PrayerCounseling() {
           <span>COMPASSIONATE SUPPORT AND BIBLICAL WISDOM</span>
           <h2>AREAS OF SPIRITUAL COUNSELLING AND GUIDANCE</h2>
           <p>
-            GOD’S FAMILY offers prayerful encouragement and Bible-based
-            guidance in the following areas:
+            GOD’S FAMILY offers prayerful encouragement and Bible-based guidance
+            in the following areas:
           </p>
         </div>
 
@@ -359,9 +359,7 @@ function PrayerCounseling() {
             return (
               <article className="counseling-area-card" key={area.number}>
                 <div className="counseling-area-top">
-                  <span className="counseling-area-number">
-                    {area.number}
-                  </span>
+                  <span className="counseling-area-number">{area.number}</span>
                   <div className="counseling-area-icon">
                     <Icon size={25} strokeWidth={1.7} />
                   </div>
@@ -402,9 +400,7 @@ function PrayerCounseling() {
       <section className="counseling-bible counseling-section">
         <div className="counseling-section-heading">
           <span>THE WORD OF GOD IS OUR GUIDE</span>
-          <h2>
-            HOLY BIBLE VERSES ABOUT WISDOM, GUIDANCE AND COUNSELLING
-          </h2>
+          <h2>HOLY BIBLE VERSES ABOUT WISDOM, GUIDANCE AND COUNSELLING</h2>
           <p>God’s Word gives wisdom, comfort, direction and hope.</p>
           <span className="counseling-kjv-label">KING JAMES VERSION (KJV)</span>
         </div>
@@ -493,10 +489,9 @@ function PrayerCounseling() {
 
             <p>
               Are you searching for answers to life&apos;s difficult questions?
-              Are you facing challenges in your family, marriage, personal
-              life or spiritual journey? Are you confused about an important
-              decision or feeling discouraged because of the circumstances
-              around you?
+              Are you facing challenges in your family, marriage, personal life
+              or spiritual journey? Are you confused about an important decision
+              or feeling discouraged because of the circumstances around you?
             </p>
 
             <p className="counseling-invitation-highlight">
@@ -504,24 +499,26 @@ function PrayerCounseling() {
             </p>
 
             <p>
-              Come to God in prayer. Read His Word. Seek godly wisdom. Allow
-              His truth to guide your thoughts, decisions and actions.
+              Come to God in prayer. Read His Word. Seek godly wisdom. Allow His
+              truth to guide your thoughts, decisions and actions.
             </p>
 
             <p>
               GOD’S FAMILY warmly invites you to contact us for prayerful
-              support and biblical encouragement. We would be happy to pray
-              with you, listen to your concerns and share God&apos;s Word with
-              you.
+              support and biblical encouragement. We would be happy to pray with
+              you, listen to your concerns and share God&apos;s Word with you.
             </p>
 
             <p>
-              Let us walk together in faith, grow together in love and
-              encourage one another through the everlasting promises of God.
+              Let us walk together in faith, grow together in love and encourage
+              one another through the everlasting promises of God.
             </p>
           </div>
 
-          <a href="#counseling-contact-details" className="counseling-invite-link">
+          <a
+            href="#counseling-contact-details"
+            className="counseling-invite-link"
+          >
             CONTACT GOD’S FAMILY <ArrowRight size={17} />
           </a>
         </div>
@@ -553,10 +550,7 @@ function PrayerCounseling() {
                 "+91 8124013328",
                 "+91 8754685724",
               ].map((number) => (
-                <a
-                  href={`tel:${number.replace(/\s/g, "")}`}
-                  key={number}
-                >
+                <a href={`tel:${number.replace(/\s/g, "")}`} key={number}>
                   {number}
                 </a>
               ))}
@@ -626,14 +620,18 @@ function PrayerCounseling() {
           </p>
 
           <blockquote>
-            “Every man according as he purposeth in his heart, so let him
-            give; not grudgingly, or of necessity: for God loveth a cheerful
-            giver.”
+            “Every man according as he purposeth in his heart, so let him give;
+            not grudgingly, or of necessity: for God loveth a cheerful giver.”
             <strong>2 CORINTHIANS 9:7 (KJV)</strong>
           </blockquote>
         </div>
       </section>
 
+      <VideoContainer
+        title="Prayer and Counseling – Ministry Videos"
+        categories={[requestedVideos.prayerAndCounseling]}
+        columns={3}
+      />
       {/* MOTTO AND CLOSING */}
       <section className="counseling-closing">
         <div className="counseling-closing-inner">
@@ -652,14 +650,14 @@ function PrayerCounseling() {
           <div className="counseling-closing-divider" />
 
           <p>
-            May the Almighty God fill your heart with wisdom, guide your
-            steps, strengthen your faith and bless your family with His
-            abundant grace and peace.
+            May the Almighty God fill your heart with wisdom, guide your steps,
+            strengthen your faith and bless your family with His abundant grace
+            and peace.
           </p>
 
           <p>
-            May His Word be your light, His wisdom be your guide and His love
-            be your strength every day.
+            May His Word be your light, His wisdom be your guide and His love be
+            your strength every day.
           </p>
 
           <div className="counseling-closing-amen">Amen.</div>

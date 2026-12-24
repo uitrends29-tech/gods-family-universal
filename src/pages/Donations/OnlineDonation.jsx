@@ -1,4 +1,3 @@
-
 import {
   ArrowRight,
   BookOpen,
@@ -21,6 +20,8 @@ import "../../styles/pages/donations/online-donation-page.css";
 import onlineDonationQr from "../../assets/online-donation-upi.jpeg";
 import onlineDonationQr2 from "../../assets/online-donation-upi-2.jpeg";
 import DonationQrPayment from "../../components/DonationQrPayment";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const contacts = [
   { number: "+91 8754054789", link: "918754054789" },
@@ -66,14 +67,12 @@ const activities = [
   {
     number: "04",
     title: "Soul Winning Ministry",
-    description:
-      "Sharing the message of salvation through Jesus Christ.",
+    description: "Sharing the message of salvation through Jesus Christ.",
   },
   {
     number: "05",
     title: "Discipleship Ministry",
-    description:
-      "Supporting biblical teaching and spiritual growth.",
+    description: "Supporting biblical teaching and spiritual growth.",
   },
   {
     number: "06",
@@ -207,7 +206,9 @@ function SectionHeading({ eyebrow, title, description, light = false }) {
 
 function ContactLinks({ compact = false }) {
   return (
-    <div className={`od-contact-links${compact ? " od-contact-links-compact" : ""}`}>
+    <div
+      className={`od-contact-links${compact ? " od-contact-links-compact" : ""}`}
+    >
       {contacts.map((contact) => (
         <a
           href={`https://wa.me/${contact.link}`}
@@ -243,15 +244,15 @@ function OnlineDonation() {
             <h2>A Simple and Convenient Way to Support God’s Work</h2>
 
             <p className="od-hero-description">
-              Your voluntary support can help us continue serving God by
-              serving His people through prayer, evangelism, discipleship
-              and compassionate ministry.
+              Your voluntary support can help us continue serving God by serving
+              His people through prayer, evangelism, discipleship and
+              compassionate ministry.
             </p>
 
             <blockquote className="od-hero-verse">
               “Every man according as he purposeth in his heart, so let him
-              give; not grudgingly, or of necessity: for God loveth a
-              cheerful giver.”
+              give; not grudgingly, or of necessity: for God loveth a cheerful
+              giver.”
               <cite>2 Corinthians 9:7 (KJV)</cite>
             </blockquote>
 
@@ -302,36 +303,36 @@ function OnlineDonation() {
             <h2>Be a Part of the Work of GOD’S FAMILY</h2>
 
             <p>
-              GOD’S FAMILY is a Christian ministry dedicated to serving God
-              by serving His people through prayer, evangelism, spiritual
+              GOD’S FAMILY is a Christian ministry dedicated to serving God by
+              serving His people through prayer, evangelism, spiritual
               counselling, discipleship, church development and love and
               compassion activities.
             </p>
 
             <p>
               Our mission is to share the Gospel of Jesus Christ, pray for
-              suffering individuals and families, encourage people in
-              difficult circumstances and extend appropriate support to
-              the poor, needy and disadvantaged.
+              suffering individuals and families, encourage people in difficult
+              circumstances and extend appropriate support to the poor, needy
+              and disadvantaged.
             </p>
 
             <p>
-              To continue and strengthen these ministry activities, we
-              welcome the voluntary contributions of individuals, families,
-              churches, Christian organisations, prayer partners and
-              well-wishers who wish to participate in our mission.
+              To continue and strengthen these ministry activities, we welcome
+              the voluntary contributions of individuals, families, churches,
+              Christian organisations, prayer partners and well-wishers who wish
+              to participate in our mission.
             </p>
 
             <p>
-              With the convenience of modern banking facilities, you can
-              support GOD’S FAMILY through online banking and mobile
-              banking from your home or any location.
+              With the convenience of modern banking facilities, you can support
+              GOD’S FAMILY through online banking and mobile banking from your
+              home or any location.
             </p>
 
             <p>
-              Your generous support, offered willingly and cheerfully, can
-              help us continue our ministry activities and reach more
-              people with the love and message of Jesus Christ.
+              Your generous support, offered willingly and cheerfully, can help
+              us continue our ministry activities and reach more people with the
+              love and message of Jesus Christ.
             </p>
           </div>
         </div>
@@ -351,9 +352,9 @@ function OnlineDonation() {
               <Wallet size={34} />
             </div>
             <p>
-              You may use your bank's authorised digital banking facilities
-              to make a contribution after obtaining and verifying the
-              official payment details directly from GOD’S FAMILY.
+              You may use your bank's authorised digital banking facilities to
+              make a contribution after obtaining and verifying the official
+              payment details directly from GOD’S FAMILY.
             </p>
           </div>
         </div>
@@ -417,10 +418,10 @@ function OnlineDonation() {
             <div>
               <strong>IMPORTANT PAYMENT NOTICE</strong>
               <p>
-                Please contact GOD’S FAMILY to obtain the current and
-                verified bank account or digital payment details before
-                transferring any money. Do not rely on payment details
-                received from unverified individuals or unofficial sources.
+                Please contact GOD’S FAMILY to obtain the current and verified
+                bank account or digital payment details before transferring any
+                money. Do not rely on payment details received from unverified
+                individuals or unofficial sources.
               </p>
             </div>
           </div>
@@ -465,9 +466,9 @@ function OnlineDonation() {
           <div className="od-safety-footer">
             <ShieldCheck size={22} />
             <p>
-              Your trust is valuable to us. We encourage every donor to
-              make contributions through safe, verified and authorised
-              payment channels.
+              Your trust is valuable to us. We encourage every donor to make
+              contributions through safe, verified and authorised payment
+              channels.
             </p>
           </div>
         </div>
@@ -485,8 +486,8 @@ function OnlineDonation() {
             <h2>Transparency and Responsible Use of Donations</h2>
 
             <p>
-              GOD’S FAMILY recognises that every contribution is entrusted
-              to the ministry in good faith.
+              GOD’S FAMILY recognises that every contribution is entrusted to
+              the ministry in good faith.
             </p>
 
             <p>
@@ -496,16 +497,16 @@ function OnlineDonation() {
             </p>
 
             <p>
-              We value honesty, accountability, proper records and
-              responsible stewardship.
+              We value honesty, accountability, proper records and responsible
+              stewardship.
             </p>
 
             <p>
               Where a donor wishes to support a particular activity, we
-              encourage the donor to communicate that preference to the
-              ministry in advance. Any designated contribution will be
-              handled according to the ministry's confirmed arrangements
-              and applicable requirements.
+              encourage the donor to communicate that preference to the ministry
+              in advance. Any designated contribution will be handled according
+              to the ministry's confirmed arrangements and applicable
+              requirements.
             </p>
           </div>
         </div>
@@ -534,20 +535,19 @@ function OnlineDonation() {
           </p>
 
           <p>
-            We do not measure generosity by the amount contributed. Every
-            gift offered willingly and cheerfully is appreciated.
+            We do not measure generosity by the amount contributed. Every gift
+            offered willingly and cheerfully is appreciated.
           </p>
 
           <p>
-            Your support can help us continue praying for suffering
-            families, sharing the Gospel, encouraging believers and
-            extending compassionate assistance to people in need.
+            Your support can help us continue praying for suffering families,
+            sharing the Gospel, encouraging believers and extending
+            compassionate assistance to people in need.
           </p>
 
           <p>
-            Thank you for standing with us in faith, prayer, love and
-            service. May the Lord guide you and your family in every step
-            of life.
+            Thank you for standing with us in faith, prayer, love and service.
+            May the Lord guide you and your family in every step of life.
           </p>
         </div>
       </section>
@@ -594,22 +594,22 @@ function OnlineDonation() {
               <p>Heavenly Father,</p>
 
               <p>
-                We thank You for every person who supports GOD’S FAMILY
-                through prayer, encouragement, voluntary contributions and
-                compassionate service.
+                We thank You for every person who supports GOD’S FAMILY through
+                prayer, encouragement, voluntary contributions and compassionate
+                service.
               </p>
 
               <p>
-                Lord, bless every donor and supporter. You know their
-                families, their responsibilities, their needs and their
-                circumstances. Grant them wisdom, strength, peace and
-                guidance in every area of their lives.
+                Lord, bless every donor and supporter. You know their families,
+                their responsibilities, their needs and their circumstances.
+                Grant them wisdom, strength, peace and guidance in every area of
+                their lives.
               </p>
 
               <p>
-                Bless the resources entrusted to this ministry. Give us
-                wisdom to use every contribution honestly, carefully and
-                responsibly for the purposes for which it is received.
+                Bless the resources entrusted to this ministry. Give us wisdom
+                to use every contribution honestly, carefully and responsibly
+                for the purposes for which it is received.
               </p>
 
               <p>
@@ -618,11 +618,13 @@ function OnlineDonation() {
                 believers and glory to Your holy name.
               </p>
 
-              <p>Teach us to give cheerfully, serve humbly and love sincerely.</p>
+              <p>
+                Teach us to give cheerfully, serve humbly and love sincerely.
+              </p>
 
               <p>
-                In the precious name of our Lord and Saviour Jesus Christ,
-                we pray. Amen.
+                In the precious name of our Lord and Saviour Jesus Christ, we
+                pray. Amen.
               </p>
             </div>
           </div>
@@ -633,37 +635,38 @@ function OnlineDonation() {
       <section className="od-invitation-section">
         <div className="od-container od-invitation-layout">
           <div>
-            <span className="od-eyebrow">YOUR GENEROSITY MAKES A DIFFERENCE</span>
+            <span className="od-eyebrow">
+              YOUR GENEROSITY MAKES A DIFFERENCE
+            </span>
             <h2>Support GOD’S FAMILY Ministry Today</h2>
 
             <h3>Dear Friends and Well-Wishers,</h3>
 
             <p>
-              We warmly invite you to support GOD’S FAMILY through
-              voluntary online donations.
+              We warmly invite you to support GOD’S FAMILY through voluntary
+              online donations.
             </p>
 
             <p>
               Your contribution can help us continue our mission of prayer,
-              evangelism, discipleship, church development, children's
-              ministry and compassionate service.
+              evangelism, discipleship, church development, children's ministry
+              and compassionate service.
             </p>
 
             <p>
-              Every contribution is appreciated, and every donor is treated
-              with respect and gratitude.
+              Every contribution is appreciated, and every donor is treated with
+              respect and gratitude.
             </p>
 
             <p className="od-voluntary-note">
-              All donations are voluntary. No spiritual blessing, healing
-              or particular outcome is promised in exchange for financial
+              All donations are voluntary. No spiritual blessing, healing or
+              particular outcome is promised in exchange for financial
               contributions.
             </p>
 
             <p>
-              For verified bank details, authorised digital payment
-              information and donation-related enquiries, kindly contact
-              us directly.
+              For verified bank details, authorised digital payment information
+              and donation-related enquiries, kindly contact us directly.
             </p>
 
             <a href="#online-donation-contact" className="od-invitation-button">
@@ -738,8 +741,8 @@ function OnlineDonation() {
             </div>
 
             <div className="od-contact-motto">
-              “WE LOVE, WE CARE, WE SHARE AND WE PRAY FOR THE FAMILIES
-              OF THE WORLD.”
+              “WE LOVE, WE CARE, WE SHARE AND WE PRAY FOR THE FAMILIES OF THE
+              WORLD.”
             </div>
           </div>
         </div>
@@ -758,8 +761,8 @@ function OnlineDonation() {
             <ShieldCheck size={23} />
             <p>
               Please confirm that these account details are current and
-              authorised before publishing or transferring funds. Never
-              rely on an unverified payment instruction.
+              authorised before publishing or transferring funds. Never rely on
+              an unverified payment instruction.
             </p>
           </div>
 
@@ -862,14 +865,19 @@ function OnlineDonation() {
           <div className="od-traditional-note">
             <CheckCircle2 size={22} />
             <p>
-              Donations may also be sent through DD, cheque or money order
-              to the GOD’S FAMILY address after contacting the ministry
-              to confirm the current payee name and postal details.
+              Donations may also be sent through DD, cheque or money order to
+              the GOD’S FAMILY address after contacting the ministry to confirm
+              the current payee name and postal details.
             </p>
           </div>
         </div>
       </section>
 
+      <VideoContainer
+        title="Ministry Videos"
+        categories={[requestedVideos.onlineDonation]}
+        columns={3}
+      />
       {/* FINAL MESSAGE */}
       <section className="od-final-section">
         <div className="od-container od-final-inner">
@@ -881,12 +889,12 @@ function OnlineDonation() {
           </p>
           <span className="od-final-divider" />
           <p className="od-final-blessing">
-            Together, let us share God's love, care for those in need and
-            bring hope to families around the world.
+            Together, let us share God's love, care for those in need and bring
+            hope to families around the world.
           </p>
           <strong>
-            WE LOVE, WE CARE, WE SHARE AND WE PRAY FOR THE FAMILIES OF
-            THE WORLD.
+            WE LOVE, WE CARE, WE SHARE AND WE PRAY FOR THE FAMILIES OF THE
+            WORLD.
           </strong>
         </div>
       </section>

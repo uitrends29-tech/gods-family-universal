@@ -1,4 +1,3 @@
-
 // src/pages/Donations/GeneralDonation.jsx
 
 import {
@@ -34,6 +33,8 @@ import {
 } from "lucide-react";
 
 import "../../styles/pages/donations/general-donation-page.css";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const contacts = [
   { display: "+91 8754054789", number: "918754054789" },
@@ -184,12 +185,7 @@ function HelpContactPanel({ title, subtitle }) {
   );
 }
 
-function GeneralBankCard({
-  title,
-  accountName,
-  accountNumber,
-  mobile,
-}) {
+function GeneralBankCard({ title, accountName, accountNumber, mobile }) {
   return (
     <article className="gd-bank-card">
       <div className="gd-bank-card-header">
@@ -240,9 +236,7 @@ function GeneralBankCard({
 
         <div className="gd-bank-row gd-bank-row-full">
           <span>Mobile Number</span>
-          <a href={`https://wa.me/${mobile.replace(/\D/g, "")}`}>
-            {mobile}
-          </a>
+          <a href={`https://wa.me/${mobile.replace(/\D/g, "")}`}>{mobile}</a>
         </div>
       </div>
     </article>
@@ -331,7 +325,9 @@ export default function GeneralDonation() {
               GENERAL DONATIONS
             </span>
 
-            <p className="gd-hero-overline">GOD’S FAMILY – THE UNIVERSAL FAMILY</p>
+            <p className="gd-hero-overline">
+              GOD’S FAMILY – THE UNIVERSAL FAMILY
+            </p>
 
             <h1>
               YOUR GENEROSITY
@@ -344,9 +340,7 @@ export default function GeneralDonation() {
               <span />
             </div>
 
-            <h2>
-              Your Generosity Can Help Us Serve God by Serving His People
-            </h2>
+            <h2>Your Generosity Can Help Us Serve God by Serving His People</h2>
 
             <p className="gd-hero-verse">
               “God loveth a cheerful giver.”
@@ -354,8 +348,8 @@ export default function GeneralDonation() {
             </p>
 
             <p className="gd-hero-description">
-              Together, let us share God's love, extend compassion to the
-              needy and bring hope to families around the world.
+              Together, let us share God's love, extend compassion to the needy
+              and bring hope to families around the world.
             </p>
 
             <a href="#gd-why-support" className="gd-hero-button">
@@ -419,25 +413,24 @@ export default function GeneralDonation() {
 
             <p>
               GOD’S FAMILY is a Christian ministry committed to serving God by
-              serving His people through prayer, evangelism, spiritual
-              guidance, discipleship, church development and love and
-              compassion activities.
+              serving His people through prayer, evangelism, spiritual guidance,
+              discipleship, church development and love and compassion
+              activities.
             </p>
 
             <p>
               Our heartfelt desire is to reach people and families who are
               suffering, struggling and in need of spiritual encouragement and
-              practical assistance. We seek to share the Gospel of Jesus
-              Christ, pray for those in distress, encourage families and
-              extend compassionate support to vulnerable people wherever
-              possible.
+              practical assistance. We seek to share the Gospel of Jesus Christ,
+              pray for those in distress, encourage families and extend
+              compassionate support to vulnerable people wherever possible.
             </p>
 
             <p>
-              To continue and develop these ministry activities, we welcome
-              the voluntary support of individuals, families, churches,
-              Christian organisations, prayer partners and well-wishers who
-              share our vision and mission.
+              To continue and develop these ministry activities, we welcome the
+              voluntary support of individuals, families, churches, Christian
+              organisations, prayer partners and well-wishers who share our
+              vision and mission.
             </p>
 
             <p>
@@ -449,10 +442,10 @@ export default function GeneralDonation() {
             <div className="gd-intro-highlight">
               <Heart size={21} />
               <p>
-                We sincerely believe that giving should come from a willing
-                and joyful heart. Therefore, we invite you to support GOD’S
-                FAMILY through voluntary donations according to your ability
-                and willingness.
+                We sincerely believe that giving should come from a willing and
+                joyful heart. Therefore, we invite you to support GOD’S FAMILY
+                through voluntary donations according to your ability and
+                willingness.
               </p>
             </div>
           </div>
@@ -495,9 +488,9 @@ export default function GeneralDonation() {
           <div className="gd-why-closing">
             <HandHeart size={27} />
             <p>
-              Your contribution may help support one or more of these
-              activities according to the needs of the ministry, available
-              resources and applicable requirements.
+              Your contribution may help support one or more of these activities
+              according to the needs of the ministry, available resources and
+              applicable requirements.
             </p>
           </div>
         </div>
@@ -535,8 +528,8 @@ export default function GeneralDonation() {
             <span className="gd-eyebrow">GENERAL DONATION PROCESS</span>
             <h2>How to Send Your General Donation</h2>
             <p>
-              Those who wish to support GOD’S FAMILY through traditional
-              banking methods may send their voluntary contributions by:
+              Those who wish to support GOD’S FAMILY through traditional banking
+              methods may send their voluntary contributions by:
             </p>
           </div>
 
@@ -556,7 +549,10 @@ export default function GeneralDonation() {
                 <Landmark size={30} />
               </div>
               <h3>Demand Draft (DD)</h3>
-              <p>Confirm the officially authorised payee name before issuing a DD.</p>
+              <p>
+                Confirm the officially authorised payee name before issuing a
+                DD.
+              </p>
             </article>
 
             <article className="gd-method-card">
@@ -565,7 +561,10 @@ export default function GeneralDonation() {
                 <Send size={30} />
               </div>
               <h3>Money Order</h3>
-              <p>Contact the ministry for the correct postal address and instructions.</p>
+              <p>
+                Contact the ministry for the correct postal address and
+                instructions.
+              </p>
             </article>
           </div>
 
@@ -573,11 +572,11 @@ export default function GeneralDonation() {
             <ShieldCheck size={25} />
             <p>
               Before sending your donation, kindly contact GOD’S FAMILY to
-              obtain the correct payee details, postal address and any
-              necessary instructions. Please ensure that cheques or demand
-              drafts are issued in the officially confirmed name of the
-              ministry or its authorised receiving entity. Do not send cash or
-              financial instruments to an unverified person or address.
+              obtain the correct payee details, postal address and any necessary
+              instructions. Please ensure that cheques or demand drafts are
+              issued in the officially confirmed name of the ministry or its
+              authorised receiving entity. Do not send cash or financial
+              instruments to an unverified person or address.
             </p>
           </div>
         </div>
@@ -710,9 +709,9 @@ export default function GeneralDonation() {
             </p>
 
             <p>
-              Give them wisdom, strength, peace and encouragement. Guide them
-              in every decision and help them remain faithful in love,
-              kindness and generosity.
+              Give them wisdom, strength, peace and encouragement. Guide them in
+              every decision and help them remain faithful in love, kindness and
+              generosity.
             </p>
 
             <p>
@@ -780,9 +779,9 @@ export default function GeneralDonation() {
             <div className="gd-voluntary-note">
               <ShieldCheck size={23} />
               <p>
-                Please remember: All donations are voluntary. No one is
-                required to contribute, and no spiritual blessing or
-                particular outcome is promised in exchange for a donation.
+                Please remember: All donations are voluntary. No one is required
+                to contribute, and no spiritual blessing or particular outcome
+                is promised in exchange for a donation.
               </p>
             </div>
 
@@ -795,7 +794,10 @@ export default function GeneralDonation() {
       </section>
 
       {/* DONATION PAYMENT METHODS */}
-      <section className="gd-payment-section gd-section-space" id="gd-payment-details">
+      <section
+        className="gd-payment-section gd-section-space"
+        id="gd-payment-details"
+      >
         <div className="gd-container">
           <div className="gd-section-heading">
             <span className="gd-eyebrow">DONATION PAYMENT INFORMATION</span>
@@ -838,12 +840,20 @@ export default function GeneralDonation() {
                 transfer.
               </p>
               <div className="gd-payment-contact-links">
-                <a href="https://wa.me/918754054789" target="_blank" rel="noreferrer">
+                <a
+                  href="https://wa.me/918754054789"
+                  target="_blank"
+                  rel="noreferrer"
+                >
                   <MessageCircle size={16} />
                   WhatsApp 8754054789
                   <ArrowUpRight size={14} />
                 </a>
-                <a href="https://wa.me/919677486631" target="_blank" rel="noreferrer">
+                <a
+                  href="https://wa.me/919677486631"
+                  target="_blank"
+                  rel="noreferrer"
+                >
                   <MessageCircle size={16} />
                   WhatsApp 9677486631
                   <ArrowUpRight size={14} />
@@ -967,6 +977,11 @@ export default function GeneralDonation() {
           </div>
         </div>
       </section>
+      <VideoContainer
+        title="Ministry Videos"
+        categories={[requestedVideos.generalDonations]}
+        columns={3}
+      />
 
       {/* CLOSING */}
       <section className="gd-closing-section">

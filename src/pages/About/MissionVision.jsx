@@ -1,4 +1,3 @@
-
 import {
   Heart,
   HeartHandshake,
@@ -68,7 +67,8 @@ const visionPoints = [
   {
     icon: Globe,
     title: "A Worldwide Family",
-    description: "A worldwide family united through love, prayer and compassion.",
+    description:
+      "A worldwide family united through love, prayer and compassion.",
   },
   {
     icon: Home,
@@ -78,32 +78,38 @@ const visionPoints = [
   {
     icon: Cross,
     title: "Knowing Jesus Christ",
-    description: "People encouraged to know Jesus Christ and receive salvation.",
+    description:
+      "People encouraged to know Jesus Christ and receive salvation.",
   },
   {
     icon: HeartHandshake,
     title: "Care for the Suffering",
-    description: "Suffering individuals receiving prayer, comfort and practical support.",
+    description:
+      "Suffering individuals receiving prayer, comfort and practical support.",
   },
   {
     icon: Baby,
     title: "Loving Care for the Needy",
-    description: "Children, widows, orphans and disadvantaged people receiving loving care.",
+    description:
+      "Children, widows, orphans and disadvantaged people receiving loving care.",
   },
   {
     icon: GraduationCap,
     title: "Spiritual Growth",
-    description: "Christian believers growing in faith, holiness and spiritual maturity.",
+    description:
+      "Christian believers growing in faith, holiness and spiritual maturity.",
   },
   {
     icon: MessageCircle,
     title: "Gospel Through Modern Media",
-    description: "The Gospel reaching people through personal evangelism and modern media.",
+    description:
+      "The Gospel reaching people through personal evangelism and modern media.",
   },
   {
     icon: Church,
     title: "Christian Fellowship",
-    description: "Prayer fellowships and Christian communities established in different places.",
+    description:
+      "Prayer fellowships and Christian communities established in different places.",
   },
 ];
 
@@ -185,7 +191,6 @@ function PrayerContactPanel({ type, title, description, Icon }) {
 function MissionVision() {
   return (
     <main className="mission-vision-page">
-
       {/* HERO */}
       <section className="mv-hero">
         <div className="mv-hero-frame" />
@@ -213,16 +218,16 @@ function MissionVision() {
           <h2>The Mission and Vision of GOD’S FAMILY</h2>
 
           <p>
-            The mission and vision of GOD’S FAMILY are founded upon the
-            love of Almighty God, the teachings of the Holy Bible and
-            the life-changing message of our Lord Jesus Christ.
+            The mission and vision of GOD’S FAMILY are founded upon the love of
+            Almighty God, the teachings of the Holy Bible and the life-changing
+            message of our Lord Jesus Christ.
           </p>
 
           <p>
-            Our primary desire is to pray for, encourage, serve and
-            spiritually strengthen the people and families of the world
-            who are passing through various kinds of difficulties,
-            suffering and challenging circumstances.
+            Our primary desire is to pray for, encourage, serve and spiritually
+            strengthen the people and families of the world who are passing
+            through various kinds of difficulties, suffering and challenging
+            circumstances.
           </p>
         </div>
       </section>
@@ -243,9 +248,7 @@ function MissionVision() {
               return (
                 <article className="mv-mission-pillar" key={pillar.number}>
                   <div className="mv-pillar-top">
-                    <span className="mv-pillar-number">
-                      {pillar.number}
-                    </span>
+                    <span className="mv-pillar-number">{pillar.number}</span>
                     <div className="mv-pillar-icon">
                       <Icon size={29} strokeWidth={1.6} />
                     </div>
@@ -258,16 +261,19 @@ function MissionVision() {
 
                     {pillar.situations && (
                       <div className="mv-situation-list">
-                        <h4>We desire to pray for individuals and families experiencing:</h4>
+                        <h4>
+                          We desire to pray for individuals and families
+                          experiencing:
+                        </h4>
                         <ul>
                           {pillar.situations.map((situation) => (
                             <li key={situation}>{situation}</li>
                           ))}
                         </ul>
                         <p className="mv-pillar-closing">
-                          We desire to remember these people in our prayers
-                          and extend encouragement, spiritual support and
-                          practical assistance wherever possible.
+                          We desire to remember these people in our prayers and
+                          extend encouragement, spiritual support and practical
+                          assistance wherever possible.
                         </p>
                       </div>
                     )}
@@ -293,8 +299,8 @@ function MissionVision() {
             <span className="mv-eyebrow">WE ARE HERE FOR YOU</span>
             <h2>24/7 Hours Prayer Helpline</h2>
             <p>
-              Whatever you are going through, you are welcome to reach
-              out to us for prayer and encouragement.
+              Whatever you are going through, you are welcome to reach out to us
+              for prayer and encouragement.
             </p>
           </div>
 
@@ -374,13 +380,16 @@ function MissionVision() {
           </p>
 
           <p>
-            We understand that this is a great responsibility. Therefore,
-            we seek God's wisdom, guidance and strength in every activity.
+            We understand that this is a great responsibility. Therefore, we
+            seek God's wisdom, guidance and strength in every activity.
           </p>
 
           <div className="mv-motto">
             <Sparkles size={25} />
-            <span>WE LOVE, WE CARE, WE SHARE AND WE PRAY FOR THE FAMILIES OF THE WORLD.</span>
+            <span>
+              WE LOVE, WE CARE, WE SHARE AND WE PRAY FOR THE FAMILIES OF THE
+              WORLD.
+            </span>
           </div>
         </div>
       </section>
@@ -428,30 +437,27 @@ function MissionVision() {
           <span className="mv-eyebrow">TOGETHER IN GOD'S SERVICE</span>
           <h2>Become a Partner in Our Mission</h2>
 
-          <p className="mv-partner-greeting">
-            Dear Beloved Friends,
+          <p className="mv-partner-greeting">Dear Beloved Friends,</p>
+
+          <p>
+            A worldwide mission requires worldwide prayer, participation and
+            partnership.
           </p>
 
           <p>
-            A worldwide mission requires worldwide prayer, participation
-            and partnership.
+            We lovingly invite churches, Christian fellowships, prayer partners,
+            individuals and families to join hands with GOD’S FAMILY MINISTRY.
           </p>
 
           <p>
-            We lovingly invite churches, Christian fellowships, prayer
-            partners, individuals and families to join hands with
-            GOD’S FAMILY MINISTRY.
+            Your prayers and voluntary financial support will help us extend our
+            ministry activities, reach more people with the Gospel and assist
+            those who are poor, needy and suffering.
           </p>
 
           <p>
-            Your prayers and voluntary financial support will help us
-            extend our ministry activities, reach more people with the
-            Gospel and assist those who are poor, needy and suffering.
-          </p>
-
-          <p>
-            Let us unite our hearts and resources to serve humanity
-            and glorify the name of our Lord Jesus Christ.
+            Let us unite our hearts and resources to serve humanity and glorify
+            the name of our Lord Jesus Christ.
           </p>
 
           <div className="mv-partner-signature">
@@ -461,18 +467,20 @@ function MissionVision() {
           </div>
         </div>
       </section>
+      <VideoContainer
+        title="Ministry Videos"
+        categories={[requestedVideos.missionAndVision]}
+        columns={3}
+      />
 
       {/* FINAL BANNER */}
       <section className="mv-final-banner">
         <div className="mv-final-content">
           <Cross size={33} />
           <h2>United in Love, Prayer and Compassion</h2>
-          <p>
-            Together, let us serve God by serving His people.
-          </p>
+          <p>Together, let us serve God by serving His people.</p>
         </div>
       </section>
-
     </main>
   );
 }

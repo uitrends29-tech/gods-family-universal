@@ -1,31 +1,336 @@
 
-.whatsapp-button {
-  position: fixed;
-  right: 25px;
-  bottom: 25px;
-  width: 56px;
-  height: 56px;
-  background: #25d366;
-  color: #ffffff;
-  border-radius: 50%;
+/* =========================================================
+   WHATSAPP SPIRITUAL GROUPS
+   MATCHING GOD'S FAMILY WHATSAPP MINISTRY DESIGN
+========================================================= */
+
+.wa-section {
+  position: relative;
+  padding: 85px 20px;
+  overflow: hidden;
+  background: #f7f5f1;
+  color: #263449;
+}
+
+.wa-section .container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* SECTION HEADING */
+
+.wa-section-heading {
+  max-width: 850px;
+  margin: 0 auto 38px;
+  text-align: center;
+}
+
+.wa-section-heading h2 {
+  margin: 12px 0 18px;
+  color: #0b1e41;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(27px, 3vw, 38px);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.wa-section-heading p {
+  margin: 0 auto 12px;
+  color: #647084;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.wa-section-heading strong {
+  color: #0b1e41;
+  font-weight: 700;
+}
+
+/* GROUP RULES */
+
+.wa-group-rules {
+  position: relative;
+  margin: 0 auto 45px;
+  padding: 30px 32px;
+  background: #ffffff;
+  border: 1px solid #e8e1d5;
+  border-left: 5px solid #d4a64a;
+  border-radius: 14px;
+  box-shadow: 0 8px 28px rgba(11, 30, 65, 0.055);
+}
+
+.wa-group-rules h3 {
+  margin: 0 0 15px;
+  color: #0b1e41;
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.wa-group-rules > p {
+  margin: 0;
+  color: #647084;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.wa-group-rules ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px 25px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.wa-group-rules li {
+  position: relative;
+  padding-left: 25px;
+  color: #47566b;
+  font-size: 13.5px;
+  line-height: 1.8;
+}
+
+.wa-group-rules li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 1px;
+  color: #b58a3b;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+/* STATE GROUP HEADING */
+
+.wa-state-groups-heading {
+  margin: 0 0 25px;
+  text-align: center;
+}
+
+.wa-state-groups-heading h3 {
+  margin: 0;
+  color: #0b1e41;
+  font-family: "Playfair Display", serif;
+  font-size: 27px;
+  font-weight: 700;
+}
+
+/* STATE GROUP GRID */
+
+.wa-state-groups-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.wa-state-group-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  min-height: 75px;
+  padding: 16px 17px;
+  background: #ffffff;
+  border: 1px solid #e9e4dc;
+  border-radius: 11px;
+  box-shadow: 0 3px 12px rgba(11, 30, 65, 0.035);
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.wa-state-group-card:hover {
+  transform: translateY(-4px);
+  border-color: #d4a64a;
+  box-shadow: 0 9px 22px rgba(11, 30, 65, 0.09);
+}
+
+.wa-state-group-card > span {
   display: flex;
   align-items: center;
   justify-content: center;
-  z-index: 999;
-  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.2);
-  text-decoration: none;
-  transition: transform 0.3s ease;
+  flex-shrink: 0;
+  width: 37px;
+  height: 37px;
+  border-radius: 9px;
+  background: #f5eee0;
+  color: #9b742e;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
 }
 
-.whatsapp-button:hover {
-  transform: scale(1.1);
+.wa-state-group-card p {
+  margin: 0;
+  color: #263449;
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
 }
 
-@media (max-width: 576px) {
-  .whatsapp-button {
-    right: 16px;
-    bottom: 16px;
-    width: 50px;
-    height: 50px;
+/* JOINING HELP */
+
+.wa-group-help {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin-top: 40px;
+  padding: 28px 30px;
+  background: #3d1738;
+  border: 1px solid rgba(212, 166, 74, 0.35);
+  border-radius: 14px;
+  box-shadow: 0 10px 28px rgba(11, 30, 65, 0.13);
+}
+
+.wa-group-help::before {
+  content: "";
+  flex-shrink: 0;
+  width: 4px;
+  align-self: stretch;
+  border-radius: 5px;
+  background: #d4a64a;
+}
+
+.wa-group-help h3 {
+  margin: 0 0 9px;
+  color: #e8c47e;
+  font-family: "Playfair Display", serif;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.wa-group-help p {
+  margin: 0;
+  color: #e0e7f0;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* =========================================================
+   RESPONSIVE DESIGN
+========================================================= */
+
+@media (max-width: 992px) {
+  .wa-state-groups-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .wa-section {
+    padding: 70px 20px;
+  }
+}
+
+@media (max-width: 650px) {
+  .wa-section {
+    padding: 55px 15px;
+  }
+
+  .wa-section-heading {
+    margin-bottom: 28px;
+  }
+
+  .wa-section-heading h2 {
+    font-size: 25px;
+    line-height: 1.4;
+  }
+
+  .wa-section-heading p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .wa-group-rules {
+    margin-bottom: 32px;
+    padding: 21px 17px;
+  }
+
+  .wa-group-rules h3 {
+    font-size: 19px;
+    line-height: 1.45;
+  }
+
+  .wa-group-rules > p {
+    font-size: 13px;
+  }
+
+  .wa-group-rules ul {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin-top: 17px;
+  }
+
+  .wa-group-rules li {
+    font-size: 12.5px;
+    line-height: 1.75;
+  }
+
+  .wa-state-groups-heading {
+    margin-bottom: 20px;
+  }
+
+  .wa-state-groups-heading h3 {
+    font-size: 22px;
+    line-height: 1.4;
+  }
+
+  .wa-state-groups-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .wa-state-group-card {
+    min-height: 65px;
+    padding: 13px 14px;
+  }
+
+  .wa-state-group-card > span {
+    width: 34px;
+    height: 34px;
+    font-size: 11px;
+  }
+
+  .wa-state-group-card p {
+    font-size: 13px;
+  }
+
+  .wa-group-help {
+    gap: 13px;
+    margin-top: 28px;
+    padding: 22px 17px;
+  }
+
+  .wa-group-help h3 {
+    font-size: 18px;
+  }
+
+  .wa-group-help p {
+    font-size: 12.5px;
+    line-height: 1.8;
+  }
+}
+
+@media (max-width: 380px) {
+  .wa-section {
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+
+  .wa-section-heading h2 {
+    font-size: 22px;
+  }
+
+  .wa-group-rules {
+    padding: 18px 14px;
+  }
+
+  .wa-state-group-card {
+    gap: 10px;
+    padding: 12px;
   }
 }

@@ -21,6 +21,8 @@ import {
 
 import "../../styles/pages/evangelism/soulwinning-page.css";
 import SEO from "../../components/common/SEO";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const whatsappNumbers = [
   "918754054789",
@@ -719,6 +721,11 @@ export default function SoulWinning() {
             </blockquote>
           </div>
         </section>
+        <VideoContainer
+          title="Ministry Videos"
+          categories={[requestedVideos.soulWinning]}
+          columns={3}
+        />
 
         {/* MOTTO AND CLOSING */}
         <section className="soul-closing">

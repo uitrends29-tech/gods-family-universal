@@ -1,4 +1,3 @@
-
 import React from "react";
 import {
   Heart,
@@ -23,6 +22,8 @@ import {
 
 import "../../styles/pages/compassion-ministries/visiting-the-sick-page.css";
 import PoorChildrenImages from "../Gallery/PoorChildrenImages";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const phoneNumbers = [
   "918754054789",
@@ -150,7 +151,9 @@ function WhatsAppContacts({ title, subtitle }) {
             className="vts-contact-link"
           >
             <MessageCircle size={17} />
-            <span>+{number.slice(0, 2)} {number.slice(2, 6)} {number.slice(6, 10)}</span>
+            <span>
+              +{number.slice(0, 2)} {number.slice(2, 6)} {number.slice(6, 10)}
+            </span>
             <ArrowRight size={15} />
           </a>
         ))}
@@ -297,9 +300,9 @@ export default function VisitingTheSick() {
             Sickness is one of the most painful and challenging experiences in
             human life. When someone becomes seriously ill, the entire family
             may experience fear, anxiety, helplessness and emotional suffering.
-            A hospital bed, a long period of medical treatment, a chronic illness
-            or being bedridden at home can bring loneliness, discouragement and
-            uncertainty about the future.
+            A hospital bed, a long period of medical treatment, a chronic
+            illness or being bedridden at home can bring loneliness,
+            discouragement and uncertainty about the future.
           </p>
 
           <p>
@@ -326,8 +329,8 @@ export default function VisitingTheSick() {
           <p>
             Therefore, through our VISITING THE SICK AND HEALING PRAYER
             MINISTRY, we reach out to sick and suffering individuals and their
-            families through telephone calls, WhatsApp, email, social media,
-            our website and personal visits.
+            families through telephone calls, WhatsApp, email, social media, our
+            website and personal visits.
           </p>
 
           <div className="vts-intro-highlight">
@@ -346,7 +349,9 @@ export default function VisitingTheSick() {
           <div className="vts-number-heading">
             <span className="vts-section-number">01</span>
             <div>
-              <span className="vts-eyebrow">REACHING PEOPLE THROUGH PRAYER</span>
+              <span className="vts-eyebrow">
+                REACHING PEOPLE THROUGH PRAYER
+              </span>
               <h2>HEALING PRAYER THROUGH PHONE CALLS AND WHATSAPP</h2>
             </div>
           </div>
@@ -403,8 +408,8 @@ export default function VisitingTheSick() {
               <span className="vts-eyebrow">WE ARE READY TO PRAY</span>
               <h3>Need Healing Prayer?</h3>
               <p>
-                Contact GOD’S FAMILY MINISTRY and share your prayer request.
-                We would be privileged to pray with you.
+                Contact GOD’S FAMILY MINISTRY and share your prayer request. We
+                would be privileged to pray with you.
               </p>
 
               <WhatsAppContacts
@@ -477,8 +482,8 @@ export default function VisitingTheSick() {
               <p>
                 Sometimes a short visit, a sincere prayer, a kind word or a
                 caring presence can bring great comfort to someone who is
-                suffering. Our desire is to become instruments of God’s love
-                and compassion to those who need encouragement most.
+                suffering. Our desire is to become instruments of God’s love and
+                compassion to those who need encouragement most.
               </p>
               <p className="vts-privacy-note">
                 <ShieldCheck size={16} />
@@ -496,7 +501,9 @@ export default function VisitingTheSick() {
           <div className="vts-number-heading">
             <span className="vts-section-number">03</span>
             <div>
-              <span className="vts-eyebrow">INTERCESSION & SPIRITUAL SUPPORT</span>
+              <span className="vts-eyebrow">
+                INTERCESSION & SPIRITUAL SUPPORT
+              </span>
               <h2>SPECIAL HEALING AND FASTING PRAYER MINISTRY</h2>
             </div>
           </div>
@@ -519,10 +526,10 @@ export default function VisitingTheSick() {
               </p>
 
               <p>
-                We bring their names and prayer requests before Almighty God
-                and pray for His mercy, strength, healing and comfort. We pray
-                for people suffering from different illnesses and infirmities,
-                and for those who are undergoing surgery, treatment or recovery.
+                We bring their names and prayer requests before Almighty God and
+                pray for His mercy, strength, healing and comfort. We pray for
+                people suffering from different illnesses and infirmities, and
+                for those who are undergoing surgery, treatment or recovery.
               </p>
 
               <div className="vts-fasting-list-heading">
@@ -552,10 +559,10 @@ export default function VisitingTheSick() {
               <p>
                 We believe in God’s power to heal, but we also recognise that
                 each person’s circumstances and recovery journey may be
-                different. We do not promise guaranteed healing or miracles.
-                We encourage everyone to continue appropriate medical treatment
-                and follow the advice of qualified healthcare professionals
-                while seeking God’s help through prayer.
+                different. We do not promise guaranteed healing or miracles. We
+                encourage everyone to continue appropriate medical treatment and
+                follow the advice of qualified healthcare professionals while
+                seeking God’s help through prayer.
               </p>
             </div>
           </div>
@@ -654,8 +661,8 @@ export default function VisitingTheSick() {
                 <p>
                   Please share only the personal and medical information
                   necessary for your prayer request. We will treat your request
-                  with care and respect. Hospital and home visits are subject
-                  to availability, distance, patient consent and applicable
+                  with care and respect. Hospital and home visits are subject to
+                  availability, distance, patient consent and applicable
                   hospital rules.
                 </p>
               </div>
@@ -668,8 +675,8 @@ export default function VisitingTheSick() {
               <span className="vts-eyebrow">WE ARE HERE TO PRAY FOR YOU</span>
               <h3>Healing Prayer and Visiting the Sick</h3>
               <p>
-                Send your prayer request through WhatsApp. Our ministry would
-                be glad to stand with you in prayer.
+                Send your prayer request through WhatsApp. Our ministry would be
+                glad to stand with you in prayer.
               </p>
 
               <WhatsAppContacts
@@ -680,9 +687,15 @@ export default function VisitingTheSick() {
               <div className="vts-other-platforms">
                 <p>You may also send your prayer requests through:</p>
                 <div>
-                  <span><MessageCircle size={15} /> Website</span>
-                  <span><MessageCircle size={15} /> Email</span>
-                  <span><Users size={15} /> Social Media</span>
+                  <span>
+                    <MessageCircle size={15} /> Website
+                  </span>
+                  <span>
+                    <MessageCircle size={15} /> Email
+                  </span>
+                  <span>
+                    <Users size={15} /> Social Media
+                  </span>
                 </div>
                 <small>
                   Facebook and Instagram platforms are also available for
@@ -720,10 +733,10 @@ export default function VisitingTheSick() {
             </p>
             <p>
               We warmly invite you to become a prayer partner, volunteer or
-              supporter of this ministry. Your voluntary contributions can
-              help us reach more sick people through hospital visits, home
-              visits, telephone prayer support, outreach activities and
-              compassionate assistance.
+              supporter of this ministry. Your voluntary contributions can help
+              us reach more sick people through hospital visits, home visits,
+              telephone prayer support, outreach activities and compassionate
+              assistance.
             </p>
           </div>
 
@@ -735,28 +748,30 @@ export default function VisitingTheSick() {
               <span className="vts-eyebrow">SERVE WITH COMPASSION</span>
               <h3>YOU CAN SUPPORT US BY</h3>
               <p>
-                Every act of kindness can become a source of hope to someone
-                who is suffering.
+                Every act of kindness can become a source of hope to someone who
+                is suffering.
               </p>
             </div>
 
-            <NumberedList
-              items={supportWays}
-              className="vts-support-list"
-            />
+            <NumberedList items={supportWays} className="vts-support-list" />
           </div>
 
           <div className="vts-support-closing">
             <Heart size={23} />
             <p>
               Every prayer, every visit, every helping hand and every
-              contribution offered with love can make a meaningful difference
-              in someone’s life.
+              contribution offered with love can make a meaningful difference in
+              someone’s life.
             </p>
           </div>
         </div>
         <PoorChildrenImages />
       </section>
+      <VideoContainer
+        title="Ministry Videos"
+        categories={[requestedVideos.visitingTheSick]}
+        columns={3}
+      />
 
       {/* FINAL INVITATION */}
       <section className="vts-final-cta">
@@ -777,7 +792,8 @@ export default function VisitingTheSick() {
             <span>Serving God by Serving His People</span>
           </div>
           <div className="vts-final-motto">
-            We Love, We Care, We Share and We Pray for the Families of the World.
+            We Love, We Care, We Share and We Pray for the Families of the
+            World.
           </div>
           <a href="#vts-contact" className="vts-final-button">
             JOIN HANDS WITH US

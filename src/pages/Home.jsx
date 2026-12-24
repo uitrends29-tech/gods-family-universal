@@ -19,6 +19,8 @@ import SEO from "../components/common/SEO";
 import MinistryFormsSection from "../components/home/MinistryFormsSection";
 import CombinedMinistryImages from "./Gallery/CombinedMinistryImages";
 import "../styles/home.css";
+import VideoContainer from "../components/common/VideoContainer";
+import requestedVideos from "../data/youtubeVideos/requestedVideos";
 
 function Home() {
   return (
@@ -45,13 +47,27 @@ function Home() {
       <HomeImageSlider />
       <DonationInvitationSection />
       <div className="home-section-images">
-      <h2>LOVE AND COMPASSION TO THE DESTITUTE</h2>
-      <CombinedMinistryImages />
-      <p>Your Kindness Can Change a Life. Join Us in Bringing Hope to The Hopeless and Comfort to The Suffering.</p>
+        <h2>LOVE AND COMPASSION TO THE DESTITUTE</h2>
+        <CombinedMinistryImages />
+        <p>
+          Your Kindness Can Change a Life. Join Us in Bringing Hope to The
+          Hopeless and Comfort to The Suffering.
+        </p>
       </div>
       <FounderTestimonials />
       <DonationSection />
       <MinistryFormsSection />
+      <VideoContainer
+        title="Pastor P. R. Pani – Ministry Videos"
+        categories={[requestedVideos.pastorPRPani]}
+        columns={3}
+      />
+
+      <VideoContainer
+        title="Sister Christina Pani – Ministry Videos"
+        categories={[requestedVideos.sisterChristinaPani]}
+        columns={3}
+      />
     </>
   );
 }

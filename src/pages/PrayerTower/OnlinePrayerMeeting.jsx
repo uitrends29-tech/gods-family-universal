@@ -1,4 +1,3 @@
-
 import {
   Heart,
   HandHeart,
@@ -27,6 +26,8 @@ import {
 } from "lucide-react";
 import { Link } from "react-router-dom";
 import "../../styles/pages/online-prayer-meeting.css";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const prayerNumbers = [
   "+91 8754054789",
@@ -109,15 +110,42 @@ const prayerServices = [
 ];
 
 const dailySchedule = [
-  { day: "Every day", prayer: "Morning Prayer", time: "04:00 AM – 06:00 AM", icon: Sunrise },
-  { day: "Every day", prayer: "Afternoon Prayer", time: "12:00 PM – 01:00 PM", icon: Sun },
-  { day: "Every day", prayer: "Night Prayer", time: "08:00 PM – 10:00 PM", icon: Moon },
+  {
+    day: "Every day",
+    prayer: "Morning Prayer",
+    time: "04:00 AM – 06:00 AM",
+    icon: Sunrise,
+  },
+  {
+    day: "Every day",
+    prayer: "Afternoon Prayer",
+    time: "12:00 PM – 01:00 PM",
+    icon: Sun,
+  },
+  {
+    day: "Every day",
+    prayer: "Night Prayer",
+    time: "08:00 PM – 10:00 PM",
+    icon: Moon,
+  },
 ];
 
 const fastingSchedule = [
-  { day: "Every Tuesday", prayer: "Fasting Prayer", time: "12:00 PM – 02:00 PM" },
-  { day: "Every Thursday", prayer: "Fasting Prayer", time: "12:00 PM – 02:00 PM" },
-  { day: "Every Friday", prayer: "Fasting Prayer", time: "12:00 PM – 02:00 PM" },
+  {
+    day: "Every Tuesday",
+    prayer: "Fasting Prayer",
+    time: "12:00 PM – 02:00 PM",
+  },
+  {
+    day: "Every Thursday",
+    prayer: "Fasting Prayer",
+    time: "12:00 PM – 02:00 PM",
+  },
+  {
+    day: "Every Friday",
+    prayer: "Fasting Prayer",
+    time: "12:00 PM – 02:00 PM",
+  },
 ];
 
 const bibleVerses = [
@@ -156,16 +184,24 @@ function PrayerContactPanel({ type = "phone" }) {
   const Icon = isWhatsApp ? MessageCircle : Phone;
 
   return (
-    <div className={`opm-contact-panel ${isWhatsApp ? "opm-whatsapp-panel" : "opm-phone-panel"}`}>
+    <div
+      className={`opm-contact-panel ${isWhatsApp ? "opm-whatsapp-panel" : "opm-phone-panel"}`}
+    >
       <div className="opm-contact-icon">
         <Icon size={25} />
       </div>
 
       <div className="opm-contact-content">
         <span className="opm-contact-label">
-          {isWhatsApp ? "WHATSAPP PRAYER SUPPORT" : "ONLINE PRAYER PHONE SUPPORT"}
+          {isWhatsApp
+            ? "WHATSAPP PRAYER SUPPORT"
+            : "ONLINE PRAYER PHONE SUPPORT"}
         </span>
-        <h3>{isWhatsApp ? "Connect With Us on WhatsApp" : "Speak With Our Prayer Team"}</h3>
+        <h3>
+          {isWhatsApp
+            ? "Connect With Us on WhatsApp"
+            : "Speak With Our Prayer Team"}
+        </h3>
         <p>
           {isWhatsApp
             ? "Send your prayer request or contact us for online meeting details."
@@ -206,9 +242,7 @@ export default function OnlinePrayerMeeting() {
           </span>
           <h1>WELCOME TO GOD’S FAMILY ONLINE PRAYER TOWER</h1>
           <div className="opm-hero-line" />
-          <p>
-            United in Prayer, Connected by Faith, Love and Hope
-          </p>
+          <p>United in Prayer, Connected by Faith, Love and Hope</p>
           <a href="#opm-schedule" className="opm-hero-button">
             View Prayer Schedule <ArrowRight size={17} />
           </a>
@@ -227,7 +261,9 @@ export default function OnlinePrayerMeeting() {
           <Cross size={34} />
         </div>
         <div className="opm-welcome-content">
-          <span className="opm-section-kicker">A WORLDWIDE PRAYER MINISTRY</span>
+          <span className="opm-section-kicker">
+            A WORLDWIDE PRAYER MINISTRY
+          </span>
           <h2>Connected Through Prayer, Strengthened Through Faith</h2>
           <p>
             We warmly welcome you to the GOD’S FAMILY ONLINE PRAYER TOWER, an
@@ -257,19 +293,31 @@ export default function OnlinePrayerMeeting() {
         </div>
         <div className="opm-platform-item">
           <Video size={25} />
-          <div><strong>Google Meet</strong><span>Online prayer meetings</span></div>
+          <div>
+            <strong>Google Meet</strong>
+            <span>Online prayer meetings</span>
+          </div>
         </div>
         <div className="opm-platform-item">
           <Headphones size={25} />
-          <div><strong>Zoom</strong><span>Prayer and fellowship</span></div>
+          <div>
+            <strong>Zoom</strong>
+            <span>Prayer and fellowship</span>
+          </div>
         </div>
         <div className="opm-platform-item">
           <MessageCircle size={25} />
-          <div><strong>WhatsApp</strong><span>Prayer requests and support</span></div>
+          <div>
+            <strong>WhatsApp</strong>
+            <span>Prayer requests and support</span>
+          </div>
         </div>
         <div className="opm-platform-item">
           <Phone size={25} />
-          <div><strong>Mobile Calls</strong><span>Personal prayer support</span></div>
+          <div>
+            <strong>Mobile Calls</strong>
+            <span>Personal prayer support</span>
+          </div>
         </div>
       </section>
 
@@ -278,7 +326,10 @@ export default function OnlinePrayerMeeting() {
         <div className="opm-section-heading">
           <span className="opm-section-kicker">HOW WE PRAY FOR YOU</span>
           <h2>OUR ONLINE PRAYER SERVICES</h2>
-          <p>We provide prayer and spiritual encouragement for the following needs:</p>
+          <p>
+            We provide prayer and spiritual encouragement for the following
+            needs:
+          </p>
         </div>
 
         <div className="opm-services-grid">
@@ -288,7 +339,9 @@ export default function OnlinePrayerMeeting() {
               <article className="opm-service-card" key={service.number}>
                 <div className="opm-service-top">
                   <span className="opm-service-number">{service.number}</span>
-                  <div className="opm-service-icon"><Icon size={25} /></div>
+                  <div className="opm-service-icon">
+                    <Icon size={25} />
+                  </div>
                 </div>
                 <h3>{service.title}</h3>
                 <p>{service.description}</p>
@@ -302,7 +355,9 @@ export default function OnlinePrayerMeeting() {
       {/* Contact panels */}
       <section className="opm-contact-section">
         <div className="opm-contact-heading">
-          <span className="opm-section-kicker">WE ARE HERE TO PRAY WITH YOU</span>
+          <span className="opm-section-kicker">
+            WE ARE HERE TO PRAY WITH YOU
+          </span>
           <h2>ONLINE PRAYER AND COUNSELLING CONTACT</h2>
           <p>Reach our prayer team through phone or WhatsApp.</p>
         </div>
@@ -317,13 +372,18 @@ export default function OnlinePrayerMeeting() {
         <div className="opm-section-heading">
           <span className="opm-section-kicker">JOIN US IN PRAYER</span>
           <h2>GOOGLE MEET ONLINE PRAYER MEETING SCHEDULE</h2>
-          <p>We warmly invite you to participate in our regular online prayer meetings.</p>
+          <p>
+            We warmly invite you to participate in our regular online prayer
+            meetings.
+          </p>
         </div>
 
         <div className="opm-schedule-layout">
           <div className="opm-schedule-main">
             <div className="opm-schedule-title">
-              <div><Sunrise size={25} /></div>
+              <div>
+                <Sunrise size={25} />
+              </div>
               <div>
                 <span>DAILY SCHEDULE</span>
                 <h3>DAILY PRAYER MEETINGS</h3>
@@ -332,7 +392,11 @@ export default function OnlinePrayerMeeting() {
             <div className="opm-schedule-table-wrap">
               <table className="opm-schedule-table">
                 <thead>
-                  <tr><th>Day</th><th>Prayer Meeting</th><th>Time</th></tr>
+                  <tr>
+                    <th>Day</th>
+                    <th>Prayer Meeting</th>
+                    <th>Time</th>
+                  </tr>
                 </thead>
                 <tbody>
                   {dailySchedule.map((item) => {
@@ -340,7 +404,12 @@ export default function OnlinePrayerMeeting() {
                     return (
                       <tr key={item.prayer}>
                         <td>{item.day}</td>
-                        <td><span className="opm-table-prayer"><Icon size={18} />{item.prayer}</span></td>
+                        <td>
+                          <span className="opm-table-prayer">
+                            <Icon size={18} />
+                            {item.prayer}
+                          </span>
+                        </td>
                         <td className="opm-table-time">{item.time}</td>
                       </tr>
                     );
@@ -351,7 +420,9 @@ export default function OnlinePrayerMeeting() {
           </div>
 
           <div className="opm-fasting-card">
-            <div className="opm-fasting-icon"><Cross size={27} /></div>
+            <div className="opm-fasting-icon">
+              <Cross size={27} />
+            </div>
             <span className="opm-fasting-kicker">SPECIAL PRAYER TIME</span>
             <h3>GOOGLE MEET ONLINE FASTING PRAYER SCHEDULE</h3>
             <h4>SPECIAL FASTING PRAYER MEETINGS</h4>
@@ -382,11 +453,19 @@ export default function OnlinePrayerMeeting() {
         <div className="opm-number-band-content">
           <span>ONLINE PRAYER HELPLINE / WHATSAPP NUMBERS</span>
           <h2>We Would Be Glad to Hear From You</h2>
-          <p>Contact us for prayer support, counselling and online meeting details.</p>
+          <p>
+            Contact us for prayer support, counselling and online meeting
+            details.
+          </p>
         </div>
         <div className="opm-number-band-list">
           {prayerNumbers.map((number) => (
-            <a href={`https://wa.me/${number.replace(/\D/g, "")}`} key={number} target="_blank" rel="noreferrer">
+            <a
+              href={`https://wa.me/${number.replace(/\D/g, "")}`}
+              key={number}
+              target="_blank"
+              rel="noreferrer"
+            >
               <MessageCircle size={17} /> {number}
             </a>
           ))}
@@ -396,14 +475,20 @@ export default function OnlinePrayerMeeting() {
       {/* Bible verses */}
       <section className="opm-verses opm-section">
         <div className="opm-section-heading">
-          <span className="opm-section-kicker">STRENGTHENED BY THE WORD OF GOD</span>
+          <span className="opm-section-kicker">
+            STRENGTHENED BY THE WORD OF GOD
+          </span>
           <h2>HOLY BIBLE VERSES – PRAYER AND FAITH</h2>
-          <p>God hears the prayers of His people. Let us come to Him in faith.</p>
+          <p>
+            God hears the prayers of His people. Let us come to Him in faith.
+          </p>
         </div>
         <div className="opm-verses-grid">
           {bibleVerses.map((verse, index) => (
             <article className="opm-verse-card" key={verse.reference}>
-              <span className="opm-verse-index">{String(index + 1).padStart(2, "0")}</span>
+              <span className="opm-verse-index">
+                {String(index + 1).padStart(2, "0")}
+              </span>
               <BookOpen size={22} className="opm-verse-icon" />
               <h3>{verse.reference}</h3>
               <p>“{verse.text}”</p>
@@ -414,7 +499,9 @@ export default function OnlinePrayerMeeting() {
 
       {/* Become a prayer partner */}
       <section className="opm-partner-section">
-        <div className="opm-partner-decoration"><HandHeart size={70} /></div>
+        <div className="opm-partner-decoration">
+          <HandHeart size={70} />
+        </div>
         <div className="opm-partner-content">
           <span className="opm-section-kicker">JOIN HANDS WITH US</span>
           <h2>BECOME A PRAYER PARTNER AND SUPPORT OUR ONLINE MINISTRY</h2>
@@ -455,7 +542,10 @@ export default function OnlinePrayerMeeting() {
       </section>
 
       {/* Contact details */}
-      <section className="opm-contact-details opm-section" id="opm-contact-details">
+      <section
+        className="opm-contact-details opm-section"
+        id="opm-contact-details"
+      >
         <div className="opm-contact-details-heading">
           <span className="opm-section-kicker">CONTACT AND CONNECT</span>
           <h2>GOD’S FAMILY ONLINE PRAYER TOWER</h2>
@@ -464,20 +554,32 @@ export default function OnlinePrayerMeeting() {
 
         <div className="opm-details-grid">
           <div className="opm-details-block">
-            <div className="opm-details-icon"><Phone size={23} /></div>
+            <div className="opm-details-icon">
+              <Phone size={23} />
+            </div>
             <h3>ONLINE PRAYER HELPLINE</h3>
             {prayerNumbers.map((number) => (
-              <a href={`tel:${number.replace(/\s/g, "")}`} key={number}>{number}</a>
+              <a href={`tel:${number.replace(/\s/g, "")}`} key={number}>
+                {number}
+              </a>
             ))}
           </div>
           <div className="opm-details-block">
-            <div className="opm-details-icon"><Mail size={23} /></div>
+            <div className="opm-details-icon">
+              <Mail size={23} />
+            </div>
             <h3>EMAIL</h3>
-            <a href="mailto:godsfamily2000@gmail.com">godsfamily2000@gmail.com</a>
-            <a href="mailto:godsfamily2001@gmail.com">godsfamily2001@gmail.com</a>
+            <a href="mailto:godsfamily2000@gmail.com">
+              godsfamily2000@gmail.com
+            </a>
+            <a href="mailto:godsfamily2001@gmail.com">
+              godsfamily2001@gmail.com
+            </a>
           </div>
           <div className="opm-details-block">
-            <div className="opm-details-icon"><Video size={23} /></div>
+            <div className="opm-details-icon">
+              <Video size={23} />
+            </div>
             <h3>ONLINE MEETING PLATFORMS</h3>
             <span>Google Meet</span>
             <span>Zoom</span>
@@ -485,18 +587,29 @@ export default function OnlinePrayerMeeting() {
           </div>
         </div>
       </section>
-
+      <VideoContainer
+        title="Online Prayer Meeting – Videos"
+        categories={[requestedVideos.onlinePrayerMeeting]}
+        columns={3}
+      />
       {/* Closing */}
       <section className="opm-closing">
         <div className="opm-closing-inner">
           <Church size={32} />
-          <span className="opm-closing-kicker">GOD’S FAMILY – THE UNIVERSAL FAMILY</span>
-          <h2>WE LOVE, WE CARE, WE SHARE AND WE PRAY FOR THE FAMILIES OF THE WORLD.</h2>
+          <span className="opm-closing-kicker">
+            GOD’S FAMILY – THE UNIVERSAL FAMILY
+          </span>
+          <h2>
+            WE LOVE, WE CARE, WE SHARE AND WE PRAY FOR THE FAMILIES OF THE
+            WORLD.
+          </h2>
           <p>
             May the Almighty God bless you, your family and all the works of
             your hands.
           </p>
-          <p className="opm-closing-praise">TO GOD BE ALL THE GLORY, HONOUR AND PRAISE. AMEN!</p>
+          <p className="opm-closing-praise">
+            TO GOD BE ALL THE GLORY, HONOUR AND PRAISE. AMEN!
+          </p>
           <div className="opm-closing-author">
             <strong>Pastor P. R. Pani</strong>
             <span>Founder and President</span>

@@ -1,4 +1,3 @@
-
 import {
   ArrowRight,
   BookOpen,
@@ -23,6 +22,8 @@ import {
 } from "lucide-react";
 
 import "../../styles/pages/evangelism/churchplanting-page.css";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const whatsappNumbers = [
   { label: "+91 8754 054789", number: "918754054789" },
@@ -281,9 +282,9 @@ export default function ChurchPlanting() {
           <h2>GOD’S FAMILY CHURCH PLANTING MINISTRY!</h2>
           <p>
             The Church is a community of people who believe in Jesus Christ,
-            worship Almighty God, follow His Word and serve one another in
-            love. It is a place where people come together for prayer, worship,
-            Bible teaching, spiritual fellowship and the sharing of the Gospel.
+            worship Almighty God, follow His Word and serve one another in love.
+            It is a place where people come together for prayer, worship, Bible
+            teaching, spiritual fellowship and the sharing of the Gospel.
           </p>
           <p>
             At GOD’S FAMILY, we believe that every village, town, city and
@@ -306,8 +307,8 @@ export default function ChurchPlanting() {
           <p>
             Through evangelism, prayer, discipleship, leadership development,
             Sunday School programmes and community outreach, we seek to
-            strengthen the foundation of Christian fellowship and help
-            establish churches that serve God and people.
+            strengthen the foundation of Christian fellowship and help establish
+            churches that serve God and people.
           </p>
           <p>
             Our vision is not simply to establish church buildings, but to build
@@ -336,8 +337,8 @@ export default function ChurchPlanting() {
           </p>
           <p>
             We also desire to encourage spiritually mature leaders, strengthen
-            families, guide children and young people, and develop churches
-            that extend love and compassion to their surrounding communities.
+            families, guide children and young people, and develop churches that
+            extend love and compassion to their surrounding communities.
           </p>
         </div>
       </section>
@@ -445,7 +446,9 @@ export default function ChurchPlanting() {
       <section className="church-scriptures">
         <div className="church-section-heading">
           <span className="church-eyebrow">THE FOUNDATION OF OUR FAITH</span>
-          <h2>HOLY BIBLE VERSES ABOUT CHURCH PLANTING AND CHRISTIAN FELLOWSHIP</h2>
+          <h2>
+            HOLY BIBLE VERSES ABOUT CHURCH PLANTING AND CHRISTIAN FELLOWSHIP
+          </h2>
           <p>God’s Word guides and strengthens the work of His Church.</p>
           <span className="church-kjv-label">KING JAMES VERSION (KJV)</span>
         </div>
@@ -569,8 +572,8 @@ export default function ChurchPlanting() {
           </p>
           <p>
             If you are inspired by this mission, we warmly invite you to extend
-            voluntary financial support towards our church planting and
-            outreach activities.
+            voluntary financial support towards our church planting and outreach
+            activities.
           </p>
           <p>
             Your cheerful contributions can help support evangelism, Bible
@@ -579,8 +582,8 @@ export default function ChurchPlanting() {
           </p>
           <p>
             Every contribution, given willingly and according to one's ability,
-            is sincerely appreciated. All support should be used responsibly
-            for the stated ministry purposes.
+            is sincerely appreciated. All support should be used responsibly for
+            the stated ministry purposes.
           </p>
 
           <blockquote>
@@ -590,6 +593,11 @@ export default function ChurchPlanting() {
           </blockquote>
         </div>
       </section>
+      <VideoContainer
+        title="Ministry Videos"
+        categories={[requestedVideos.churchPlanting]}
+        columns={3}
+      />
 
       {/* CLOSING */}
       <section className="church-closing">
@@ -610,8 +618,8 @@ export default function ChurchPlanting() {
         </p>
         <p>
           May every church become a house of prayer, a centre of biblical
-          teaching and a living testimony of the love of Jesus Christ. To God
-          be all the glory! Amen.
+          teaching and a living testimony of the love of Jesus Christ. To God be
+          all the glory! Amen.
         </p>
 
         <div className="church-closing-signature">

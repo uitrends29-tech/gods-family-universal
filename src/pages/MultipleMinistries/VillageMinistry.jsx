@@ -1,4 +1,3 @@
-
 import {
   ArrowRight,
   BookOpen,
@@ -22,6 +21,8 @@ import {
 import { Link } from "react-router-dom";
 import "../../styles/pages/multiple-ministries/village-ministry-page.css";
 import PoorChildrenImages from "../Gallery/PoorChildrenImages";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const prayerNumbers = [
   "918754054789",
@@ -163,9 +164,13 @@ function PrayerContactBand({ light = false }) {
             <MessageCircle />
           </span>
           <div>
-            <span className="village-eyebrow">WE ARE HERE TO PRAY WITH YOU</span>
+            <span className="village-eyebrow">
+              WE ARE HERE TO PRAY WITH YOU
+            </span>
             <h2>Miracle Prayer Contact</h2>
-            <p>Reach out to us through WhatsApp for prayer and encouragement.</p>
+            <p>
+              Reach out to us through WhatsApp for prayer and encouragement.
+            </p>
           </div>
         </div>
 
@@ -177,8 +182,7 @@ function PrayerContactBand({ light = false }) {
               rel="noreferrer"
               key={number}
             >
-              <MessageCircle />
-              +{number}
+              <MessageCircle />+{number}
               <ArrowRight />
             </a>
           ))}
@@ -256,24 +260,24 @@ export default function VillageMinistry() {
             unreached people.
           </p>
           <p>
-            Our heartfelt desire is to reach every village with the love,
-            truth, grace and salvation of Jesus Christ. We believe that every
-            person, irrespective of their background, circumstances, education
-            or financial condition, deserves an opportunity to hear the Gospel
-            and experience the love of God.
+            Our heartfelt desire is to reach every village with the love, truth,
+            grace and salvation of Jesus Christ. We believe that every person,
+            irrespective of their background, circumstances, education or
+            financial condition, deserves an opportunity to hear the Gospel and
+            experience the love of God.
           </p>
           <p>
             Many people living in villages face various challenges, including
             poverty, sickness, lack of spiritual guidance, family difficulties,
-            loneliness and hopelessness. Our desire is to reach such people
-            with the message of God’s love, offer prayer and encouragement,
-            and point them towards the hope found in Jesus Christ.
+            loneliness and hopelessness. Our desire is to reach such people with
+            the message of God’s love, offer prayer and encouragement, and point
+            them towards the hope found in Jesus Christ.
           </p>
           <p>
             We believe that the Gospel is not meant to remain within church
             buildings. It must reach homes, streets, villages and every corner
-            of the world. Therefore, we earnestly desire to take the Word of
-            God to people wherever they are.
+            of the world. Therefore, we earnestly desire to take the Word of God
+            to people wherever they are.
           </p>
         </div>
       </section>
@@ -348,11 +352,10 @@ export default function VillageMinistry() {
           <span className="village-eyebrow">OUR HEART FOR THE VILLAGES</span>
           <h2>Every Village Matters. Every Person Matters.</h2>
           <p>
-            Dear friends, every village has people who need love,
-            encouragement, prayer and hope. Behind every home, there may be a
-            family carrying unseen burdens, a child longing for a better
-            future, an elderly person seeking comfort or someone silently
-            searching for the truth.
+            Dear friends, every village has people who need love, encouragement,
+            prayer and hope. Behind every home, there may be a family carrying
+            unseen burdens, a child longing for a better future, an elderly
+            person seeking comfort or someone silently searching for the truth.
           </p>
           <p>
             We want to reach such hearts with the compassion of Jesus Christ.
@@ -365,8 +368,8 @@ export default function VillageMinistry() {
           <p>
             We desire to serve people with humility, without discrimination
             based on caste, creed, colour, language, religion or social status.
-            Our purpose is to share God’s love, show compassion and proclaim
-            the Gospel of Jesus Christ.
+            Our purpose is to share God’s love, show compassion and proclaim the
+            Gospel of Jesus Christ.
           </p>
         </div>
       </section>
@@ -387,14 +390,19 @@ export default function VillageMinistry() {
 
         <div className="village-scriptures-grid">
           {scriptures.map((scripture, index) => (
-            <article className="village-scripture-card" key={scripture.reference}>
+            <article
+              className="village-scripture-card"
+              key={scripture.reference}
+            >
               <div className="village-scripture-top">
                 <span>{String(index + 1).padStart(2, "0")}</span>
                 <BookOpen />
               </div>
               <h3>{scripture.reference}</h3>
               <p>“{scripture.text}”</p>
-              <span className="village-scripture-version">KING JAMES VERSION</span>
+              <span className="village-scripture-version">
+                KING JAMES VERSION
+              </span>
             </article>
           ))}
         </div>
@@ -435,11 +443,13 @@ export default function VillageMinistry() {
           <HandHeart />
         </div>
         <div className="village-support-content">
-          <span className="village-eyebrow">YOUR SUPPORT MAKES A DIFFERENCE</span>
+          <span className="village-eyebrow">
+            YOUR SUPPORT MAKES A DIFFERENCE
+          </span>
           <h2>Your Support Can Help Us Reach More Villages</h2>
           <p>
-            Your prayers, encouragement, participation and generous support
-            can help us extend this outreach to more villages and communities.
+            Your prayers, encouragement, participation and generous support can
+            help us extend this outreach to more villages and communities.
           </p>
           <p>
             If God places this ministry in your heart, kindly support GOD’S
@@ -457,14 +467,21 @@ export default function VillageMinistry() {
         </div>
       </section>
 
-      <PoorChildrenImages/>
+      <PoorChildrenImages />
 
+      <VideoContainer
+        title="Ministry Videos"
+        categories={[requestedVideos.villageMinistry]}
+        columns={3}
+      />
       {/* CLOSING */}
       <section className="village-closing">
         <div className="village-closing-cross">
           <Cross />
         </div>
-        <span className="village-eyebrow">GOD’S FAMILY – THE UNIVERSAL FAMILY</span>
+        <span className="village-eyebrow">
+          GOD’S FAMILY – THE UNIVERSAL FAMILY
+        </span>
         <h2>“SERVING GOD BY SERVING HIS PEOPLE.”</h2>
         <p className="village-closing-motto">
           WE LOVE, WE CARE, WE SHARE AND WE PRAY FOR THE FAMILIES OF THE WORLD.

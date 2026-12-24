@@ -1,4 +1,3 @@
-
 import {
   ArrowRight,
   BookOpen,
@@ -25,6 +24,8 @@ import {
 } from "lucide-react";
 
 import "../../styles/pages/evangelism/discipleship-page.css";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const whatsappNumbers = [
   { display: "+91 8754 054789", number: "918754054789" },
@@ -215,12 +216,12 @@ function DiscipleshipPrayerContacts({ online = false }) {
       <div className="discipleship-prayer-contact-inner">
         <div className="discipleship-prayer-contact-heading">
           <span className="discipleship-eyebrow">
-            {online ? "STAY CONNECTED IN PRAYER" : "WE ARE HERE TO PRAY WITH YOU"}
+            {online
+              ? "STAY CONNECTED IN PRAYER"
+              : "WE ARE HERE TO PRAY WITH YOU"}
           </span>
           <h2>
-            {online
-              ? "ONLINE PRAYER TOWER CONTACT"
-              : "PRAYER TOWER CONTACT"}
+            {online ? "ONLINE PRAYER TOWER CONTACT" : "PRAYER TOWER CONTACT"}
           </h2>
           <p>
             Connect with GOD’S FAMILY through our WhatsApp prayer contact
@@ -287,7 +288,10 @@ export default function Discipleship() {
             <span>MATTHEW 28:19 (KJV)</span>
           </div>
 
-          <a href="#discipleship-introduction" className="discipleship-hero-link">
+          <a
+            href="#discipleship-introduction"
+            className="discipleship-hero-link"
+          >
             Explore Our Ministry <ArrowRight size={17} />
           </a>
         </div>
@@ -317,7 +321,9 @@ export default function Discipleship() {
         </div>
 
         <div className="discipleship-intro-copy">
-          <span className="discipleship-eyebrow">OUR DISCIPLESHIP MINISTRY</span>
+          <span className="discipleship-eyebrow">
+            OUR DISCIPLESHIP MINISTRY
+          </span>
           <h2>A Lifelong Journey of Faith and Spiritual Growth</h2>
 
           <p>
@@ -329,8 +335,8 @@ export default function Discipleship() {
 
           <p>
             At GOD’S FAMILY, we believe that every person who accepts Jesus
-            Christ should be encouraged to grow spiritually, understand the
-            Holy Bible, develop a meaningful prayer life and become a faithful
+            Christ should be encouraged to grow spiritually, understand the Holy
+            Bible, develop a meaningful prayer life and become a faithful
             follower of Christ.
           </p>
 
@@ -344,9 +350,9 @@ export default function Discipleship() {
           </p>
 
           <p>
-            Our desire is to see individuals and families grow in faith,
-            develop Christ-like character, live according to biblical
-            principles and serve God with love and dedication.
+            Our desire is to see individuals and families grow in faith, develop
+            Christ-like character, live according to biblical principles and
+            serve God with love and dedication.
           </p>
 
           <p>
@@ -382,7 +388,9 @@ export default function Discipleship() {
       {/* MISSION */}
       <section className="discipleship-mission">
         <div className="discipleship-section-heading">
-          <span className="discipleship-eyebrow">OUR PURPOSE AND COMMITMENT</span>
+          <span className="discipleship-eyebrow">
+            OUR PURPOSE AND COMMITMENT
+          </span>
           <h2>OUR MISSION</h2>
           <p>
             The mission of GOD’S FAMILY Discipleship Ministry is to nurture
@@ -409,11 +417,13 @@ export default function Discipleship() {
       {/* DISCIPLESHIP PROGRAMMES */}
       <section className="discipleship-programmes">
         <div className="discipleship-section-heading">
-          <span className="discipleship-eyebrow">LEARNING AND GROWING TOGETHER</span>
+          <span className="discipleship-eyebrow">
+            LEARNING AND GROWING TOGETHER
+          </span>
           <h2>OUR DISCIPLESHIP PROGRAMMES</h2>
           <p>
-            Helping believers grow through biblical teaching, prayer,
-            fellowship and Christian service.
+            Helping believers grow through biblical teaching, prayer, fellowship
+            and Christian service.
           </p>
         </div>
 
@@ -462,7 +472,9 @@ export default function Discipleship() {
       <section className="discipleship-subjects">
         <div className="discipleship-subjects-heading">
           <div>
-            <span className="discipleship-eyebrow">GROWING IN BIBLICAL KNOWLEDGE</span>
+            <span className="discipleship-eyebrow">
+              GROWING IN BIBLICAL KNOWLEDGE
+            </span>
             <h2>IMPORTANT SUBJECTS IN OUR DISCIPLESHIP TEACHING</h2>
             <p>
               Our discipleship programmes may include the following subjects:
@@ -486,7 +498,9 @@ export default function Discipleship() {
       {/* IMPORTANCE */}
       <section className="discipleship-importance">
         <div className="discipleship-importance-left">
-          <span className="discipleship-eyebrow">THE JOURNEY OF EVERY BELIEVER</span>
+          <span className="discipleship-eyebrow">
+            THE JOURNEY OF EVERY BELIEVER
+          </span>
           <h2>WHY IS DISCIPLESHIP IMPORTANT?</h2>
           <div className="discipleship-importance-cross">
             <Cross size={48} />
@@ -495,8 +509,8 @@ export default function Discipleship() {
 
         <div className="discipleship-importance-copy">
           <p>
-            Becoming a Christian is the beginning of a new spiritual life.
-            Just as a child needs care, nourishment and guidance to grow, a new
+            Becoming a Christian is the beginning of a new spiritual life. Just
+            as a child needs care, nourishment and guidance to grow, a new
             believer needs biblical teaching, prayer, fellowship and
             encouragement to become spiritually mature.
           </p>
@@ -508,8 +522,8 @@ export default function Discipleship() {
           <p>
             It also helps Christians understand that following Jesus involves
             more than attending meetings or knowing Bible verses. It means
-            surrendering our lives to God and allowing His Word to influence
-            our thoughts, attitudes, decisions and actions.
+            surrendering our lives to God and allowing His Word to influence our
+            thoughts, attitudes, decisions and actions.
           </p>
           <p>
             Our desire is to encourage every believer to grow continually and
@@ -524,21 +538,28 @@ export default function Discipleship() {
       {/* SCRIPTURES */}
       <section className="discipleship-scriptures">
         <div className="discipleship-section-heading">
-          <span className="discipleship-eyebrow">THE FOUNDATION OF OUR FAITH</span>
+          <span className="discipleship-eyebrow">
+            THE FOUNDATION OF OUR FAITH
+          </span>
           <h2>HOLY BIBLE VERSES ABOUT DISCIPLESHIP AND SPIRITUAL GROWTH</h2>
           <p>Selected Scriptures from the Holy Bible (KJV)</p>
         </div>
 
         <div className="discipleship-scriptures-grid">
           {scriptures.map((scripture, index) => (
-            <article className="discipleship-scripture-card" key={scripture.reference}>
+            <article
+              className="discipleship-scripture-card"
+              key={scripture.reference}
+            >
               <div className="discipleship-scripture-top">
                 <span>{String(index + 1).padStart(2, "0")}</span>
                 <BookText size={21} />
               </div>
               <h3>{scripture.reference}</h3>
               <p>“{scripture.text}”</p>
-              <span className="discipleship-scripture-version">KING JAMES VERSION</span>
+              <span className="discipleship-scripture-version">
+                KING JAMES VERSION
+              </span>
             </article>
           ))}
         </div>
@@ -547,7 +568,9 @@ export default function Discipleship() {
       {/* CONTACT */}
       <section className="discipleship-contact">
         <div className="discipleship-contact-heading">
-          <span className="discipleship-eyebrow">WE WELCOME YOUR CONNECTION</span>
+          <span className="discipleship-eyebrow">
+            WE WELCOME YOUR CONNECTION
+          </span>
           <h2>Contact GOD’S FAMILY</h2>
           <p>GOD’S FAMILY MINISTRY – THE UNIVERSAL FAMILY</p>
         </div>
@@ -604,12 +627,14 @@ export default function Discipleship() {
           <HeartHandshake size={42} />
         </div>
         <div className="discipleship-support-content">
-          <span className="discipleship-eyebrow">PARTNER WITH OUR MINISTRY</span>
+          <span className="discipleship-eyebrow">
+            PARTNER WITH OUR MINISTRY
+          </span>
           <h2>SUPPORT OUR DISCIPLESHIP MINISTRY</h2>
           <p>
-            GOD’S FAMILY is committed to teaching the Word of God,
-            strengthening new believers, encouraging spiritual growth and
-            preparing faithful disciples to share the Gospel of Jesus Christ.
+            GOD’S FAMILY is committed to teaching the Word of God, strengthening
+            new believers, encouraging spiritual growth and preparing faithful
+            disciples to share the Gospel of Jesus Christ.
           </p>
           <p>
             Your voluntary financial support can help us continue Bible
@@ -621,13 +646,17 @@ export default function Discipleship() {
             one's willingness and ability.
           </p>
           <blockquote>
-            “Study to shew thyself approved unto God, a workman that needeth
-            not to be ashamed, rightly dividing the word of truth.”
+            “Study to shew thyself approved unto God, a workman that needeth not
+            to be ashamed, rightly dividing the word of truth.”
             <strong> – 2 TIMOTHY 2:15 (KJV)</strong>
           </blockquote>
         </div>
       </section>
-
+      <VideoContainer
+        title="Ministry Videos"
+        categories={[requestedVideos.discipleship]}
+        columns={3}
+      />
       {/* MOTTO AND CLOSING */}
       <section className="discipleship-closing">
         <div className="discipleship-closing-icon">
@@ -645,8 +674,8 @@ export default function Discipleship() {
         <h3>GOD’S FAMILY – SERVING GOD BY SERVING HIS PEOPLE.</h3>
 
         <p>
-          May Almighty God strengthen your faith, increase your knowledge of
-          His Word and help you become a faithful disciple of Jesus Christ.
+          May Almighty God strengthen your faith, increase your knowledge of His
+          Word and help you become a faithful disciple of Jesus Christ.
         </p>
 
         <p>

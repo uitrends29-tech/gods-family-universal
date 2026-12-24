@@ -20,6 +20,8 @@ import {
 import "../../styles/pages/compassion-ministries/orphans-and-widows-page.css";
 import WidowImages from "../Gallery/WidowImages";
 import SEO from "../../components/common/SEO";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const whatsappNumbers = [
   "918754054789",
@@ -597,6 +599,11 @@ const OrphansAndWidows = () => {
             </div>
           </div>
         </section>
+        <VideoContainer
+          title="Ministry Videos"
+          categories={[requestedVideos.orphanAndWidows]}
+          columns={3}
+        />
 
         {/* CLOSING */}
         <section className="ow-closing">

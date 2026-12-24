@@ -26,6 +26,8 @@ import cmcPatientCare from "../../assets/images/compassion-ministries/cmc-patien
 import cmcPrayerMinistry from "../../assets/images/compassion-ministries/cmc-prayer-ministry.jpeg";
 import cmcHospitalVisit from "../../assets/images/compassion-ministries/cmc-hospital-visit.png";
 import cmcMinistryTeam from "../../assets/images/compassion-ministries/cmc-ministry-team.png";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 // import img1 from "../../assets/images/compassion-ministries/";
 
 const compassionVerses = [
@@ -734,7 +736,11 @@ export default function CMC() {
           </div>
         </div>
       </section>
-
+      <VideoContainer
+        title="Ministry Videos"
+        categories={[requestedVideos.cmc]}
+        columns={3}
+      />
       {/* CLOSING */}
       <section className="cmc-closing">
         <div className="cmc-closing-decoration cmc-closing-decoration-one" />

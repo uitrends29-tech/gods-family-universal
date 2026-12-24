@@ -1,4 +1,3 @@
-
 import {
   Heart,
   HandHeart,
@@ -31,6 +30,8 @@ import {
 import "../../styles/pages/online-prayer-tower.css";
 import YouTubeMedia from "../../components/common/YouTubeMedia";
 import youtubeVideoCategories from "../../data/youtubeVideos";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const phoneNumbers = [
   "+918754054789",
@@ -73,8 +74,7 @@ const prayerMeetings = [
   {
     icon: Baby,
     title: "Baby Blessing Prayer",
-    description:
-      "Pray for couples who are longing for the gift of a child.",
+    description: "Pray for couples who are longing for the gift of a child.",
   },
   {
     icon: ShieldCheck,
@@ -125,43 +125,35 @@ const reasonsToJoin = [
 const bibleVerses = [
   {
     reference: "Matthew 18:19–20",
-    text:
-      "Again I say unto you, That if two of you shall agree on earth as touching any thing that they shall ask, it shall be done for them of my Father which is in heaven. For where two or three are gathered together in my name, there am I in the midst of them.",
+    text: "Again I say unto you, That if two of you shall agree on earth as touching any thing that they shall ask, it shall be done for them of my Father which is in heaven. For where two or three are gathered together in my name, there am I in the midst of them.",
   },
   {
     reference: "Acts 1:14",
-    text:
-      "These all continued with one accord in prayer and supplication, with the women, and Mary the mother of Jesus, and with his brethren.",
+    text: "These all continued with one accord in prayer and supplication, with the women, and Mary the mother of Jesus, and with his brethren.",
   },
   {
     reference: "Acts 2:42",
-    text:
-      "And they continued stedfastly in the apostles' doctrine and fellowship, and in breaking of bread, and in prayers.",
+    text: "And they continued stedfastly in the apostles' doctrine and fellowship, and in breaking of bread, and in prayers.",
   },
   {
     reference: "Jeremiah 33:3",
-    text:
-      "Call unto me, and I will answer thee, and shew thee great and mighty things, which thou knowest not.",
+    text: "Call unto me, and I will answer thee, and shew thee great and mighty things, which thou knowest not.",
   },
   {
     reference: "Philippians 4:6–7",
-    text:
-      "Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God. And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus.",
+    text: "Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God. And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus.",
   },
   {
     reference: "1 Thessalonians 5:17–18",
-    text:
-      "Pray without ceasing. In every thing give thanks: for this is the will of God in Christ Jesus concerning you.",
+    text: "Pray without ceasing. In every thing give thanks: for this is the will of God in Christ Jesus concerning you.",
   },
   {
     reference: "James 5:16",
-    text:
-      "Confess your faults one to another, and pray one for another, that ye may be healed. The effectual fervent prayer of a righteous man availeth much.",
+    text: "Confess your faults one to another, and pray one for another, that ye may be healed. The effectual fervent prayer of a righteous man availeth much.",
   },
   {
     reference: "Colossians 4:2",
-    text:
-      "Continue in prayer, and watch in the same with thanksgiving;",
+    text: "Continue in prayer, and watch in the same with thanksgiving;",
   },
 ];
 
@@ -212,7 +204,6 @@ function PrayerContactCard({ type }) {
 export default function OnlinePrayerTower() {
   return (
     <main className="online-prayer-page">
-
       {/* HERO SECTION */}
       <section className="online-prayer-hero">
         <div className="online-prayer-hero-overlay" />
@@ -224,9 +215,7 @@ export default function OnlinePrayerTower() {
 
           <h1>GOD’S FAMILY ONLINE PRAYER TOWER</h1>
 
-          <p>
-            United in Prayer – Connected by Faith, Love and Hope
-          </p>
+          <p>United in Prayer – Connected by Faith, Love and Hope</p>
 
           <div className="online-prayer-hero-quote">
             <Quote size={24} />
@@ -271,12 +260,12 @@ export default function OnlinePrayerTower() {
             </p>
 
             <p>
-              Through our online prayer meetings, we come together to praise
-              and worship God, meditate upon His Holy Word, pray for one
-              another, share our burdens and encourage one another in faith.
-              Our desire is to see individuals and families throughout the
-              world strengthened through prayer and guided by the love and
-              teachings of Jesus Christ.
+              Through our online prayer meetings, we come together to praise and
+              worship God, meditate upon His Holy Word, pray for one another,
+              share our burdens and encourage one another in faith. Our desire
+              is to see individuals and families throughout the world
+              strengthened through prayer and guided by the love and teachings
+              of Jesus Christ.
             </p>
           </div>
 
@@ -316,8 +305,8 @@ export default function OnlinePrayerTower() {
 
             <p>
               We desire to encourage every individual and family to develop a
-              deeper relationship with Almighty God, experience the comfort
-              of His Word and become united in love, peace, forgiveness and
+              deeper relationship with Almighty God, experience the comfort of
+              His Word and become united in love, peace, forgiveness and
               compassion.
             </p>
           </div>
@@ -345,9 +334,7 @@ export default function OnlinePrayerTower() {
                 key={meeting.title}
               >
                 <div className="online-prayer-meeting-top">
-                  <span>
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
+                  <span>{String(index + 1).padStart(2, "0")}</span>
 
                   <div className="online-prayer-meeting-icon">
                     <Icon size={25} />
@@ -492,8 +479,8 @@ export default function OnlinePrayerTower() {
             <h3>Join From Anywhere in the World</h3>
 
             <p>
-              You may join from your home, workplace or any convenient
-              location with an internet connection and a suitable device.
+              You may join from your home, workplace or any convenient location
+              with an internet connection and a suitable device.
             </p>
 
             <div className="online-prayer-joining-devices">
@@ -550,15 +537,14 @@ export default function OnlinePrayerTower() {
         </div>
       </section>
 
-
       {/* BIBLICAL FOUNDATION */}
       <section className="online-prayer-bible section-padding">
         <div className="online-prayer-section-heading">
           <span>THE WORD OF GOD UNITES US</span>
           <h2>Biblical Foundation – Praying Together in Faith</h2>
           <p>
-            Let these Holy Bible promises encourage us to pray continually
-            and stand together in faith.
+            Let these Holy Bible promises encourage us to pray continually and
+            stand together in faith.
           </p>
         </div>
 
@@ -596,19 +582,19 @@ export default function OnlinePrayerTower() {
           <h2>Share Your Prayer Request</h2>
 
           <p>
-            Dear friends, if you are unable to attend our online prayer
-            meetings but desire prayer for yourself or your family, you are
-            welcome to send your prayer requests through WhatsApp or email.
+            Dear friends, if you are unable to attend our online prayer meetings
+            but desire prayer for yourself or your family, you are welcome to
+            send your prayer requests through WhatsApp or email.
           </p>
 
           <p>
-            We will prayerfully remember your requests and encourage you
-            through the Word of God.
+            We will prayerfully remember your requests and encourage you through
+            the Word of God.
           </p>
 
           <p className="online-prayer-request-highlight">
-            Do not carry your burdens alone. Let us pray together, encourage
-            one another and grow together in faith and love.
+            Do not carry your burdens alone. Let us pray together, encourage one
+            another and grow together in faith and love.
           </p>
 
           <div className="online-prayer-request-buttons">
@@ -691,8 +677,7 @@ export default function OnlinePrayerTower() {
           We invite prayer partners, volunteers and people of goodwill to
           participate in our online prayer meetings and support this worldwide
           prayer ministry. Your prayers, encouragement and voluntary
-          contributions will help us continue reaching more people and
-          families.
+          contributions will help us continue reaching more people and families.
         </p>
 
         <p>
@@ -701,6 +686,11 @@ export default function OnlinePrayerTower() {
         </p>
       </section>
 
+      <VideoContainer
+        title="Online Prayer Tower – Ministry Videos"
+        categories={[requestedVideos.onlinePrayerTower]}
+        columns={3}
+      />
       {/* CLOSING */}
       <section className="online-prayer-closing">
         <div className="online-prayer-closing-inner">
@@ -711,8 +701,8 @@ export default function OnlinePrayerTower() {
           <h2>COME, LET US PRAY TOGETHER!</h2>
 
           <p className="online-prayer-closing-message">
-            May our homes become houses of prayer, our hearts become filled
-            with faith, and our families become united in God's love.
+            May our homes become houses of prayer, our hearts become filled with
+            faith, and our families become united in God's love.
           </p>
 
           <h3>GOD’S FAMILY – THE UNIVERSAL FAMILY</h3>

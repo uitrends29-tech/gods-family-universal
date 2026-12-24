@@ -18,6 +18,8 @@ import {
 import "../../styles/pages/blessings/children-blessing-page.css";
 import BabyBlessingImages from "../Gallery/BabyBlessingImages";
 import SEO from "../../components/common/SEO";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const prayerNumbers = [
   { display: "+91 8754 054789", number: "918754054789" },
@@ -519,6 +521,11 @@ export default function ChildrenBlessing() {
           </div>
         </section>
 
+        <VideoContainer
+          title="Children Blessing – Ministry Videos"
+          categories={[requestedVideos.childrenBlessing]}
+          columns={3}
+        />
         {/* Closing */}
         <section className="children-closing">
           <div className="children-closing-inner">

@@ -1,4 +1,3 @@
-
 import {
   BookOpen,
   Cross,
@@ -14,6 +13,8 @@ import {
 } from "lucide-react";
 
 import "../../styles/pages/faith-and-belief.css";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const phoneNumbers = [
   "+918754054789",
@@ -160,7 +161,6 @@ function PrayerContactPanel({ type, title, description }) {
 function FaithAndBelief() {
   return (
     <main className="faith-belief-page">
-
       {/* HERO */}
       <section className="fb-hero">
         <div className="fb-hero-overlay" />
@@ -174,8 +174,8 @@ function FaithAndBelief() {
 
           <p>
             Founded upon the Holy Bible and centred upon the life, teachings,
-            death, resurrection and coming again of our Lord and Saviour
-            Jesus Christ.
+            death, resurrection and coming again of our Lord and Saviour Jesus
+            Christ.
           </p>
 
           <div className="fb-hero-tag">
@@ -201,14 +201,12 @@ function FaithAndBelief() {
             OUR CHRISTIAN FAITH AND BIBLICAL BELIEFS
           </span>
 
-          <h2>
-            Our Faith Is Firmly Founded Upon the Holy Bible
-          </h2>
+          <h2>Our Faith Is Firmly Founded Upon the Holy Bible</h2>
 
           <p>
-            GOD’S FAMILY MINISTRY is firmly founded upon the Holy Bible and
-            the Christian faith. We believe in the Almighty God, the Holy
-            Trinity – God the Father, God the Son and God the Holy Spirit.
+            GOD’S FAMILY MINISTRY is firmly founded upon the Holy Bible and the
+            Christian faith. We believe in the Almighty God, the Holy Trinity –
+            God the Father, God the Son and God the Holy Spirit.
           </p>
 
           <p>
@@ -218,8 +216,8 @@ function FaithAndBelief() {
 
           <p>
             We believe that the Holy Bible is the Word of God and that it
-            provides divine guidance for our faith, spiritual growth,
-            Christian conduct and eternal hope.
+            provides divine guidance for our faith, spiritual growth, Christian
+            conduct and eternal hope.
           </p>
 
           <div className="fb-intro-bottom">
@@ -240,8 +238,8 @@ function FaithAndBelief() {
           <h2>Our Six Foundations of Christian Faith</h2>
 
           <p>
-            These biblical beliefs guide our ministry, our spiritual life
-            and our service to people and families throughout the world.
+            These biblical beliefs guide our ministry, our spiritual life and
+            our service to people and families throughout the world.
           </p>
         </div>
 
@@ -255,17 +253,13 @@ function FaithAndBelief() {
                 key={belief.number}
               >
                 <div className="fb-belief-visual">
-                  <span className="fb-belief-number">
-                    {belief.number}
-                  </span>
+                  <span className="fb-belief-number">{belief.number}</span>
 
                   <div className="fb-belief-icon">
                     <Icon size={48} strokeWidth={1.5} />
                   </div>
 
-                  <span className="fb-belief-watermark">
-                    {belief.number}
-                  </span>
+                  <span className="fb-belief-watermark">{belief.number}</span>
                 </div>
 
                 <div className="fb-belief-copy">
@@ -320,8 +314,7 @@ function FaithAndBelief() {
           </div>
 
           <h3>
-            TO GOD ALONE BE ALL THE GLORY, HONOUR, PRAISE AND WORSHIP.
-            AMEN!
+            TO GOD ALONE BE ALL THE GLORY, HONOUR, PRAISE AND WORSHIP. AMEN!
           </h3>
         </div>
       </section>
@@ -369,8 +362,8 @@ function FaithAndBelief() {
             <h2>Holy Bible Verses – Our Faith and Belief</h2>
 
             <p>
-              The Holy Scriptures are the foundation of our Christian faith
-              and the guide for our walk with God.
+              The Holy Scriptures are the foundation of our Christian faith and
+              the guide for our walk with God.
             </p>
           </div>
 
@@ -382,19 +375,14 @@ function FaithAndBelief() {
         <div className="fb-scripture-list">
           {scriptures.map((verse) => (
             <article className="fb-scripture-item" key={verse.number}>
-              <span className="fb-scripture-number">
-                {verse.number}
-              </span>
+              <span className="fb-scripture-number">{verse.number}</span>
 
               <div className="fb-scripture-text">
                 <h3>{verse.reference}</h3>
                 <p>{verse.text}</p>
               </div>
 
-              <BookOpen
-                className="fb-scripture-watermark"
-                size={24}
-              />
+              <BookOpen className="fb-scripture-watermark" size={24} />
             </article>
           ))}
         </div>
@@ -418,9 +406,9 @@ function FaithAndBelief() {
 
           <p>
             If you desire to grow spiritually, understand the Holy Bible,
-            develop a deeper prayer life and strengthen your relationship
-            with Jesus Christ, we warmly invite you to join our prayer
-            meetings and Christian fellowship.
+            develop a deeper prayer life and strengthen your relationship with
+            Jesus Christ, we warmly invite you to join our prayer meetings and
+            Christian fellowship.
           </p>
 
           <p>
@@ -440,6 +428,11 @@ function FaithAndBelief() {
           </div>
         </div>
       </section>
+      <VideoContainer
+        title="Ministry Videos"
+        categories={[requestedVideos.missionFaithAndBelief]}
+        columns={3}
+      />
 
       {/* FOUNDER */}
       <section className="fb-founder-section">
@@ -447,9 +440,7 @@ function FaithAndBelief() {
           <Cross size={32} />
         </div>
 
-        <span className="fb-section-label">
-          GOD'S FAMILY MINISTRY
-        </span>
+        <span className="fb-section-label">GOD'S FAMILY MINISTRY</span>
 
         <h2>Pastor P. R. Pani</h2>
 
@@ -459,7 +450,6 @@ function FaithAndBelief() {
 
         <div className="fb-founder-line" />
       </section>
-
     </main>
   );
 }

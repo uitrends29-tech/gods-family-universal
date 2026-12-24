@@ -1,4 +1,3 @@
-
 import {
   BookOpen,
   Heart,
@@ -29,6 +28,8 @@ import {
 } from "lucide-react";
 
 import "../../styles/pages/events-and-programs/sunday-schools-page.css";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const prayerNumbers = [
   "+91 8754054789",
@@ -211,10 +212,7 @@ const scriptures = [
   },
 ];
 
-const contactEmails = [
-  "godsfamily2000@gmail.com",
-  "godsfamily2001@gmail.com",
-];
+const contactEmails = ["godsfamily2000@gmail.com", "godsfamily2001@gmail.com"];
 
 function SundayPrayerContacts({ title }) {
   return (
@@ -238,7 +236,9 @@ function SundayPrayerContacts({ title }) {
             rel="noreferrer"
             className="ss-phone-link"
           >
-            <span><MessageCircle size={16} /></span>
+            <span>
+              <MessageCircle size={16} />
+            </span>
             {number}
             <ArrowRight size={15} />
           </a>
@@ -261,7 +261,9 @@ function SundaySchools() {
               EVENTS AND PROGRAMMES
             </div>
 
-            <p className="ss-hero-overline">GOD'S FAMILY – THE UNIVERSAL FAMILY</p>
+            <p className="ss-hero-overline">
+              GOD'S FAMILY – THE UNIVERSAL FAMILY
+            </p>
 
             <h1>
               Sunday School
@@ -274,8 +276,8 @@ function SundaySchools() {
 
             <p className="ss-hero-description">
               Children are precious gifts from God. We desire to help every
-              child discover that God loves them, Jesus Christ is their
-              Saviour and the Bible is a wonderful guide for their lives.
+              child discover that God loves them, Jesus Christ is their Saviour
+              and the Bible is a wonderful guide for their lives.
             </p>
 
             <div className="ss-hero-verse">
@@ -301,17 +303,25 @@ function SundaySchools() {
                 <BookOpen size={65} strokeWidth={1.3} />
               </div>
               <span>LEARN • LOVE • GROW</span>
-              <strong>Growing in<br />God's Word</strong>
+              <strong>
+                Growing in
+                <br />
+                God's Word
+              </strong>
               <div className="ss-hero-circle-divider" />
               <small>CHILDREN'S SPIRITUAL JOURNEY</small>
             </div>
 
             <div className="ss-floating-card ss-floating-card-top">
-              <span><Heart size={19} /></span>
+              <span>
+                <Heart size={19} />
+              </span>
               Loved by God
             </div>
             <div className="ss-floating-card ss-floating-card-bottom">
-              <span><Star size={19} /></span>
+              <span>
+                <Star size={19} />
+              </span>
               Growing in Faith
             </div>
           </div>
@@ -344,17 +354,17 @@ function SundaySchools() {
 
           <div className="ss-intro-copy">
             <p>
-              Children are a precious gift from God and a wonderful blessing
-              to every family. They are the future generation, and guiding
-              them in the right direction is one of the greatest
-              responsibilities entrusted to parents, families and the Church.
+              Children are a precious gift from God and a wonderful blessing to
+              every family. They are the future generation, and guiding them in
+              the right direction is one of the greatest responsibilities
+              entrusted to parents, families and the Church.
             </p>
             <p>
               Childhood is an important season for developing faith, good
-              character, love, kindness, obedience and respect for others.
-              When children learn the Word of God from an early age, they can
-              grow with a strong spiritual foundation and learn to make wise
-              and God-honouring decisions throughout their lives.
+              character, love, kindness, obedience and respect for others. When
+              children learn the Word of God from an early age, they can grow
+              with a strong spiritual foundation and learn to make wise and
+              God-honouring decisions throughout their lives.
             </p>
             <p>
               The Sunday School Ministry of GOD'S FAMILY is committed to
@@ -381,14 +391,14 @@ function SundaySchools() {
             <div className="ss-eyebrow ss-eyebrow-light">OUR VISION</div>
             <h2>Raising a Generation Rooted in God's Word</h2>
             <p>
-              Our vision is to raise a generation of children who know God,
-              love Jesus Christ, respect His Word and live according to
-              biblical values.
+              Our vision is to raise a generation of children who know God, love
+              Jesus Christ, respect His Word and live according to biblical
+              values.
             </p>
             <p>
               We desire to see children grow into responsible, compassionate,
-              prayerful and faithful individuals who become a blessing to
-              their families, churches and communities.
+              prayerful and faithful individuals who become a blessing to their
+              families, churches and communities.
             </p>
           </div>
           <div className="ss-vision-decoration">
@@ -430,8 +440,8 @@ function SundaySchools() {
             <div className="ss-eyebrow">PRAYER SUPPORT</div>
             <h2>We Are Here to Pray for You</h2>
             <p>
-              If you or your family need prayer, you are welcome to connect
-              with GOD'S FAMILY through WhatsApp.
+              If you or your family need prayer, you are welcome to connect with
+              GOD'S FAMILY through WhatsApp.
             </p>
           </div>
           <div className="ss-prayer-contact-grid">
@@ -448,8 +458,8 @@ function SundaySchools() {
             <div className="ss-eyebrow">LEARNING THROUGH FAITH</div>
             <h2>Our Sunday School Activities</h2>
             <p>
-              Helping children understand God's Word through teaching,
-              worship, prayer, fellowship and meaningful activities.
+              Helping children understand God's Word through teaching, worship,
+              prayer, fellowship and meaningful activities.
             </p>
           </div>
 
@@ -460,7 +470,9 @@ function SundaySchools() {
               return (
                 <article className="ss-activity-card" key={activity.number}>
                   <div className="ss-activity-top">
-                    <span className="ss-activity-number">{activity.number}</span>
+                    <span className="ss-activity-number">
+                      {activity.number}
+                    </span>
                     <span className="ss-activity-icon">
                       <Icon size={27} strokeWidth={1.6} />
                     </span>
@@ -496,7 +508,11 @@ function SundaySchools() {
                 <School size={58} strokeWidth={1.3} />
               </div>
               <span>FAITH</span>
-              <strong>Growing<br />Together</strong>
+              <strong>
+                Growing
+                <br />
+                Together
+              </strong>
             </div>
             <div className="ss-importance-tag">
               <Heart size={17} /> Seeds of Faith
@@ -508,13 +524,13 @@ function SundaySchools() {
             <h2>Why Sunday School Is Important</h2>
             <p>
               Sunday School is not simply a weekly gathering or a classroom
-              activity. It is an opportunity to plant the seeds of faith,
-              truth, love and godly character in the hearts of children.
+              activity. It is an opportunity to plant the seeds of faith, truth,
+              love and godly character in the hearts of children.
             </p>
             <p>
-              When children learn to pray, read the Bible, forgive others,
-              speak truthfully and show kindness, these lessons can influence
-              their entire lives.
+              When children learn to pray, read the Bible, forgive others, speak
+              truthfully and show kindness, these lessons can influence their
+              entire lives.
             </p>
             <p>
               We believe that children should not only learn Bible stories but
@@ -553,9 +569,7 @@ function SundaySchools() {
               </a>
             ))}
           </div>
-          <p>
-            Both contact lists above are WhatsApp contact numbers.
-          </p>
+          <p>Both contact lists above are WhatsApp contact numbers.</p>
         </div>
       </section>
 
@@ -607,18 +621,20 @@ function SundaySchools() {
             <p>
               Your children are precious gifts entrusted to you by God. Along
               with providing education, food, clothing and other necessities,
-              one of the greatest gifts you can give them is a strong
-              spiritual foundation.
+              one of the greatest gifts you can give them is a strong spiritual
+              foundation.
             </p>
             <p>
-              We warmly invite parents and guardians to encourage their
-              children to participate in Sunday School Programmes, Bible
-              lessons, prayer meetings and other Christian learning activities
-              organised by GOD'S FAMILY, wherever available.
+              We warmly invite parents and guardians to encourage their children
+              to participate in Sunday School Programmes, Bible lessons, prayer
+              meetings and other Christian learning activities organised by
+              GOD'S FAMILY, wherever available.
             </p>
 
             <div className="ss-child-message">
-              <span><Baby size={26} /></span>
+              <span>
+                <Baby size={26} />
+              </span>
               <div>
                 <h3>Dear Children, Jesus Loves You!</h3>
                 <p>
@@ -641,9 +657,13 @@ function SundaySchools() {
       <section className="ss-prayer-section">
         <div className="ss-container ss-prayer-inner">
           <div className="ss-prayer-heading">
-            <span className="ss-prayer-icon"><HandHeart size={34} /></span>
+            <span className="ss-prayer-icon">
+              <HandHeart size={34} />
+            </span>
             <div>
-              <div className="ss-eyebrow ss-eyebrow-light">OUR HEARTFELT PRAYER</div>
+              <div className="ss-eyebrow ss-eyebrow-light">
+                OUR HEARTFELT PRAYER
+              </div>
               <h2>Our Prayer for Children</h2>
             </div>
           </div>
@@ -652,28 +672,28 @@ function SundaySchools() {
             <p className="ss-prayer-address">Heavenly Father,</p>
             <p>
               We thank You for the precious gift of children. Every child is
-              wonderfully created and loved by You. We bring all children
-              before Your holy presence and ask You to bless, protect and
-              guide them throughout their lives.
+              wonderfully created and loved by You. We bring all children before
+              Your holy presence and ask You to bless, protect and guide them
+              throughout their lives.
             </p>
             <p>
-              Give them wisdom to learn, courage to face difficulties,
-              strength to overcome temptations and understanding to choose the
-              right path. Fill their hearts with love, kindness, obedience,
-              humility and compassion.
+              Give them wisdom to learn, courage to face difficulties, strength
+              to overcome temptations and understanding to choose the right
+              path. Fill their hearts with love, kindness, obedience, humility
+              and compassion.
             </p>
             <p>
               Bless their parents, teachers, Sunday School teachers and all
-              those who guide them. Give them patience, wisdom and dedication
-              to teach children Your Word faithfully.
+              those who guide them. Give them patience, wisdom and dedication to
+              teach children Your Word faithfully.
             </p>
             <p>
               May every child grow in the knowledge of Your truth and become a
               blessing to their family, Church and society.
             </p>
             <p>
-              Lead them in Your ways and help them become faithful followers
-              of our Lord Jesus Christ.
+              Lead them in Your ways and help them become faithful followers of
+              our Lord Jesus Christ.
             </p>
             <p className="ss-prayer-amen">
               In the precious name of Jesus Christ, we pray. Amen.
@@ -694,17 +714,16 @@ function SundaySchools() {
               spiritual future of the next generation.
             </p>
             <p>
-              We invite prayer partners, churches, Christian organisations
-              and generous supporters to encourage our Sunday School and
-              children's ministry activities through prayer, voluntary
-              contributions, Bible materials, educational resources and
-              other forms of assistance.
+              We invite prayer partners, churches, Christian organisations and
+              generous supporters to encourage our Sunday School and children's
+              ministry activities through prayer, voluntary contributions, Bible
+              materials, educational resources and other forms of assistance.
             </p>
             <p>
-              Your support may help provide suitable learning materials,
-              Bibles, children's books, teaching resources and opportunities
-              for children to participate in spiritual programmes, according
-              to the needs of the ministry and available resources.
+              Your support may help provide suitable learning materials, Bibles,
+              children's books, teaching resources and opportunities for
+              children to participate in spiritual programmes, according to the
+              needs of the ministry and available resources.
             </p>
 
             <div className="ss-support-note">
@@ -716,9 +735,8 @@ function SundaySchools() {
             </div>
 
             <p className="ss-support-closing">
-              Together, let us plant the seeds of God's Word in young hearts
-              and encourage a generation that lives for the glory of Jesus
-              Christ.
+              Together, let us plant the seeds of God's Word in young hearts and
+              encourage a generation that lives for the glory of Jesus Christ.
             </p>
           </div>
 
@@ -791,20 +809,28 @@ function SundaySchools() {
         </div>
       </section>
 
+      <VideoContainer
+        title="Ministry Videos"
+        categories={[requestedVideos.sundaySchools]}
+        columns={3}
+      />
       {/* CLOSING */}
       <section className="ss-closing">
         <div className="ss-container ss-closing-inner">
           <div className="ss-closing-icon">
             <Cross size={38} />
           </div>
-          <div className="ss-eyebrow ss-eyebrow-light">GOD'S FAMILY – SERVING GOD BY SERVING HIS PEOPLE</div>
+          <div className="ss-eyebrow ss-eyebrow-light">
+            GOD'S FAMILY – SERVING GOD BY SERVING HIS PEOPLE
+          </div>
           <h2>
-            “Let the children come to Jesus, learn His Word, experience His
-            love and grow into a generation that glorifies God!”
+            “Let the children come to Jesus, learn His Word, experience His love
+            and grow into a generation that glorifies God!”
           </h2>
           <div className="ss-closing-divider" />
           <p className="ss-closing-motto">
-            WE LOVE, WE CARE, WE SHARE AND WE PRAY FOR THE FAMILIES OF THE WORLD.
+            WE LOVE, WE CARE, WE SHARE AND WE PRAY FOR THE FAMILIES OF THE
+            WORLD.
           </p>
           <span>GOD BLESS EVERY CHILD AND EVERY FAMILY.</span>
         </div>

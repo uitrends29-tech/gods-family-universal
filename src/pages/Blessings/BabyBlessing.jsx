@@ -17,6 +17,8 @@ import {
 
 import "../../styles/pages/blessings/baby-blessing-page.css";
 import BabyBlessingImages from "../Gallery/BabyBlessingImages";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const babyPrayerNumbers = [
   { label: "+91 8754 054789", number: "918754054789" },
@@ -334,7 +336,7 @@ export default function BabyBlessing() {
             understands every tear and gives grace, comfort and strength through
             every season of life.
           </p>
-      <BabyBlessingImages />
+          <BabyBlessingImages />
         </div>
       </section>
 
@@ -460,6 +462,11 @@ export default function BabyBlessing() {
           </p>
         </div>
       </section>
+      <VideoContainer
+        title="Baby Blessing – Ministry Videos"
+        categories={[requestedVideos.babyBlessing]}
+        columns={3}
+      />
 
       {/* CLOSING */}
       <section className="baby-closing">

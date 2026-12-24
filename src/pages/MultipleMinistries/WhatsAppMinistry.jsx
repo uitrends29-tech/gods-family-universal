@@ -1,4 +1,3 @@
-
 import {
   ArrowRight,
   BookOpen,
@@ -21,6 +20,38 @@ import {
 } from "lucide-react";
 import { Link } from "react-router-dom";
 import "../../styles/pages/multiple-ministries/whatsapp-ministry-page.css";
+const whatsappSpiritualGroups = [
+  "GOD’S FAMILY Andhra/Telangana State",
+  "GOD’S FAMILY Arunachal Pradesh",
+  "GOD’S FAMILY Assam State",
+  "GOD’S FAMILY Bihar Goa State",
+  "GOD’S FAMILY Chhattisgarh State",
+  "GOD’S FAMILY Delhi Goa State",
+  "GOD’S FAMILY Goa State",
+  "GOD’S FAMILY Gujarat State",
+  "GOD’S FAMILY Haryana State",
+  "GOD’S FAMILY Himachal Pradesh",
+  "GOD’S FAMILY Jammu & Kashmir State",
+  "GOD’S FAMILY Jharkhand State",
+  "GOD’S FAMILY Karnataka State",
+  "GOD’S FAMILY Kerala State",
+  "GOD’S FAMILY Madhya Pradesh",
+  "GOD’S FAMILY Maharashtra Goa State",
+  "GOD’S FAMILY Manipur State",
+  "GOD’S FAMILY Meghalaya State",
+  "GOD’S FAMILY Mizoram State",
+  "GOD’S FAMILY Nagaland State",
+  "GOD’S FAMILY Odisha State",
+  "GOD’S FAMILY Punjab State",
+  "GOD’S FAMILY Rajasthan State",
+  "GOD’S FAMILY Sikkim Goa State",
+  "GOD’S FAMILY Tamilnadu State",
+  "GOD’S FAMILY Uttar Pradesh",
+  "GOD’S FAMILY Uttarakhand State",
+  "GOD’S FAMILY West Bengal",
+  "GOD’S FAMILY – Baby Blessing",
+  "GOD’S FAMILY – My Own Family",
+];
 
 const whatsappNumbers = [
   "918754054789",
@@ -29,10 +60,7 @@ const whatsappNumbers = [
   "918754685724",
 ];
 
-const emails = [
-  "godsfamily2000@gmail.com",
-  "godsfamily2001@gmail.com",
-];
+const emails = ["godsfamily2000@gmail.com", "godsfamily2001@gmail.com"];
 
 const visionPoints = [
   "Sharing God’s Word, Bible verses and spiritual messages.",
@@ -60,7 +88,8 @@ const missionPoints = [
 const prayerNeeds = [
   {
     title: "Healing Prayer",
-    description: "Sickness, chronic diseases, disabilities and health challenges.",
+    description:
+      "Sickness, chronic diseases, disabilities and health challenges.",
     icon: Heart,
   },
   {
@@ -193,20 +222,18 @@ function WhatsAppContactSection({ alternate = false }) {
     >
       <div className="whatsapp-contact-inner">
         <div className="whatsapp-contact-heading">
-          <span className="whatsapp-section-kicker">WE ARE HERE TO PRAY FOR YOU</span>
+          <span className="whatsapp-section-kicker">
+            WE ARE HERE TO PRAY FOR YOU
+          </span>
           <h2>24/7 WhatsApp Prayer Support</h2>
           <p>
-            Whatever you are going through, you are welcome to share your
-            prayer request with GOD’S FAMILY.
+            Whatever you are going through, you are welcome to share your prayer
+            request with GOD’S FAMILY.
           </p>
         </div>
         <div className="whatsapp-contact-grid">
           {whatsappNumbers.map((number, index) => (
-            <WhatsAppContactCard
-              key={number}
-              number={number}
-              index={index}
-            />
+            <WhatsAppContactCard key={number} number={number} index={index} />
           ))}
         </div>
       </div>
@@ -310,20 +337,16 @@ export default function WhatsAppMinistry() {
       <section className="whatsapp-welcome">
         <div className="whatsapp-welcome-aside">
           <span className="whatsapp-section-kicker">YOU ARE NOT ALONE</span>
-          <h2>
-            Welcome to GOD’S FAMILY Phone and WhatsApp Ministry
-          </h2>
+          <h2>Welcome to GOD’S FAMILY Phone and WhatsApp Ministry</h2>
           <div className="whatsapp-gold-rule" />
-          <p>
-            Let us stand together in faith, hope and love.
-          </p>
+          <p>Let us stand together in faith, hope and love.</p>
         </div>
         <div className="whatsapp-welcome-content">
           <p className="whatsapp-welcome-lead">
-            Are you going through a difficult time? Is your heart burdened
-            with worries, sickness, family problems, financial struggles,
-            loneliness or spiritual challenges? Do you need someone to pray
-            with you and encourage you through God’s Word?
+            Are you going through a difficult time? Is your heart burdened with
+            worries, sickness, family problems, financial struggles, loneliness
+            or spiritual challenges? Do you need someone to pray with you and
+            encourage you through God’s Word?
           </p>
           <p>
             You are not alone! GOD’S FAMILY is committed to praying for
@@ -333,12 +356,12 @@ export default function WhatsAppMinistry() {
           </p>
           <p>
             We warmly invite you to contact us through phone or WhatsApp and
-            share your prayer requests. Whatever your situation may be, we
-            would be happy to remember you and your family in our prayers.
+            share your prayer requests. Whatever your situation may be, we would
+            be happy to remember you and your family in our prayers.
           </p>
           <p>
-            You do not have to carry every burden alone. Let us pray together
-            in faith, hope and love!
+            You do not have to carry every burden alone. Let us pray together in
+            faith, hope and love!
           </p>
           <div className="whatsapp-welcome-note">
             <Heart size={21} />
@@ -350,7 +373,9 @@ export default function WhatsAppMinistry() {
       {/* State-wise groups */}
       <section className="whatsapp-state-section">
         <div className="whatsapp-state-heading">
-          <span className="whatsapp-section-kicker">ONE NATION • ONE FAMILY IN CHRIST</span>
+          <span className="whatsapp-section-kicker">
+            ONE NATION • ONE FAMILY IN CHRIST
+          </span>
           <h2>Our State-Wise WhatsApp Fellowship Groups</h2>
           <h3>UNITING PEOPLE ACROSS INDIA</h3>
           <p>
@@ -372,15 +397,15 @@ export default function WhatsAppMinistry() {
 
           <div className="whatsapp-state-copy">
             <p>
-              With a vision of bringing people together as one Universal
-              Family in the love of Almighty God, we have established various
-              WhatsApp groups under the names of different Indian states.
+              With a vision of bringing people together as one Universal Family
+              in the love of Almighty God, we have established various WhatsApp
+              groups under the names of different Indian states.
             </p>
             <p>
-              Each state has its own dedicated GOD’S FAMILY WhatsApp
-              fellowship group, providing an opportunity for people from that
-              particular state to connect, share spiritual messages, receive
-              prayer encouragement and participate in our ministry activities.
+              Each state has its own dedicated GOD’S FAMILY WhatsApp fellowship
+              group, providing an opportunity for people from that particular
+              state to connect, share spiritual messages, receive prayer
+              encouragement and participate in our ministry activities.
             </p>
             <div className="whatsapp-example-card">
               <span className="whatsapp-example-icon">
@@ -390,10 +415,9 @@ export default function WhatsAppMinistry() {
                 <span className="whatsapp-section-kicker">FOR EXAMPLE</span>
                 <h3>GOD’S FAMILY ODISHA</h3>
                 <p>
-                  A dedicated WhatsApp fellowship group for people from
-                  Odisha, bringing together thousands of members to share
-                  God’s Word, prayer requests, spiritual messages and
-                  Christian fellowship.
+                  A dedicated WhatsApp fellowship group for people from Odisha,
+                  bringing together thousands of members to share God’s Word,
+                  prayer requests, spiritual messages and Christian fellowship.
                 </p>
               </div>
             </div>
@@ -408,8 +432,8 @@ export default function WhatsAppMinistry() {
         <div className="whatsapp-state-vision">
           <Globe2 size={27} />
           <p>
-            OUR VISION IS TO BRING PEOPLE FROM ALL STATES OF INDIA TOGETHER
-            AS ONE FAMILY IN CHRIST!
+            OUR VISION IS TO BRING PEOPLE FROM ALL STATES OF INDIA TOGETHER AS
+            ONE FAMILY IN CHRIST!
           </p>
         </div>
 
@@ -427,9 +451,9 @@ export default function WhatsAppMinistry() {
 
         <div className="whatsapp-state-invite">
           <p>
-            We warmly invite you, your family members, relatives and friends
-            to become part of the appropriate GOD’S FAMILY state-wise
-            WhatsApp fellowship group.
+            We warmly invite you, your family members, relatives and friends to
+            become part of the appropriate GOD’S FAMILY state-wise WhatsApp
+            fellowship group.
           </p>
           <strong>
             LET US UNITE INDIA THROUGH PRAYER, LOVE, FAITH AND THE WORD OF GOD!
@@ -441,18 +465,79 @@ export default function WhatsAppMinistry() {
         <WhatsAppContactSection />
       </div>
 
+      <section className="wa-section">
+        <div className="container">
+          <div className="wa-section-heading">
+            <h2>WhatsApp Spiritual Groups for Prayer and Counseling</h2>
+            <p>
+              If you wish to join our WhatsApp Spiritual Group, kindly contact
+              us through WhatsApp and share your
+              <strong> Name, District Name and State Name</strong>, so that we
+              can add you according to your state or region.
+            </p>
+            <p>
+              Kindly note that each person should join only one or two WhatsApp
+              groups, not multiple groups.
+            </p>
+          </div>
+
+          <div className="wa-group-rules">
+            <h3>Important Notice and Group Rules</h3>
+            <p>
+              These WhatsApp Spiritual Groups are created for prayer requests
+              and testimonies only. They are not intended for personal chatting
+              or calls with other members.
+            </p>
+            <ul>
+              <li>
+                Personal calls and private messaging with members are
+                prohibited.
+              </li>
+              <li>
+                Personal chatting and unrelated discussions are not permitted.
+              </li>
+              <li>Please respect the privacy and boundaries of all members.</li>
+              <li>
+                Members who violate the group rules may be removed and blocked
+                from further participation.
+              </li>
+            </ul>
+          </div>
+
+          <div className="wa-state-groups-heading">
+            <h3>Names of Our WhatsApp Spiritual Groups</h3>
+          </div>
+
+          <div className="wa-state-groups-grid">
+            {whatsappSpiritualGroups.map((group, index) => (
+              <div className="wa-state-group-card" key={group}>
+                <span>{String(index + 1).padStart(2, "0")}</span>
+                <p>{group}</p>
+              </div>
+            ))}
+          </div>
+
+          <div className="wa-group-help">
+            <h3>Unable to Join a WhatsApp Spiritual Group?</h3>
+            <p>
+              If you are unable to join the WhatsApp Spiritual Group, kindly
+              call or message us through our official Phone/WhatsApp contact
+              numbers.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* Mission */}
       <section className="whatsapp-mission">
         <div className="whatsapp-mission-heading">
           <span className="whatsapp-section-kicker">WHAT WE STAND FOR</span>
           <h2>Our Mission</h2>
           <p>
-            Our mission is to reach people wherever they are and provide
-            prayer support and spiritual encouragement.
+            Our mission is to reach people wherever they are and provide prayer
+            support and spiritual encouragement.
           </p>
-          <p>
-            Through phone calls and WhatsApp communication, we aim to:
-          </p>
+          <p>Through phone calls and WhatsApp communication, we aim to:</p>
         </div>
 
         <div className="whatsapp-mission-list">
@@ -469,11 +554,11 @@ export default function WhatsAppMinistry() {
       {/* Prayer needs */}
       <section className="whatsapp-needs">
         <div className="whatsapp-section-heading">
-          <span className="whatsapp-section-kicker">WE CARE ABOUT YOUR NEEDS</span>
+          <span className="whatsapp-section-kicker">
+            WE CARE ABOUT YOUR NEEDS
+          </span>
           <h2>Prayer Support for Your Needs</h2>
-          <p>
-            You may contact GOD’S FAMILY for prayer concerning:
-          </p>
+          <p>You may contact GOD’S FAMILY for prayer concerning:</p>
         </div>
 
         <div className="whatsapp-needs-grid">
@@ -492,20 +577,22 @@ export default function WhatsAppMinistry() {
           })}
         </div>
         <p className="whatsapp-medical-note">
-          Prayer can offer spiritual comfort and encouragement. Please
-          continue appropriate medical treatment and seek qualified
-          professional care when needed.
+          Prayer can offer spiritual comfort and encouragement. Please continue
+          appropriate medical treatment and seek qualified professional care
+          when needed.
         </p>
       </section>
 
       {/* How to send */}
       <section className="whatsapp-howto">
         <div className="whatsapp-howto-intro">
-          <span className="whatsapp-section-kicker">WE WOULD BE HAPPY TO HEAR FROM YOU</span>
+          <span className="whatsapp-section-kicker">
+            WE WOULD BE HAPPY TO HEAR FROM YOU
+          </span>
           <h2>How to Send Your Prayer Request</h2>
           <p>
-            Connecting with our prayer fellowship is simple. Follow these
-            steps to send your prayer request through WhatsApp.
+            Connecting with our prayer fellowship is simple. Follow these steps
+            to send your prayer request through WhatsApp.
           </p>
           <div className="whatsapp-howto-icon">
             <Smartphone size={45} />
@@ -523,8 +610,8 @@ export default function WhatsAppMinistry() {
           <div className="whatsapp-language-note">
             <Globe2 size={20} />
             <p>
-              You are welcome to communicate in English or any language in
-              which you are comfortable.
+              You are welcome to communicate in English or any language in which
+              you are comfortable.
             </p>
           </div>
           <div className="whatsapp-privacy-note">
@@ -576,8 +663,8 @@ export default function WhatsAppMinistry() {
             ))}
             <p>
               You may send your prayer requests through WhatsApp or email.
-              Responses may take some time depending on the availability of
-              our ministry team.
+              Responses may take some time depending on the availability of our
+              ministry team.
             </p>
           </div>
         </div>
@@ -585,8 +672,8 @@ export default function WhatsAppMinistry() {
         <div className="whatsapp-emergency-note">
           <ShieldCheck size={21} />
           <p>
-            For urgent medical, safety or other emergencies, please contact
-            the appropriate local emergency or professional service.
+            For urgent medical, safety or other emergencies, please contact the
+            appropriate local emergency or professional service.
           </p>
         </div>
       </section>
@@ -594,7 +681,9 @@ export default function WhatsAppMinistry() {
       {/* Scriptures */}
       <section className="whatsapp-scriptures">
         <div className="whatsapp-section-heading">
-          <span className="whatsapp-section-kicker">STRENGTH AND COMFORT FROM GOD’S WORD</span>
+          <span className="whatsapp-section-kicker">
+            STRENGTH AND COMFORT FROM GOD’S WORD
+          </span>
           <h2>Holy Bible Verses About Prayer and God’s Care</h2>
           <p>Selected promises and encouragement from the Holy Bible (KJV).</p>
         </div>
@@ -621,7 +710,9 @@ export default function WhatsAppMinistry() {
           <HeartHandshake size={45} />
         </div>
         <div className="whatsapp-invitation-content">
-          <span className="whatsapp-section-kicker">A PERSONAL MESSAGE TO YOU</span>
+          <span className="whatsapp-section-kicker">
+            A PERSONAL MESSAGE TO YOU
+          </span>
           <h2>A Heartfelt Invitation</h2>
           <h3>Dear Beloved Brothers and Sisters,</h3>
           <p>
@@ -636,15 +727,14 @@ export default function WhatsAppMinistry() {
             Almighty God.
           </p>
           <p>
-            We also warmly invite you to join our state-wise WhatsApp
-            fellowship groups and become part of this growing spiritual
-            family. Wherever you are in India, there is a place for you in our
-            prayer fellowship.
+            We also warmly invite you to join our state-wise WhatsApp fellowship
+            groups and become part of this growing spiritual family. Wherever
+            you are in India, there is a place for you in our prayer fellowship.
           </p>
           <p>
-            We may not always have answers to every problem, but we believe
-            in the power of prayer, the comfort of God’s Word and the
-            importance of standing together in love and compassion.
+            We may not always have answers to every problem, but we believe in
+            the power of prayer, the comfort of God’s Word and the importance of
+            standing together in love and compassion.
           </p>
           <div className="whatsapp-invitation-highlight">
             <Quote size={24} />
@@ -668,23 +758,25 @@ export default function WhatsAppMinistry() {
           <span>PRAYER • EVANGELISM • COMPASSION</span>
         </div>
         <div className="whatsapp-support-content">
-          <span className="whatsapp-section-kicker">PARTICIPATE IN OUR MISSION</span>
+          <span className="whatsapp-section-kicker">
+            PARTICIPATE IN OUR MISSION
+          </span>
           <h2>Support GOD’S FAMILY Ministry</h2>
           <p>
             GOD’S FAMILY is dedicated to prayer, evangelism, spiritual
-            encouragement and compassionate service to people and families
-            in need.
+            encouragement and compassionate service to people and families in
+            need.
           </p>
           <p>
-            If you are blessed by our ministry and wish to participate in
-            this mission, you are warmly invited to support us through your
-            prayers, voluntary contributions and generous support.
+            If you are blessed by our ministry and wish to participate in this
+            mission, you are warmly invited to support us through your prayers,
+            voluntary contributions and generous support.
           </p>
           <p>
             Your cheerful support can help us continue our prayer ministry,
             maintain our WhatsApp fellowship activities, share the Gospel of
-            Jesus Christ and extend love and compassion to needy and
-            suffering families.
+            Jesus Christ and extend love and compassion to needy and suffering
+            families.
           </p>
           <div className="whatsapp-support-verse">
             “God loveth a cheerful giver.”
@@ -714,8 +806,8 @@ export default function WhatsAppMinistry() {
         <p className="whatsapp-founder-title">Founder Cum President</p>
         <p className="whatsapp-founder-name">Pastor P. R. Pani</p>
         <p className="whatsapp-closing-blessing">
-          May Almighty God bless you, your family and all your loved ones.
-          May His grace, mercy, peace and love remain with you always.
+          May Almighty God bless you, your family and all your loved ones. May
+          His grace, mercy, peace and love remain with you always.
         </p>
         <strong className="whatsapp-amen">AMEN!</strong>
       </section>

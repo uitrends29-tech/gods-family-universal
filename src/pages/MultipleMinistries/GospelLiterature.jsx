@@ -1,4 +1,3 @@
-
 import {
   ArrowRight,
   BookOpen,
@@ -20,6 +19,8 @@ import {
 } from "lucide-react";
 import { Link } from "react-router-dom";
 import "../../styles/pages/multiple-ministries/gospel-literature-page.css";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const prayerNumbers = [
   "918754054789",
@@ -110,8 +111,7 @@ const gospelMessages = [
   {
     number: "04",
     title: "Salvation Is God’s Gift",
-    description:
-      "Eternal life is available through faith in Jesus Christ.",
+    description: "Eternal life is available through faith in Jesus Christ.",
   },
   {
     number: "05",
@@ -215,8 +215,7 @@ function GospelPrayerContacts({ variant = "" }) {
               rel="noreferrer"
               key={number}
             >
-              <MessageCircle size={17} />
-              +{number}
+              <MessageCircle size={17} />+{number}
               <ArrowRight size={15} />
             </a>
           ))}
@@ -302,10 +301,10 @@ export default function GospelLiterature() {
           </p>
           <p>
             We believe that the printed Word of God can reach hearts, inspire
-            lives, bring hope to the hopeless and introduce people to the
-            saving grace of Jesus Christ. A small Gospel tract, when read with
-            an open heart, can become an instrument through which a person
-            discovers God’s love, forgiveness, salvation and eternal life.
+            lives, bring hope to the hopeless and introduce people to the saving
+            grace of Jesus Christ. A small Gospel tract, when read with an open
+            heart, can become an instrument through which a person discovers
+            God’s love, forgiveness, salvation and eternal life.
           </p>
           <p>
             Many people may not have the opportunity to attend church services
@@ -362,8 +361,8 @@ export default function GospelLiterature() {
           <span className="gospel-small-label">OUR WORK IN ACTION</span>
           <h2>Our Main Activities</h2>
           <p>
-            We use printed Christian resources and personal outreach to make
-            the Gospel message accessible to people in different communities.
+            We use printed Christian resources and personal outreach to make the
+            Gospel message accessible to people in different communities.
           </p>
         </div>
 
@@ -416,8 +415,12 @@ export default function GospelLiterature() {
       {/* SCRIPTURES */}
       <section className="gospel-scriptures">
         <div className="gospel-section-heading">
-          <span className="gospel-small-label">THE FOUNDATION OF OUR MINISTRY</span>
-          <h2>The Holy Bible – Our Foundation for Gospel Literature Ministry</h2>
+          <span className="gospel-small-label">
+            THE FOUNDATION OF OUR MINISTRY
+          </span>
+          <h2>
+            The Holy Bible – Our Foundation for Gospel Literature Ministry
+          </h2>
           <p>
             These scriptures remind us of the power, truth and everlasting
             message of the Word of God.
@@ -426,14 +429,19 @@ export default function GospelLiterature() {
 
         <div className="gospel-scripture-grid">
           {scriptures.map((scripture, index) => (
-            <article className="gospel-scripture-card" key={scripture.reference}>
+            <article
+              className="gospel-scripture-card"
+              key={scripture.reference}
+            >
               <div className="gospel-scripture-top">
                 <span>{String(index + 1).padStart(2, "0")}</span>
                 <BookOpen />
               </div>
               <h3>{scripture.reference}</h3>
               <p>“{scripture.text}”</p>
-              <span className="gospel-scripture-version">KING JAMES VERSION</span>
+              <span className="gospel-scripture-version">
+                KING JAMES VERSION
+              </span>
             </article>
           ))}
         </div>
@@ -445,7 +453,9 @@ export default function GospelLiterature() {
           <BookText />
         </div>
         <div className="gospel-tract-content">
-          <span className="gospel-small-label">A MESSAGE TO EVERY BELIEVER</span>
+          <span className="gospel-small-label">
+            A MESSAGE TO EVERY BELIEVER
+          </span>
           <h2>A Small Gospel Tract Can Touch a Life</h2>
           <p>Dear brothers and sisters in Christ,</p>
           <p>
@@ -460,8 +470,8 @@ export default function GospelLiterature() {
             in people’s hearts.
           </p>
           <p>
-            Let us remember that every person deserves to hear the Good News
-            of Jesus Christ. Let us take the Word of God beyond church walls and
+            Let us remember that every person deserves to hear the Good News of
+            Jesus Christ. Let us take the Word of God beyond church walls and
             make it available to people in streets, villages, homes and
             communities.
           </p>
@@ -475,9 +485,9 @@ export default function GospelLiterature() {
           <h2>Join Hands with Us</h2>
           <p>
             We warmly invite pastors, churches, evangelists, Christian
-            organizations, prayer partners, volunteers and all believers to
-            join hands with GOD’S FAMILY MINISTRY in this blessed Gospel
-            Literature Ministry.
+            organizations, prayer partners, volunteers and all believers to join
+            hands with GOD’S FAMILY MINISTRY in this blessed Gospel Literature
+            Ministry.
           </p>
           <h3>You can participate by:</h3>
         </div>
@@ -524,13 +534,20 @@ export default function GospelLiterature() {
           </Link>
         </div>
       </section>
+      <VideoContainer
+        title="Ministries Videos"
+        categories={[requestedVideos.literatureMinistries]}
+        columns={3}
+      />
 
       {/* CLOSING */}
       <section className="gospel-closing">
         <div className="gospel-closing-icon">
           <BookOpen />
         </div>
-        <span className="gospel-small-label">GOD’S FAMILY – THE UNIVERSAL FAMILY</span>
+        <span className="gospel-small-label">
+          GOD’S FAMILY – THE UNIVERSAL FAMILY
+        </span>
         <h2>“SERVING GOD BY SERVING HIS PEOPLE.”</h2>
         <p className="gospel-closing-motto">
           WE LOVE, WE CARE, WE SHARE AND WE PRAY FOR THE FAMILIES OF THE WORLD.
