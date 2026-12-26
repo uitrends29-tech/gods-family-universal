@@ -203,13 +203,7 @@ const scriptures = [
     reference: "Matthew 19:14",
     verse:
       "But Jesus said, Suffer little children, and forbid them not, to come unto me: for of such is the kingdom of heaven.",
-  },
-  {
-    number: "10",
-    reference: "Luke 2:52",
-    verse:
-      "And Jesus increased in wisdom and stature, and in favour with God and man.",
-  },
+  }
 ];
 
 const contactEmails = ["godsfamily2000@gmail.com", "godsfamily2001@gmail.com"];

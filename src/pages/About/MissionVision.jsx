@@ -23,6 +23,8 @@ import {
 
 import "../../styles/pages/mission-vision.css";
 import PoorChildrenImages from "../Gallery/PoorChildrenImages";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const missionPillars = [
   {
@@ -133,10 +135,6 @@ const bibleVerses = [
   {
     reference: "ACTS 1:8",
     text: "But ye shall receive power, after that the Holy Ghost is come upon you: and ye shall be witnesses unto me both in Jerusalem, and in all Judaea, and in Samaria, and unto the uttermost part of the earth.",
-  },
-  {
-    reference: "MICAH 6:8",
-    text: "He hath shewed thee, O man, what is good; and what doth the LORD require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?",
   },
 ];
 

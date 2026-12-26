@@ -137,11 +137,7 @@ const bibleVerses = [
   {
     reference: "Proverbs 19:17",
     text: "He that hath pity upon the poor lendeth unto the LORD; and that which he hath given will he pay him again.",
-  },
-  {
-    reference: "2 Corinthians 9:7",
-    text: "Every man according as he purposeth in his heart, so let him give; not grudgingly, or of necessity: for God loveth a cheerful giver.",
-  },
+  }
 ];
 
 const sponsorshipItems = [

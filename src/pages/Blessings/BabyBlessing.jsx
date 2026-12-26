@@ -63,11 +63,7 @@ const babyScriptures = [
   {
     reference: "Philippians 4:6–7",
     text: "Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God. And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus.",
-  },
-  {
-    reference: "1 Peter 5:7",
-    text: "Casting all your care upon him; for he careth for you.",
-  },
+  }
 ];
 
 const couplesPrayerNeeds = [
